@@ -4,7 +4,7 @@ window.LT_DUNGEON_UNIQUE_LOOT = {
     "https://latale.wiki.gg/wiki/Endgame"
   ],
   "source": "https://latale.wiki.gg/wiki/Dungeons",
-  "updated": "2026-09-30",
+  "updated": "2026-12-20",
   "dungeons": {
     "Dragon Lair": [
       "Invoke Set"
@@ -369,9 +369,6 @@ window.LT_DUNGEON_UNIQUE_LOOT = {
     ],
     "Spiral of Silence": [
       "Minuet Belt"
-    ],
-    "mare Ingenii": [
-      "Gabriella Second Badge"
     ]
   }
 };

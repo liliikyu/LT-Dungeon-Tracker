@@ -207,10 +207,6 @@
     }
     const out=[...map.values()];
     out.forEach(g=>g.entries.sort((a,b)=>{
-      if(g.id==="dng_140" && (slot==="weapon" || slot==="elemental_stone")){
-        const rank=entry=>entry.itemId.endsWith("_severance")?1:entry.itemId.endsWith("_kaulini")?2:3;
-        if(rank(a)!==rank(b))return rank(a)-rank(b);
-      }
       const ao=Number(a.typeOrder),bo=Number(b.typeOrder);
       const ah=Number.isFinite(ao)&&ao>0,bh=Number.isFinite(bo)&&bo>0;
       if(ah&&bh&&ao!==bo)return ao-bo;
@@ -582,14 +578,13 @@
     return rows.join("");
   }
   function decompositionRefund(item,entry,current){
-    // Severance can be decomposed, but its refund rate is unconfirmed.
-    if(["dng_140_weapon_severance","dng_140_elemental_stone_severance"].includes(entry?.itemId)){
-      return Number(current)>0 ? {pending:true} : [];
-    }
-    if(!["dng_131_armor_icarus","dng_135_earrings_mirror","dng_135_ring_mirror","dng_135_cloak_mirror"].includes(entry?.itemId))return null;
+    const amaranthType1=entry?.dungeonId==="dng_140" && Number(entry.typeOrder)===1 &&
+      ["weapon","elemental_stone"].includes(catalogSlot(entry));
+    if(!amaranthType1 && !["dng_131_armor_icarus","dng_135_earrings_mirror","dng_135_ring_mirror","dng_135_cloak_mirror"].includes(entry?.itemId))return null;
     const used={};
     for(const stage of stagesFor(item,entry)){
       if(Number(stage.sequence)>Number(current))continue;
+      if(amaranthType1 && (pendingCost(stage) || (stage.materials||[]).some(m=>/TBC/i.test(m.cost))))return {pending:true};
       for(const material of stageMaterialEntries(stage))used[material.name]=(used[material.name]||0)+material.cost;
       if(number(stage.ascensionStoneCost)>0){const name=stage.ascensionStoneName||"Ascension Stone";used[name]=(used[name]||0)+number(stage.ascensionStoneCost);}
     }
@@ -598,8 +593,13 @@
   function decomposableLine(item,entry,current){
     if(entry?.itemId!=="dng_131_armor_icarus" && !["dng_135","dng_140"].includes(entry?.dungeonId))return "";
     const refund=decompositionRefund(item,entry,current);
+    if(entry.dungeonId==="dng_140" && refund!==null){
+      const amount=refund.pending?"Quantity TBC":refund.length
+        ? refund.map(m=>m.quantity.toLocaleString()+" × "+m.name).join(" · ")
+        : "No materials used at Base";
+      return `<div class="battle-latest-line">Is decomposable?: <strong>Yes</strong> – 30% of materials used through the current stage · ${esc(amount)}</div>`;
+    }
     if(refund?.length===0)return `<div class="battle-latest-line">Is decomposable?: <strong>Yes</strong> – No upgrade materials used at Base</div>`;
-    if(refund?.pending)return `<div class="battle-latest-line">Is decomposable?: <strong>Yes</strong> – Refund amount TBC</div>`;
     if(refund===null)return `<div class="battle-latest-line">Is decomposable?: <strong>No</strong></div>`;
     const stages=stagesFor(item,entry);
     const stoneNames=new Set(stages.map(stage=>stage.ascensionStoneName).filter(Boolean));

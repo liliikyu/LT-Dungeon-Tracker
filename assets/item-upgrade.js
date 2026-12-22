@@ -97,11 +97,11 @@
       ["red_gem",/red_gem/],["yellow_gem",/yellow_gem/],["blue_gem",/blue_gem/],["armor",/armor_/]];
     return tests.find(([,re])=>re.test(id))?.[0]||"other";
   }
+  const dungeonNum=(id)=>Number(String(id||"").match(/(\d+)/)?.[1]||0);
   function catalogSlot(entry){
     const type=String(entry.itemType||"").toLowerCase();
     if(type==="weapon"||type.startsWith("weapon_"))return "weapon";
     if(type==="elemental_stone"||type.startsWith("elemental_stone_"))return "elemental_stone";
-    if(entry.itemId==="dng_139_totem")return "ellone_totem";
     if(type==="bindi")return"bindi";if(type==="glasses")return"glasses";if(type==="stockings")return"stockings";
     if(type.startsWith("earrings"))return"earrings";if(type.startsWith("ring"))return"ring";if(type.startsWith("cloak"))return"cloak";
     if(type.startsWith("armor_"))return"armor";
@@ -109,7 +109,13 @@
     if(type==="yellow_gem")return"yellow_gem";
     if(type==="blue_gem")return"blue_gem";
     if(type==="charm")return"charm";
-    if(type==="totem")return"totem";
+    if(type==="totem"||type.startsWith("totem_")){
+      // Only legacy evolution stages form a chain. Keep the original storage
+      // key for all replacement series so saved Ellone progress survives.
+      const progression=upgradeById.get(normId(entry.itemId))?.progressionType;
+      const legacy=progression ? progression==="evolve" : dungeonNum(entry.dungeonId)<139;
+      return legacy?"totem":"ellone_totem";
+    }
     if(type==="relic")return"relic";
     if(type==="watch")return"watch";
     if(type==="necklace")return"necklace";
@@ -160,7 +166,7 @@
     catalogBySlot.armor=existingArmor;
   }
 
-  const dungeonNum=(id)=>Number(String(id||"").match(/(\d+)/)?.[1]||0);
+
   const SPECIAL_SLOTS=new Set(["charm","totem","ellone_totem","relic","watch","necklace","textbook","sticker","belt","brooch","badge_1","badge_2","badge_3","badge_4","badge_5","badge_6"]);
   function specialsForDungeon(dungeonId){
     const seen=new Set(),out=[];
@@ -986,7 +992,7 @@
     return `<label class="battle-field full"><span>Totem system</span>
       <select id="totem-system">
         <option value="totem" ${slot==="totem"?"selected":""}>Old · Evolution chain</option>
-        <option value="ellone_totem" ${slot==="ellone_totem"?"selected":""}>New · Ellone’s Totem</option>
+        <option value="ellone_totem" ${slot==="ellone_totem"?"selected":""}>New · Replacement</option>
       </select>
     </label>`;
   }
@@ -1077,8 +1083,9 @@
     const req=item?requirements(slot,key,item,entry):null;
     return `<article class="battle-item-card special-item-card ${st.maxed?"maxed":""}">
       <header class="battle-item-head"><strong>${esc(title)}</strong><label class="battle-maxed"><input class="battle-maxed-check" type="checkbox" data-key="${esc(key)}" ${st.maxed?"checked":""}> MAXED</label></header>
-      ${totemSelector(slot) || `<label class="battle-field full"><span>Select ${esc(title.toLowerCase())} series</span>${seriesSelect(slot,key)}</label>`}
-      ${slot==="ellone_totem"?`<div class="battle-latest-line">${esc(entry.itemName)} · ${esc(group.dungeonName)}</div>`:`<div class="battle-latest-line">Is latest: <strong>${latest?"Yes":"No"}</strong></div>`}
+      ${totemSelector(slot)}
+      <label class="battle-field full"><span>Select ${esc(title.toLowerCase())} series</span>${seriesSelect(slot,key)}</label>
+      <div class="battle-latest-line">Is latest: <strong>${latest?"Yes":"No"}</strong></div>
       ${decomposableLine(item,entry,st.current)}
       ${upcomingWarning(entry)}
       ${item?.syntheticRule==="badge6_copy_60_70_two_per_run"?`<div class="special-rule-note"><strong>Upgrade rule</strong><span>Each attempt consumes <b>1 × ${esc(entry.itemName)}</b> + <b>100M Ely</b> with a <b>60–70% success rate</b>.</span><small>Unknown Beach gives <b>2 badge copies per successful clear</b>. Expected runs are shown as a range using 70% for the lower estimate and 60% for the upper estimate.</small></div>`:""}
@@ -1108,7 +1115,7 @@
     const slots=specialSlots();
     return `<section class="upgrade-section-block"><h2>Special Equipment</h2><div class="battle-three-grid specials-card-grid">${slots.map(slot=>{
       if(slot==="pendant") return unavailableCard(slot);
-      const title=slot==="ellone_totem"?"Totem":labels[slot]||slot;
+      const title=labels[slot]||slot;
       if(slot==="totem"||slot==="badge_5")return seriesGroups(slot).length?evolutionChainCalculator(slot,"special:"+slot,title,mode):unavailableCard(slot);
       return seriesGroups(slot).length?specialCalculator(slot,"special:"+slot,title,mode):unavailableCard(slot);
     }).join("")}</div></section>`;
@@ -1138,7 +1145,7 @@
     </article>`;
   }
   const unavailable=new Set(["totem","pendant","badge_5"]);
-  const labels={charm:"Charm",totem:"Totem",ellone_totem:"Ellone’s Totem",relic:"Relic",watch:"Watch",necklace:"Necklace",textbook:"Textbook",sticker:"Sticker",belt:"Belt",brooch:"Brooch",pendant:"Pendant",badge_1:"Badge 1",badge_2:"Badge 2",badge_3:"Badge 3",badge_4:"Badge 4",badge_5:"Badge 5",badge_6:"Badge 6"};
+  const labels={charm:"Charm",totem:"Totem",ellone_totem:"Totem",relic:"Relic",watch:"Watch",necklace:"Necklace",textbook:"Textbook",sticker:"Sticker",belt:"Belt",brooch:"Brooch",pendant:"Pendant",badge_1:"Badge 1",badge_2:"Badge 2",badge_3:"Badge 3",badge_4:"Badge 4",badge_5:"Badge 5",badge_6:"Badge 6"};
   function unavailableCard(slot){return `<article class="upgrade-calc-card unavailable"><header class="upgrade-calc-head"><div><strong>${esc(labels[slot]||slot)}</strong><small>Upgrade data not yet available</small></div></header><div class="upgrade-unavailable-copy">Data not available in <code>item_upgrade</code>.</div></article>`;}
   function renderGems(mode){return renderGemSection(mode);}
 

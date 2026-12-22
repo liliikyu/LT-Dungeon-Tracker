@@ -582,6 +582,10 @@
     return rows.join("");
   }
   function decompositionRefund(item,entry,current){
+    // Severance can be decomposed, but its refund rate is unconfirmed.
+    if(["weapon_severance","elemental_stone_severance"].includes(entry?.itemType)){
+      return Number(current)>0 ? {pending:true} : [];
+    }
     if(!["armor_icarus","earrings_mirror","ring_mirror","cloak_mirror"].includes(entry?.itemType))return null;
     const used={};
     for(const stage of stagesFor(item,entry)){
@@ -593,6 +597,8 @@
   }
   function decomposableLine(item,entry,current,className="battle-latest-line"){
     const refund=decompositionRefund(item,entry,current);
+    if(refund?.length===0)return `<div class="${className}">Is decomposable?: <strong>Yes</strong> – No upgrade materials used at Base</div>`;
+    if(refund?.pending)return `<div class="${className}">Is decomposable?: <strong>Yes</strong> – Refund amount TBC</div>`;
     if(refund===null)return `<div class="${className}">Is decomposable?: <strong>No</strong></div>`;
     const stages=stagesFor(item,entry);
     const stoneNames=new Set(stages.map(stage=>stage.ascensionStoneName).filter(Boolean));

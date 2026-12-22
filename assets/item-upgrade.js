@@ -586,7 +586,7 @@
     if(["dng_140_weapon_severance","dng_140_elemental_stone_severance"].includes(entry?.itemId)){
       return Number(current)>0 ? {pending:true} : [];
     }
-    if(!["dng_135_earrings_mirror","dng_135_ring_mirror","dng_135_cloak_mirror"].includes(entry?.itemId))return null;
+    if(!["dng_131_armor_icarus","dng_135_earrings_mirror","dng_135_ring_mirror","dng_135_cloak_mirror"].includes(entry?.itemId))return null;
     const used={};
     for(const stage of stagesFor(item,entry)){
       if(Number(stage.sequence)>Number(current))continue;
@@ -596,7 +596,7 @@
     return Object.entries(used).map(([name,cost])=>({name,quantity:Math.floor(cost*0.3+1e-9)}));
   }
   function decomposableLine(item,entry,current){
-    if(!["dng_135","dng_140"].includes(entry?.dungeonId))return "";
+    if(entry?.itemId!=="dng_131_armor_icarus" && !["dng_135","dng_140"].includes(entry?.dungeonId))return "";
     const refund=decompositionRefund(item,entry,current);
     if(refund?.length===0)return `<div class="battle-latest-line">Is decomposable?: <strong>Yes</strong> – No upgrade materials used at Base</div>`;
     if(refund?.pending)return `<div class="battle-latest-line">Is decomposable?: <strong>Yes</strong> – Refund amount TBC</div>`;

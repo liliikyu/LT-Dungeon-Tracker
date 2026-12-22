@@ -284,6 +284,9 @@ def main():
     row=fields.setdefault(f,{'illustrations':[],'wiki_order':wiki_order})
     row['illustrations']=names
     row['wiki_order']=min(row.get('wiki_order',wiki_order),wiki_order)
+  # Achievement matching uses field names even when a location has no illustrations.
+  for location in ("Snowfield", "Vanaheimr"):
+    fields.setdefault(location, {"illustrations": [], "wiki_order": 10**9})
   data={'source':{k:v[1] for k,v in PAGES.items()},'updated':date.today().isoformat(),'fields':dict(sorted(fields.items()))}
   OUTPUT.write_text('window.LT_FIELD_DATA = '+json.dumps(data,ensure_ascii=False,indent=2)+';\n',encoding='utf-8')
   print(f"Synced {len(fields)} fields, {sum(len(v['illustrations']) for v in fields.values())} illustrations")

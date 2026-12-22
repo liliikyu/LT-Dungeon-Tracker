@@ -2890,6 +2890,10 @@ window.LT_FIELD_DATA = {
       ],
       "wiki_order": 70
     },
+    "Snowfield": {
+      "illustrations": [],
+      "wiki_order": 1000000000
+    },
     "Solar Farm": {
       "illustrations": [
         {
@@ -3564,6 +3568,10 @@ window.LT_FIELD_DATA = {
         }
       ],
       "wiki_order": 8
+    },
+    "Vanaheimr": {
+      "illustrations": [],
+      "wiki_order": 1000000000
     },
     "Vanaheimr - Wailing Coast": {
       "illustrations": [

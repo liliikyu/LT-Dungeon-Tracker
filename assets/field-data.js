@@ -549,10 +549,6 @@ window.LT_FIELD_DATA = {
       ],
       "wiki_order": 45
     },
-    "Botanical Garden (Jiendia)": {
-      "illustrations": [],
-      "wiki_order": 1000000000
-    },
     "Burning City": {
       "illustrations": [
         {
@@ -867,10 +863,6 @@ window.LT_FIELD_DATA = {
       ],
       "wiki_order": 115
     },
-    "D labo bay - Asgard": {
-      "illustrations": [],
-      "wiki_order": 1000000000
-    },
     "D-Labo": {
       "illustrations": [
         {
@@ -893,10 +885,6 @@ window.LT_FIELD_DATA = {
         }
       ],
       "wiki_order": 56
-    },
-    "D-Labo 6": {
-      "illustrations": [],
-      "wiki_order": 1000000000
     },
     "Dark Forest": {
       "illustrations": [
@@ -1119,10 +1107,6 @@ window.LT_FIELD_DATA = {
         }
       ],
       "wiki_order": 96
-    },
-    "Dragon Lair": {
-      "illustrations": [],
-      "wiki_order": 1000000000
     },
     "East El Anoir Plains": {
       "illustrations": [
@@ -1410,10 +1394,6 @@ window.LT_FIELD_DATA = {
         }
       ],
       "wiki_order": 68
-    },
-    "Fairy Forest": {
-      "illustrations": [],
-      "wiki_order": 1000000000
     },
     "Field Area": {
       "illustrations": [
@@ -1791,10 +1771,6 @@ window.LT_FIELD_DATA = {
         }
       ],
       "wiki_order": 26
-    },
-    "Jungle area": {
-      "illustrations": [],
-      "wiki_order": 1000000000
     },
     "Knossos Field": {
       "illustrations": [
@@ -2537,10 +2513,6 @@ window.LT_FIELD_DATA = {
       ],
       "wiki_order": 39
     },
-    "Phantom Genesis": {
-      "illustrations": [],
-      "wiki_order": 1000000000
-    },
     "Phantom Ship": {
       "illustrations": [
         {
@@ -2861,10 +2833,6 @@ window.LT_FIELD_DATA = {
       ],
       "wiki_order": 30
     },
-    "Savannah (Jiendia)": {
-      "illustrations": [],
-      "wiki_order": 1000000000
-    },
     "Scrap Valey Entrance": {
       "illustrations": [
         {
@@ -2921,14 +2889,6 @@ window.LT_FIELD_DATA = {
         }
       ],
       "wiki_order": 70
-    },
-    "Silver Ivy Mansion": {
-      "illustrations": [],
-      "wiki_order": 1000000000
-    },
-    "Snowfield": {
-      "illustrations": [],
-      "wiki_order": 1000000000
     },
     "Solar Farm": {
       "illustrations": [
@@ -3227,10 +3187,6 @@ window.LT_FIELD_DATA = {
       ],
       "wiki_order": 79
     },
-    "Sunset Plains": {
-      "illustrations": [],
-      "wiki_order": 1000000000
-    },
     "Temple Courtyard": {
       "illustrations": [
         {
@@ -3294,10 +3250,6 @@ window.LT_FIELD_DATA = {
         }
       ],
       "wiki_order": 91
-    },
-    "Temple Pluton": {
-      "illustrations": [],
-      "wiki_order": 1000000000
     },
     "Temple of Pluton": {
       "illustrations": [
@@ -3613,14 +3565,6 @@ window.LT_FIELD_DATA = {
       ],
       "wiki_order": 8
     },
-    "Valhalla": {
-      "illustrations": [],
-      "wiki_order": 1000000000
-    },
-    "Vanaheimr": {
-      "illustrations": [],
-      "wiki_order": 1000000000
-    },
     "Vanaheimr - Wailing Coast": {
       "illustrations": [
         {
@@ -3730,10 +3674,6 @@ window.LT_FIELD_DATA = {
         }
       ],
       "wiki_order": 118
-    },
-    "Wailing Coast": {
-      "illustrations": [],
-      "wiki_order": 1000000000
     },
     "Waterlily Forest": {
       "illustrations": [

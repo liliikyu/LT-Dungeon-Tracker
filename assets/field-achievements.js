@@ -377,15 +377,6 @@ window.LT_FIELD_ACHIEVEMENTS = {
         "points": 40
       }
     ],
-    "Snowfield": [
-      {
-        "name": "Deborah Snowfield",
-        "category": "Explore",
-        "objective": "Deborah's Snowfield",
-        "notes": "Deborah Snowfield 4 (2538,1375) · Dungeon List - *Lv. 2001 + - Spring of the Echo",
-        "points": 30
-      }
-    ],
     "Spooky Village": [
       {
         "name": "Courageous Training",
@@ -420,15 +411,6 @@ window.LT_FIELD_ACHIEVEMENTS = {
         "objective": "Explore Treasure Beach",
         "notes": "Treasure Beach 1 (1625,367) · Quest - Lv.220~235 - Treasure Beach",
         "points": 30
-      }
-    ],
-    "Vanaheimr": [
-      {
-        "name": "Vanaheimr Conquest",
-        "category": "General",
-        "objective": "Defeat Riri, Kazno and Tyr",
-        "notes": "Dungeons: Road of Flower, Road of Dream and Road of Moon. Must defeat each 3 times",
-        "points": 90
       }
     ],
     "Vayuna Canyon": [

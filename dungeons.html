@@ -7,7 +7,7 @@
   <link rel="icon" type="image/x-icon" href="favicon.ico?v=13.9.4.31">
   <link rel="shortcut icon" type="image/x-icon" href="favicon.ico?v=13.9.4.31">
   <title>Latale Fanmade Illustration Book</title>
-  <link rel="stylesheet" href="assets/styles.css?v=13.9.4.86-header-unify">
+  <link rel="stylesheet" href="assets/styles.css?v=20261222-1">
 </head>
 <body class="dungeon-tracker-page">
   <header class="topbar">
@@ -16,22 +16,13 @@
         <span class="brand-mark"><img src="assets/favicon-purple.png?v=13.9.4.31" alt="" aria-hidden="true"></span>
         <span>
           <strong>Latale Fanmade Illustration Book</strong>
-          <small>Monster Illustrations, Item Codex, Achievements, and Titles</small>
+          <small>Monster Illustrations, Dungeon Conquest, Achievements, and Titles</small>
         </span>
       </a>
       <nav class="site-nav" aria-label="Site sections">
         <a class="site-nav-link" href="fields.html">Fields</a>
         <a class="site-nav-link active" href="dungeons.html">Dungeons</a>
         <a class="site-nav-link" href="titles.html">Titles</a>
-        <span class="site-nav-divider" aria-hidden="true">┃</span>
-        <a class="site-nav-link" href="conquest-preview.html">Dungeon Conquest Preview</a>
-        <label class="global-conquest-control" title="Enable Dungeon Conquest beta mode and remove Item Codex tracking from Fields and Dungeons">
-          <span class="global-conquest-label">Dungeon Conquest (BETA)</span>
-          <span class="global-conquest-switch">
-            <input id="conquest-mode-toggle" type="checkbox" aria-label="Toggle Dungeon Conquest beta mode">
-            <span class="global-conquest-slider" aria-hidden="true"></span>
-          </span>
-        </label>
         <span class="site-nav-divider tracker-primary-divider" aria-hidden="true">┃</span>
         <a class="site-nav-link" href="https://latale.wiki.gg/wiki/Illustration_Book" target="_blank" rel="noopener noreferrer">Wiki</a>
       </nav>
@@ -102,7 +93,6 @@
       </div>
 
       <div class="legend" aria-label="Item labels">
-        <span><i class="dot codex-dot"></i>Codex</span>
         <span><i class="dot title-dot"></i>Title</span>
         <span><i class="dot badge5-dot"></i>Badge 5</span>
         <span title="Awakening Questing"><i class="dot awakening-dot"></i>Awakening Questing</span>
@@ -121,21 +111,20 @@
         <div>
           <span class="tutorial-kicker">WELCOME</span>
           <h1 id="welcome-title">Latale Fanmade Illustration Book</h1>
-          <p>Track Monster Illustrations, Item Codex entries, Achievements, Titles, and completion progress in one place.</p>
+          <p>Track Monster Illustrations, Dungeon Conquest, Achievements, Titles, and completion progress in one place.</p>
         </div>
         <button id="welcome-close" class="icon-button welcome-close" type="button" aria-label="Close guide" title="Close guide">×</button>
       </div>
       <div class="welcome-guide-grid" aria-label="How to use the tracker">
-        <article class="welcome-guide-card"><span class="tutorial-step">01</span><h2>Fields</h2><p>Browse field locations with their Monster Illustrations, Item Codex entries, and Exploration Achievements. Field progress is tracked separately from Dungeon progress.</p></article>
-        <article class="welcome-guide-card"><span class="tutorial-step">02</span><h2>Dungeons</h2><p>Search or filter dungeons, then expand a card to track Monster Illustrations, Item Codex entries, Achievements, Titles, scenario references, and optional Dungeon Conquest beta completion.</p></article>
+        <article class="welcome-guide-card"><span class="tutorial-step">01</span><h2>Fields</h2><p>Browse field locations with their Monster Illustrations, and Exploration Achievements. Field progress is tracked separately from Dungeon progress.</p></article>
+        <article class="welcome-guide-card"><span class="tutorial-step">02</span><h2>Dungeons</h2><p>Search or filter dungeons, then expand a card to track Monster Illustrations, Dungeon Conquest, Achievements, Titles, scenario references, and overall completion.</p></article>
         <article class="welcome-guide-card"><span class="tutorial-step">03</span><h2>Titles</h2><p>Track title materials, Ely or reputation requirements, title sets, coupon eligibility, and completed titlebooks.</p></article>
         <article class="welcome-guide-card"><span class="tutorial-step">04</span><h2>Saved locally</h2><p>Your completion progress is stored in this browser. Fields and Dungeons use separate completion states even when a monster or item name matches.</p></article>
       </div>
       <div class="welcome-disclaimer">
         <strong>Disclaimer</strong>
         <p>This is an unofficial community tracker and is not affiliated with or endorsed by Actoz Soft, Papaya Play, or the LaTale development team. In-game information and official notices remain authoritative.</p>
-        <p>Dungeon Item Codex and Title data is synchronized from the project Google Sheet. Monster Illustrations, Unique Loot, Achievements, and Scenario data are sourced from the Official La Tale Wiki.</p>
-        <p>The Codex system is being revamped in the upcoming major update <a href="https://www.latale.com/news/notice/view/3705?category=3&amp;page=1" target="_blank" rel="noopener noreferrer"><strong><em>SHINING</em></strong></a>.</p>
+        <p>Dungeon and title data are synchronized from the project Google Sheet. Monster Illustrations, Unique Loot, Achievements, and Scenario data are sourced from the Official La Tale Wiki.</p>
       </div>
     </section>
   </div>
@@ -165,8 +154,8 @@
   <button id="progress-toggle" class="codex-fab codex-image-toggle" type="button" aria-expanded="false" aria-controls="progress-panel" aria-label="Open Dungeon Illustration Progress" title="Dungeon Illustration Progress"><img id="progress-toggle-image" src="assets/codex-before.webp?v=13.3" data-closed-src="assets/codex-before.webp?v=13.3" data-open-src="assets/codex-after.webp?v=13.3" alt="" aria-hidden="true"><span class="codex-fallback" aria-hidden="true">Progress</span></button>
 
   <footer class="shell footer">Data synced from LT Boss Matts Tracker · Last synced: <time id="last-sync" datetime="">Not available</time> · Build v13.9.4.69 · Filters run entirely in your browser.</footer>
-  <script src="assets/data.js?v=13.9.4.11"></script>
-  <script src="assets/global-header.js?v=13.9.4.85-soft-ex"></script>
+  <script src="assets/data.js?v=20261222-1"></script>
+  <script src="assets/global-header.js?v=20261222-1"></script>
   <script>
     // Wiki snapshots change independently via GitHub Actions.
     // Fresh URLs prevent browser caching from hiding newly synced data.
@@ -188,7 +177,7 @@
         await loadScript(`assets/dungeon-unique-loot.js?ts=${stamp}`);
         await loadScript(`assets/dungeon-achievements.js?ts=${stamp}`);
         await loadScript(`assets/scenario-data.js?ts=${stamp}`);
-        await loadScript("assets/app.js?v=13.9.4.69-title-status");
+        await loadScript("assets/app.js?v=20261222-1");
       })();
     })();
   </script>

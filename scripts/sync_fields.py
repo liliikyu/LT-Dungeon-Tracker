@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Sync field Monster Illustrations + Item Codex entries from Official La Tale Wiki.
+"""Sync field Monster Illustrations from Official La Tale Wiki.
 
 Field and Dungeon data are intentionally separate. This script writes only locations
 explicitly labelled (Field) or (Fields) by the wiki. If parsing fails, the existing
@@ -13,7 +13,7 @@ import json,re,urllib.parse,urllib.request
 ROOT=Path(__file__).resolve().parents[1]
 OUTPUT=ROOT/'assets'/'field-data.js'
 API='https://latale.wiki.gg/api.php'
-PAGES={'monsters':('Monster_Illustrations','https://latale.wiki.gg/wiki/Monster_Illustrations'),'codex':('Item_Codex','https://latale.wiki.gg/wiki/Item_Codex')}
+PAGES={'monsters':('Monster_Illustrations','https://latale.wiki.gg/wiki/Monster_Illustrations')}
 def clean(v): return re.sub(r'\s+',' ',re.sub(r'\[[^\]]+\]','',v or '')).strip()
 
 MONSTER_NAME_FIXES={
@@ -126,8 +126,7 @@ def fetch(page):
   return html
 def field_name(location):
   s=clean(location)
-  # Both wiki pages use labels such as "Forest Area (Field)". Item Codex
-  # calls the column Source and a few rows have casing/closing-paren quirks.
+  # Field labels may have inconsistent casing and parentheses.
   # Only accept rows whose source resolves to a field; dungeon/crafting sources
   # remain excluded.
   m=re.match(r'^(.*?)\s*\(\s*Fields?\s*\)?\s*$',s,re.I)
@@ -256,13 +255,12 @@ def parse(html, with_category=False, with_group=False):
     return out
   return {k:list(dict.fromkeys(v)) for k,v in result.items()}
 def main():
-  monsters=parse(fetch(PAGES['monsters'][0]),with_group=True);codex=parse(fetch(PAGES['codex'][0]),with_category=True)
+  monsters=parse(fetch(PAGES['monsters'][0]),with_group=True)
   if not monsters:raise RuntimeError('No field Monster Illustrations parsed; existing snapshot preserved')
-  if not codex:raise RuntimeError('No field Item Codex entries parsed; existing snapshot preserved')
 
   # TAID locations are dungeons, not field maps. The wiki Monster Illustration
   # source can list them alongside field locations, so exclude them here.
-  for source in (monsters, codex):
+  for source in (monsters,):
     for field in list(source):
       if re.match(r'^\s*Taid\s*:', field, flags=re.I):
         source.pop(field, None)
@@ -283,11 +281,10 @@ def main():
 
   fields={}
   for wiki_order,(f,names) in enumerate(monsters.items()):
-    row=fields.setdefault(f,{'illustrations':[],'codex':[],'wiki_order':wiki_order})
+    row=fields.setdefault(f,{'illustrations':[],'wiki_order':wiki_order})
     row['illustrations']=names
     row['wiki_order']=min(row.get('wiki_order',wiki_order),wiki_order)
-  for f,names in codex.items():fields.setdefault(f,{'illustrations':[],'codex':[],'wiki_order':10**9})['codex']=names
   data={'source':{k:v[1] for k,v in PAGES.items()},'updated':date.today().isoformat(),'fields':dict(sorted(fields.items()))}
   OUTPUT.write_text('window.LT_FIELD_DATA = '+json.dumps(data,ensure_ascii=False,indent=2)+';\n',encoding='utf-8')
-  print(f"Synced {len(fields)} fields, {sum(len(v['illustrations']) for v in fields.values())} illustrations, {sum(len(v['codex']) for v in fields.values())} codex entries")
+  print(f"Synced {len(fields)} fields, {sum(len(v['illustrations']) for v in fields.values())} illustrations")
 if __name__=='__main__':main()

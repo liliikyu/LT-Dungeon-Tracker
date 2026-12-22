@@ -15,12 +15,10 @@
     .trim();
 
   const THEME_KEY = "lt-theme";
-  const COMPLETION_KEY = "lt-item-completion-v1";
   const MONSTER_COMPLETION_KEY = "lt-monster-illustration-completion-v1";
   const TITLE_PROGRESS_KEY = "lt-title-progress-v1";
   const ACHIEVEMENT_COMPLETION_KEY = "lt-dungeon-achievement-completion-v1";
   const CONQUEST_COMPLETION_KEY = "lt-dungeon-conquest-completion-v1";
-  const CONQUEST_MODE_KEY = "lt-dungeon-conquest-mode-v1";
   const MI = window.LT_MONSTER_ILLUSTRATIONS || { dungeons: {} };
 
   // Dungeon-card title names can differ from Title Tracker titlebook recipes.
@@ -64,35 +62,6 @@
     const wanted = normalize(dungeonName);
     return (D.titles || []).filter((title) => normalize(title.dungeon) === wanted);
   }
-
-  function loadCompletion() {
-    try {
-      const raw = JSON.parse(localStorage.getItem(COMPLETION_KEY) || "{}");
-      return raw && typeof raw === "object" ? raw : {};
-    } catch {
-      return {};
-    }
-  }
-
-  const completionState = loadCompletion();
-
-  // v13.9.4.50: migrate Frozen World Codex completion keys from old sheet labels.
-  (() => {
-    const migrations = [
-      ["Frozen World", "Lucent Evil Boots (Equipment)", "Lucent Evil Shoes (Equipment)"],
-      ["Frozen World", "Luce... (Equipment)", "Lucent Evil Headpiece (Equipment)"]
-    ];
-    let changed = false;
-    migrations.forEach(([dungeon, oldItem, newItem]) => {
-      const oldKey = `${normalize(dungeon)}::${normalize(oldItem)}`;
-      const newKey = `${normalize(dungeon)}::${normalize(newItem)}`;
-      if (completionState[oldKey] === true && completionState[newKey] !== true) {
-        completionState[newKey] = true;
-        changed = true;
-      }
-    });
-    if (changed) localStorage.setItem(COMPLETION_KEY, JSON.stringify(completionState));
-  })();
 
   function loadMonsterCompletion() {
     try {
@@ -212,18 +181,10 @@
     if (/watch/.test(text)) return "watch";
     if (/relic/.test(text)) return "relic";
     if (/gem/.test(text)) return "gem";
-    if (/sword|blade|dagger|bow|gun|staff|rod|spear|lance|mace|hammer|axe|orb|wand|weapon|knuckle|guitar|shield/.test(text)) return "weapon";
+    if (/elemental stone|sword|blade|dagger|bow|gun|staff|rod|spear|lance|mace|hammer|axe|orb|wand|weapon|knuckle|guitar|shield/.test(text)) return "weapon";
     if (/helmet|helm|armor|armour|glove|gauntlet|boot|shoe|pants|stockings|coat|robe|jacket|top|bottom|set\b/.test(text)) return "armor";
     if (/ring|earring|glasses|goggles|earmuff|bracelet|accessor|tattoo/.test(text)) return "accessories";
     return "accessories";
-  }
-
-  function itemCompletionKey(dungeonName, itemName) {
-    return `${normalize(dungeonName)}::${normalize(itemName)}`;
-  }
-
-  function saveCompletion() {
-    localStorage.setItem(COMPLETION_KEY, JSON.stringify(completionState));
   }
 
   function loadConquestCompletion() {
@@ -236,8 +197,6 @@
   }
 
   const conquestCompletionState = loadConquestCompletion();
-  let conquestMode = false;
-  try { conquestMode = localStorage.getItem(CONQUEST_MODE_KEY) === "1"; } catch {}
 
   function conquestCompletionKey(dungeonName) {
     return normalize(dungeonName);
@@ -245,10 +204,6 @@
 
   function saveConquestCompletion() {
     localStorage.setItem(CONQUEST_COMPLETION_KEY, JSON.stringify(conquestCompletionState));
-  }
-
-  function saveConquestMode() {
-    try { localStorage.setItem(CONQUEST_MODE_KEY, conquestMode ? "1" : "0"); } catch {}
   }
 
   function renderLastSync() {
@@ -336,10 +291,9 @@
     const key = normalize(name.replace(/\s*\(event\)\s*$/i, ""));
     let item = items.find((entry) => normalize(entry.name.replace(/\s*\(event\)\s*$/i, "")) === key);
     if (!item) {
-      item = { name, codex: false, titleMaterial: false, badge5Material: false, awakeningQuesting: false, legendQuesting: false };
+      item = { name, titleMaterial: false, badge5Material: false, awakeningQuesting: false, legendQuesting: false };
       items.push(item);
     }
-    item.codex = item.codex || Boolean(flags.codex);
     item.titleMaterial = item.titleMaterial || Boolean(flags.titleMaterial);
     item.badge5Material = item.badge5Material || Boolean(flags.badge5Material);
     item.awakeningQuesting = item.awakeningQuesting || Boolean(flags.awakeningQuesting);
@@ -358,8 +312,9 @@
         items: [],
         titleNames: []
       };
-      for (const item of dungeon.loot || []) addOrMergeItem(entry.items, item.name, item);
-      for (const item of dungeon.codexItems || []) addOrMergeItem(entry.items, item, { codex: true });
+      for (const item of dungeon.loot || []) {
+        addOrMergeItem(entry.items, item.name, item);
+      }
       for (const item of dungeon.badgeMaterials || []) addOrMergeItem(entry.items, item, { badge5Material: true });
       map.set(key, entry);
     }
@@ -374,7 +329,6 @@
           level: title.dungeonLevel || title.level || "",
           entriesPerDay: null,
           badgeMaterials: [],
-          codexItems: [],
           items: [],
           titleNames: []
         };
@@ -437,8 +391,8 @@
     const monsterDone = illustrations.filter((monster) => monsterCompletionState[monsterCompletionKey(dungeon.name, monster)] === true).length;
     const titleDone = titles.filter((title) => titleProgressState?.[title.id]?.complete === true).length;
     const achievementDone = achievements.filter((achievement) => achievementCompletionState[achievementCompletionKey(dungeon.name, achievement)] === true).length;
-    const conquestTotal = conquestMode ? 1 : 0;
-    const conquestDone = conquestMode && conquestCompletionState[conquestCompletionKey(dungeon.name)] === true ? 1 : 0;
+    const conquestTotal = 1;
+    const conquestDone = conquestCompletionState[conquestCompletionKey(dungeon.name)] === true ? 1 : 0;
     const total = illustrations.length + titles.length + achievements.length + conquestTotal;
     const done = monsterDone + titleDone + achievementDone + conquestDone;
     return { total, done, complete: total === 0 || done === total };
@@ -456,16 +410,7 @@
     return String(name || "").replace(/\s*\((?:Equipment|Event|ETC)\)\s*$/i, "").trim();
   }
 
-  function isPlaceholderItem(item) {
-    return normalize(cleanItemName(item?.name)) === "not yet";
-  }
-
-  function isTrackable(item) {
-    return Boolean(item?.codex) && !isPlaceholderItem(item);
-  }
-
   function updateProgressSummary() {
-    // Item Codex completion is intentionally not summarized or counted here.
     let monsterTotal = 0;
     let monsterDone = 0;
     for (const dungeon of dungeons) {
@@ -503,6 +448,10 @@
       }
 
       const dungeonUniqueLoot = uniqueLootFor(dungeon.name);
+      // Include newly released equipment before the wiki lists its unique loot.
+      if (["dng_139", "dng_140"].includes(dungeon.id)) {
+        dungeonUniqueLoot.push(...dungeon.items.filter(item => itemType(item)==="equipment").map(item => cleanItemName(item.name)));
+      }
       if (selectedLoot.size > 0) {
         if (!dungeonUniqueLoot.length) return false;
         const categories = new Set(dungeonUniqueLoot.map(uniqueLootCategory));
@@ -513,7 +462,7 @@
       const haystack = normalize([
         dungeon.name,
         displayLevel(dungeon.level),
-        ...(dungeon.items || []).filter((item) => !(conquestMode && item.codex && !item.titleMaterial && !item.badge5Material && !item.awakeningQuesting && !item.legendQuesting)).map((item) => item.name),
+        ...(dungeon.items || []).map((item) => item.name),
         ...monsterIllustrationsFor(dungeon.name).map(monsterEntryLabel),
         ...dungeonUniqueLoot,
         ...(dungeon.titleNames || [])
@@ -523,22 +472,19 @@
 
     $("dungeon-grid").innerHTML = visible.map((dungeon) => {
       const itemPriority = (item) => {
-        if (item.codex && item.titleMaterial) return 0;
-        if (item.codex) return 1;
         if (item.titleMaterial) return 2;
         if (item.badge5Material) return 3;
         return 4;
       };
 
       const grouped = { equipment: [], event: [], etc: [], other: [] };
-      const visibleItems = (dungeon.items || []).filter((item) => !(conquestMode && item.codex && !item.titleMaterial && !item.badge5Material && !item.awakeningQuesting && !item.legendQuesting));
+      const visibleItems = (dungeon.items || []);
       for (const item of visibleItems) grouped[itemType(item)].push(item);
       for (const group of Object.values(grouped)) {
         group.sort((a, b) => itemPriority(a) - itemPriority(b) || cleanItemName(a.name).localeCompare(cleanItemName(b.name)));
       }
 
       const renderFlags = (item) => [
-        item.codex && !conquestMode ? '<span class="flag codex" title="Can be registered in Codex">Codex</span>' : "",
         item.titleMaterial ? '<span class="flag title" title="Used for a title">Title</span>' : "",
         item.badge5Material ? '<span class="flag badge5" title="Material used for Badge 5">Badge 5</span>' : "",
         item.awakeningQuesting ? '<span class="flag questing-tag awakening-questing" title="Awakening Questing">AQ</span>' : "",
@@ -549,15 +495,8 @@
         const items = grouped[key];
         const rows = items.length ? items.map((item) => {
           const flags = renderFlags(item);
-          const trackable = isTrackable(item);
-          const completionKey = itemCompletionKey(dungeon.name, item.name);
-          const completed = trackable && completionState[completionKey] === true;
-          const checkboxHtml = trackable && !conquestMode
-            ? `<input class="item-check" type="checkbox" ${completed ? "checked" : ""} aria-label="Mark ${esc(cleanItemName(item.name))} as completed">`
-            : `<span class="item-check-spacer" aria-hidden="true"></span>`;
-          return `<li class="item-row${completed ? " completed" : ""}${trackable && !conquestMode ? " trackable" : ""}" ${trackable ? `data-completion-key="${esc(completionKey)}"` : ""}>
+          return `<li class="item-row">
             <span class="item-main">
-              ${checkboxHtml}
               <span class="item-name">${esc(cleanItemName(item.name))}</span>
             </span>
             <span class="item-flags">${flags}</span>
@@ -660,17 +599,14 @@
 
       const dungeonKey = normalize(dungeon.name);
       const hasDrops = hasAnyItems;
-      const isExpandable = conquestMode || hasDrops || illustrations.length > 0 || uniqueLoot.length > 0 || achievements.length > 0 || Boolean(titleText);
-      const isExpanded = isExpandable && (expandedState.get(dungeonKey) === true);
-      const trackableItems = (dungeon.items || []).filter(isTrackable);
-      const completedCount = trackableItems.filter((item) => completionState[itemCompletionKey(dungeon.name, item.name)] === true).length;
+      const isExpanded = expandedState.get(dungeonKey) === true;
       const titleRecords = titleRecordsForDungeon(dungeon.name);
       const titleProgressState = loadTitleProgress();
       const completedTitles = titleRecords.filter((title) => titleProgressState?.[title.id]?.complete === true).length;
       const conquestComplete = conquestCompletionState[conquestCompletionKey(dungeon.name)] === true;
-      const conquestTotal = conquestMode ? 1 : 0;
+      const conquestTotal = 1;
       const overallTotal = illustrations.length + titleRecords.length + achievements.length + conquestTotal;
-      const overallDone = monsterDone + completedTitles + achievementDone + (conquestMode && conquestComplete ? 1 : 0);
+      const overallDone = monsterDone + completedTitles + achievementDone + (conquestComplete ? 1 : 0);
       const overallPct = overallTotal ? Math.round((overallDone / overallTotal) * 100) : 100;
       const overallHtml = `<div class="dungeon-overall-progress" data-overall-progress>
         <span><strong>Overall Progress</strong></span>
@@ -688,50 +624,39 @@
         <span><strong>Other</strong> ${grouped.other.length}</span>
       </div>`;
 
-      const codexCount = conquestMode ? 0 : (dungeon.items || []).filter((item) => item.codex && !isPlaceholderItem(item)).length;
-      const codexSubmeta = conquestMode ? "" : ` · ${codexCount} ${codexCount === 1 ? "codex" : "codex"}`;
 
-      const headerHtml = isExpandable ? `<button class="dungeon-toggle" type="button" aria-expanded="${isExpanded ? "true" : "false"}" title="${isExpanded ? "Return to summary" : "Show full list"} ${esc(dungeon.name)}">
+      const headerHtml = `<button class="dungeon-toggle" type="button" aria-expanded="${isExpanded ? "true" : "false"}" title="${isExpanded ? "Return to summary" : "Show full list"} ${esc(dungeon.name)}">
         <div class="dungeon-title-wrap">
           <div class="dungeon-name-row">
             <div class="dungeon-name">${esc(dungeon.name)}</div>
             ${meta ? `<span class="dungeon-meta-inline">${meta}</span>` : ""}
           </div>
-          <div class="dungeon-card-submeta">${illustrations.length} ${illustrations.length > 1 ? "illustrations" : "illustration"} · ${achievements.length} ${achievements.length > 1 ? "achievements" : "achievement"} · ${titleCount} ${titleCount > 1 ? "titles" : "title"}${codexSubmeta}</div>
+          <div class="dungeon-card-submeta">${illustrations.length} ${illustrations.length > 1 ? "illustrations" : "illustration"} · ${achievements.length} ${achievements.length > 1 ? "achievements" : "achievement"} · ${titleCount} ${titleCount > 1 ? "titles" : "title"}</div>
         </div>
         <span class="dungeon-head-right">
           <span class="level-badge">${esc(displayLevel(dungeon.level))}</span>
           <span class="collapse-chevron" aria-hidden="true">▼</span>
         </span>
-      </button>` : `<div class="dungeon-static-head">
-        <div class="dungeon-title-wrap">
-          <div class="dungeon-name-row">
-            <div class="dungeon-name">${esc(dungeon.name)}</div>
-            ${meta ? `<span class="dungeon-meta-inline">${meta}</span>` : ""}
-          </div>
-          <div class="dungeon-card-submeta">${illustrations.length} ${illustrations.length > 1 ? "illustrations" : "illustration"} · ${achievements.length} ${achievements.length > 1 ? "achievements" : "achievement"} · ${titleCount} ${titleCount > 1 ? "titles" : "title"}${codexSubmeta}</div>
-        </div>
-        <span class="level-badge">${esc(displayLevel(dungeon.level))}</span>
-      </div>`;
+      </button>`;
 
-      const conquestSectionHtml = conquestMode ? `<section class="dungeon-conquest-section enabled">
+      const conquestSectionHtml = `<section class="dungeon-conquest-section enabled">
         <div class="dungeon-conquest-head">
-          <div><strong>Dungeon Conquest</strong><span class="beta-badge">BETA</span></div>
+          <div><strong>Dungeon Conquest</strong></div>
           <label class="dungeon-conquest-check-row" data-conquest-key="${esc(conquestCompletionKey(dungeon.name))}">
             <input class="dungeon-conquest-check" type="checkbox" ${conquestComplete ? "checked" : ""} aria-label="Mark ${esc(dungeon.name)} Dungeon Conquest as completed">
             <span>Conquest complete</span>
           </label>
         </div>
-      </section>` : `<section class="dungeon-conquest-section disabled"><div class="dungeon-conquest-head"><div><strong>Dungeon Conquest</strong><span class="beta-badge">BETA</span></div><span class="conquest-disabled-note">Enable Dungeon Conquest (BETA) above to track this.</span></div></section>`;
+      </section>`;
 
       const cardContentHtml = `
         ${overallHtml}
         ${monsterSummaryHtml}
         ${summaryHtml}
-        ${isExpandable ? `<div class="dungeon-body">${monsterSectionHtml}${uniqueLootSectionHtml}${achievementSectionHtml}${columnsHtml}${titleNote}${scenarioHtml}${conquestSectionHtml}</div>` : ""}
+        <div class="dungeon-body">${monsterSectionHtml}${uniqueLootSectionHtml}${achievementSectionHtml}${columnsHtml}${titleNote}${scenarioHtml}${conquestSectionHtml}</div>
       `;
 
-      return `<article class="dungeon-card${isExpanded ? " expanded" : ""}${isExpandable ? " expandable" : ""}${hasDrops ? " has-drops" : " no-drops"}${conquestMode ? " conquest-mode" : ""}" data-category="${categoryFor(dungeon.level)}" data-dungeon-key="${esc(dungeonKey)}">
+      return `<article class="dungeon-card${isExpanded ? " expanded" : ""} expandable${hasDrops ? " has-drops" : " no-drops"}" data-category="${categoryFor(dungeon.level)}" data-dungeon-key="${esc(dungeonKey)}">
         <header class="dungeon-head">${headerHtml}</header>
         ${cardContentHtml}
       </article>`;
@@ -832,8 +757,8 @@
     const titleDone = titles.filter((title) => titleProgressState?.[title.id]?.complete === true).length;
     const achievements = achievementsFor(dungeon.name);
     const achievementDone = achievements.filter((achievement) => achievementCompletionState[achievementCompletionKey(dungeon.name, achievement)] === true).length;
-    const conquestDone = conquestMode && conquestCompletionState[conquestCompletionKey(dungeon.name)] === true ? 1 : 0;
-    const total = illustrations.length + titles.length + achievements.length + (conquestMode ? 1 : 0);
+    const conquestDone = conquestCompletionState[conquestCompletionKey(dungeon.name)] === true ? 1 : 0;
+    const total = illustrations.length + titles.length + achievements.length + 1;
     const done = monsterDone + titleDone + achievementDone + conquestDone;
     const pct = total ? Math.round((done / total) * 100) : 100;
     const row = card.querySelector("[data-overall-progress]");
@@ -930,28 +855,12 @@
       return;
     }
 
-    const checkbox = event.target.closest(".item-check");
-    if (!checkbox || checkbox.disabled) return;
-    const row = checkbox.closest(".item-row");
-    const key = row?.dataset.completionKey;
-    if (!key) return;
-    if (checkbox.checked) completionState[key] = true;
-    else delete completionState[key];
-    saveCompletion();
-    row.classList.toggle("completed", checkbox.checked);
-
-    const card = checkbox.closest(".dungeon-card");
-    const dungeonKey = card?.dataset.dungeonKey;
-    const dungeon = dungeons.find((entry) => normalize(entry.name) === dungeonKey);
-    if (dungeon) updateDungeonOverall(card, dungeon);
-    if (($("completion-status")?.value || "all") !== "all") render();
   });
 
   const progressToggle = $("progress-toggle");
   const progressToggleImage = $("progress-toggle-image");
   const progressPanel = $("progress-panel");
   const clearMonsterProgress = $("clear-monster-progress");
-  const conquestModeToggle = $("conquest-mode-toggle");
 
   function syncProgressToggleVisual() {
     if (!progressToggle || !progressPanel) return;
@@ -970,15 +879,6 @@
     if (willOpen) updateProgressSummary();
   });
 
-  if (conquestModeToggle) conquestModeToggle.checked = conquestMode;
-  document.body.classList.toggle("conquest-mode-active", conquestMode);
-  window.addEventListener("latale:conquest-mode-change", (event) => {
-    conquestMode = !!event.detail?.enabled;
-    if (conquestModeToggle) conquestModeToggle.checked = conquestMode;
-    document.body.classList.toggle("conquest-mode-active", conquestMode);
-    render();
-  });
-
   if (clearMonsterProgress) clearMonsterProgress.addEventListener("click", () => {
     if (!confirm("Clear all saved Monster Illustration progress for the Dungeons tab?")) return;
     for (const key of Object.keys(monsterCompletionState)) delete monsterCompletionState[key];
@@ -994,12 +894,11 @@
     updateProgressSummary();
   });
   window.addEventListener("storage", (event) => {
-    if ([TITLE_PROGRESS_KEY, CONQUEST_COMPLETION_KEY, CONQUEST_MODE_KEY].includes(event.key)) {
-      if (event.key === CONQUEST_MODE_KEY) {
-        conquestMode = localStorage.getItem(CONQUEST_MODE_KEY) === "1";
-        if (conquestModeToggle) conquestModeToggle.checked = conquestMode;
-        document.body.classList.toggle("conquest-mode-active", conquestMode);
-      }
+    if (event.key === CONQUEST_COMPLETION_KEY || event.key === null) {
+      for (const key of Object.keys(conquestCompletionState)) delete conquestCompletionState[key];
+      Object.assign(conquestCompletionState, loadConquestCompletion());
+    }
+    if ([TITLE_PROGRESS_KEY, CONQUEST_COMPLETION_KEY, null].includes(event.key)) {
       render();
     }
   });

@@ -1,7 +1,6 @@
 window.LT_FIELD_DATA = {
   "source": {
-    "monsters": "https://latale.wiki.gg/wiki/Monster_Illustrations",
-    "codex": "https://latale.wiki.gg/wiki/Item_Codex"
+    "monsters": "https://latale.wiki.gg/wiki/Monster_Illustrations"
   },
   "updated": "2026-12-22",
   "fields": {
@@ -32,7 +31,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Abyss Ruins"
         }
       ],
-      "codex": [],
       "wiki_order": 34
     },
     "Adrica": {
@@ -62,7 +60,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Adrica"
         }
       ],
-      "codex": [],
       "wiki_order": 103
     },
     "Aie Island": {
@@ -92,7 +89,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Aie Island"
         }
       ],
-      "codex": [],
       "wiki_order": 113
     },
     "Aircraft Crash Site": {
@@ -134,7 +130,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Aircraft Crash Site"
         }
       ],
-      "codex": [],
       "wiki_order": 76
     },
     "Aircraft Crash Site 3": {
@@ -146,7 +141,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Aircraft Crash Site 3"
         }
       ],
-      "codex": [],
       "wiki_order": 1
     },
     "Aki City": {
@@ -182,7 +176,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Aki City"
         }
       ],
-      "codex": [],
       "wiki_order": 92
     },
     "Amalrune Desert": {
@@ -212,7 +205,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Amalrune Desert"
         }
       ],
-      "codex": [],
       "wiki_order": 100
     },
     "Ancient Forest": {
@@ -236,13 +228,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Ancient Forest"
         }
       ],
-      "codex": [
-        {
-          "name": "FusuHusu Doll",
-          "category": "Other",
-          "sourceField": "Ancient Forest"
-        }
-      ],
       "wiki_order": 6
     },
     "Ant Cave": {
@@ -257,13 +242,6 @@ window.LT_FIELD_DATA = {
           "name": "Ant Queen",
           "group": "Lv. 81 ~ 100",
           "level": "Lv. 81 ~ 100",
-          "sourceField": "Ant Cave"
-        }
-      ],
-      "codex": [
-        {
-          "name": "Ant Soldier Hair",
-          "category": "Other",
           "sourceField": "Ant Cave"
         }
       ],
@@ -296,7 +274,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Aqua Garden"
         }
       ],
-      "codex": [],
       "wiki_order": 29
     },
     "Aquarium": {
@@ -323,28 +300,6 @@ window.LT_FIELD_DATA = {
           "name": "Shirena",
           "group": "Lv. 121 ~ 140",
           "level": "Lv. 121 ~ 140",
-          "sourceField": "Aquarium"
-        }
-      ],
-      "codex": [
-        {
-          "name": "Swellfish Doll",
-          "category": "Other",
-          "sourceField": "Aquarium"
-        },
-        {
-          "name": "Hameha Doll",
-          "category": "Other",
-          "sourceField": "Aquarium"
-        },
-        {
-          "name": "Shirena Doll",
-          "category": "Other",
-          "sourceField": "Aquarium"
-        },
-        {
-          "name": "Shachi Doll",
-          "category": "Other",
           "sourceField": "Aquarium"
         }
       ],
@@ -395,23 +350,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Arcadia"
         }
       ],
-      "codex": [
-        {
-          "name": "White Tiger Tail",
-          "category": "Other",
-          "sourceField": "Arcadia"
-        },
-        {
-          "name": "Monkey Tail",
-          "category": "Other",
-          "sourceField": "Arcadia"
-        },
-        {
-          "name": "Rough Tail Fur",
-          "category": "Other",
-          "sourceField": "Arcadia"
-        }
-      ],
       "wiki_order": 13
     },
     "Aurora Forest": {
@@ -447,18 +385,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Aurora Forest"
         }
       ],
-      "codex": [
-        {
-          "name": "Mutant Specter's Broken Sickle",
-          "category": "Other",
-          "sourceField": "Aurora Forest"
-        },
-        {
-          "name": "Mutant Specter's Ripped Collar",
-          "category": "Other",
-          "sourceField": "Aurora Forest"
-        }
-      ],
       "wiki_order": 87
     },
     "Aurora Forest 3": {
@@ -470,7 +396,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Aurora Forest 3"
         }
       ],
-      "codex": [],
       "wiki_order": 4
     },
     "Avalon": {
@@ -500,7 +425,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Avalon"
         }
       ],
-      "codex": [],
       "wiki_order": 111
     },
     "Base Snowfield": {
@@ -515,13 +439,6 @@ window.LT_FIELD_DATA = {
           "name": "Shaggy",
           "group": "Lv. 81 ~ 100",
           "level": "Lv. 81 ~ 100",
-          "sourceField": "Base Snowfield"
-        }
-      ],
-      "codex": [
-        {
-          "name": "Eldergain HP Yellow Gem (S)",
-          "category": "Other",
           "sourceField": "Base Snowfield"
         }
       ],
@@ -572,7 +489,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Behemoth's Stomach"
         }
       ],
-      "codex": [],
       "wiki_order": 21
     },
     "Bifrost": {
@@ -599,18 +515,6 @@ window.LT_FIELD_DATA = {
           "name": "Lightning",
           "group": "Lv. 141 ~ 160",
           "level": "Lv. 141 ~ 160",
-          "sourceField": "Bifrost"
-        }
-      ],
-      "codex": [
-        {
-          "name": "Lightning Doll",
-          "category": "Other",
-          "sourceField": "Bifrost"
-        },
-        {
-          "name": "Gotha Doll",
-          "category": "Other",
           "sourceField": "Bifrost"
         }
       ],
@@ -643,33 +547,10 @@ window.LT_FIELD_DATA = {
           "sourceField": "Bongolle Train"
         }
       ],
-      "codex": [],
       "wiki_order": 45
     },
     "Botanical Garden (Jiendia)": {
       "illustrations": [],
-      "codex": [
-        {
-          "name": "Fresh Leaf",
-          "category": "Other",
-          "sourceField": "Botanical Garden (Jiendia)"
-        },
-        {
-          "name": "Blue Rose",
-          "category": "Other",
-          "sourceField": "Botanical Garden (Jiendia)"
-        },
-        {
-          "name": "Seed Deed",
-          "category": "Other",
-          "sourceField": "Botanical Garden (Jiendia)"
-        },
-        {
-          "name": "Old Picture Book",
-          "category": "Other",
-          "sourceField": "Botanical Garden (Jiendia)"
-        }
-      ],
       "wiki_order": 1000000000
     },
     "Burning City": {
@@ -705,7 +586,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Burning City"
         }
       ],
-      "codex": [],
       "wiki_order": 99
     },
     "Cherry Lake": {
@@ -741,18 +621,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Cherry Lake"
         }
       ],
-      "codex": [
-        {
-          "name": "Soft Quality Tail",
-          "category": "Other",
-          "sourceField": "Cherry Lake"
-        },
-        {
-          "name": "Kobold Warrior Doll",
-          "category": "Other",
-          "sourceField": "Cherry Lake"
-        }
-      ],
       "wiki_order": 14
     },
     "Chunsik Castle": {
@@ -779,18 +647,6 @@ window.LT_FIELD_DATA = {
           "name": "Large Set",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "Chunsik Castle"
-        }
-      ],
-      "codex": [
-        {
-          "name": "Clown Doll (Pierrot)",
-          "category": "Other",
-          "sourceField": "Chunsik Castle"
-        },
-        {
-          "name": "Piper's Doll (Pierrot)",
-          "category": "Other",
           "sourceField": "Chunsik Castle"
         }
       ],
@@ -823,7 +679,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Chunsik Land"
         }
       ],
-      "codex": [],
       "wiki_order": 72
     },
     "Chunsik Tunnel": {
@@ -847,18 +702,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Chunsik Tunnel"
         }
       ],
-      "codex": [
-        {
-          "name": "DigDig Doll",
-          "category": "Other",
-          "sourceField": "Chunsik Tunnel"
-        },
-        {
-          "name": "Boku-Boku Doll",
-          "category": "Other",
-          "sourceField": "Chunsik Tunnel"
-        }
-      ],
       "wiki_order": 71
     },
     "Collapsed Tower": {
@@ -867,13 +710,6 @@ window.LT_FIELD_DATA = {
           "name": "Melted Container",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "Collapsed Tower"
-        }
-      ],
-      "codex": [
-        {
-          "name": "Dark Material",
-          "category": "Other",
           "sourceField": "Collapsed Tower"
         }
       ],
@@ -918,7 +754,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Cookie Garden"
         }
       ],
-      "codex": [],
       "wiki_order": 69
     },
     "Coral City": {
@@ -948,7 +783,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Coral City"
         }
       ],
-      "codex": [],
       "wiki_order": 98
     },
     "Coral Forest": {
@@ -1002,33 +836,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Coral Forest"
         }
       ],
-      "codex": [
-        {
-          "name": "Tree Stump",
-          "category": "Other",
-          "sourceField": "Coral Forest"
-        },
-        {
-          "name": "Candy of Nature's Power",
-          "category": "Other",
-          "sourceField": "Coral Forest"
-        },
-        {
-          "name": "Insect Tube",
-          "category": "Other",
-          "sourceField": "Coral Forest"
-        },
-        {
-          "name": "Gobust CPU",
-          "category": "Other",
-          "sourceField": "Coral Forest"
-        },
-        {
-          "name": "Thick Juice",
-          "category": "Other",
-          "sourceField": "Coral Forest"
-        }
-      ],
       "wiki_order": 73
     },
     "Crystal Moon Forest": {
@@ -1058,18 +865,10 @@ window.LT_FIELD_DATA = {
           "sourceField": "Crystal Moon Forest"
         }
       ],
-      "codex": [],
       "wiki_order": 115
     },
     "D labo bay - Asgard": {
       "illustrations": [],
-      "codex": [
-        {
-          "name": "Bloated Mink Feather",
-          "category": "Other",
-          "sourceField": "D labo bay - Asgard"
-        }
-      ],
       "wiki_order": 1000000000
     },
     "D-Labo": {
@@ -1093,18 +892,10 @@ window.LT_FIELD_DATA = {
           "sourceField": "D-Labo"
         }
       ],
-      "codex": [],
       "wiki_order": 56
     },
     "D-Labo 6": {
       "illustrations": [],
-      "codex": [
-        {
-          "name": "Loki Doll",
-          "category": "Other",
-          "sourceField": "D-Labo 6"
-        }
-      ],
       "wiki_order": 1000000000
     },
     "Dark Forest": {
@@ -1131,13 +922,6 @@ window.LT_FIELD_DATA = {
           "name": "Walking Flower",
           "group": "Lv. 41 ~ 60",
           "level": "Lv. 41 ~ 60",
-          "sourceField": "Dark Forest"
-        }
-      ],
-      "codex": [
-        {
-          "name": "Walking Flower Doll",
-          "category": "Other",
           "sourceField": "Dark Forest"
         }
       ],
@@ -1200,38 +984,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Dark Moon Castle"
         }
       ],
-      "codex": [
-        {
-          "name": "Mithril Critical Red Gem (S)",
-          "category": "Other",
-          "sourceField": "Dark Moon Castle"
-        },
-        {
-          "name": "Blue Paper Doll",
-          "category": "Other",
-          "sourceField": "Dark Moon Castle"
-        },
-        {
-          "name": "Red Paper Doll",
-          "category": "Other",
-          "sourceField": "Dark Moon Castle"
-        },
-        {
-          "name": "Violet Paper Doll",
-          "category": "Other",
-          "sourceField": "Dark Moon Castle"
-        },
-        {
-          "name": "Black Paper Doll",
-          "category": "Other",
-          "sourceField": "Dark Moon Castle"
-        },
-        {
-          "name": "White Paper Doll",
-          "category": "Other",
-          "sourceField": "Dark Moon Castle"
-        }
-      ],
       "wiki_order": 16
     },
     "Deborah Snowfield": {
@@ -1267,7 +1019,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Deborah Snowfield"
         }
       ],
-      "codex": [],
       "wiki_order": 109
     },
     "Desert Area": {
@@ -1309,28 +1060,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Desert Area"
         }
       ],
-      "codex": [
-        {
-          "name": "Prispring Tail",
-          "category": "Other",
-          "sourceField": "Desert Area"
-        },
-        {
-          "name": "Bloody Cube Doll",
-          "category": "Other",
-          "sourceField": "Desert Area"
-        },
-        {
-          "name": "Prispring Doll",
-          "category": "Other",
-          "sourceField": "Desert Area"
-        },
-        {
-          "name": "Liquid Cube Doll",
-          "category": "Other",
-          "sourceField": "Desert Area"
-        }
-      ],
       "wiki_order": 18
     },
     "Devil's Mountain": {
@@ -1360,7 +1089,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Devil's Mountain"
         }
       ],
-      "codex": [],
       "wiki_order": 89
     },
     "Doll Street": {
@@ -1390,18 +1118,10 @@ window.LT_FIELD_DATA = {
           "sourceField": "Doll Street"
         }
       ],
-      "codex": [],
       "wiki_order": 96
     },
     "Dragon Lair": {
       "illustrations": [],
-      "codex": [
-        {
-          "name": "Mithril Speed Red Gem (S)",
-          "category": "Other",
-          "sourceField": "Dragon Lair"
-        }
-      ],
       "wiki_order": 1000000000
     },
     "East El Anoir Plains": {
@@ -1461,13 +1181,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "East El Anoir Plains"
         }
       ],
-      "codex": [
-        {
-          "name": "Imperial Puppy Tail",
-          "category": "Other",
-          "sourceField": "East El Anoir Plains"
-        }
-      ],
       "wiki_order": 55
     },
     "Egg Castle": {
@@ -1509,7 +1222,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Egg Castle"
         }
       ],
-      "codex": [],
       "wiki_order": 51
     },
     "Eidos The Sanctuary": {
@@ -1539,7 +1251,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Eidos The Sanctuary"
         }
       ],
-      "codex": [],
       "wiki_order": 108
     },
     "El Anoir Mountains": {
@@ -1617,38 +1328,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "El Anoir Mountains"
         }
       ],
-      "codex": [
-        {
-          "name": "Fiery Obia's Fluffy Tail",
-          "category": "Other",
-          "sourceField": "El Anoir Mountains"
-        },
-        {
-          "name": "Griffon Hair",
-          "category": "Other",
-          "sourceField": "El Anoir Mountains"
-        },
-        {
-          "name": "Griffon Tail Hair",
-          "category": "Other",
-          "sourceField": "El Anoir Mountains"
-        },
-        {
-          "name": "Wingring Doll",
-          "category": "Other",
-          "sourceField": "El Anoir Mountains"
-        },
-        {
-          "name": "Diaring Doll",
-          "category": "Other",
-          "sourceField": "El Anoir Mountains"
-        },
-        {
-          "name": "Heartring Doll",
-          "category": "Other",
-          "sourceField": "El Anoir Mountains"
-        }
-      ],
       "wiki_order": 57
     },
     "Elysia": {
@@ -1678,7 +1357,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Elysia"
         }
       ],
-      "codex": [],
       "wiki_order": 116
     },
     "Empyrean": {
@@ -1699,18 +1377,6 @@ window.LT_FIELD_DATA = {
           "name": "Moran",
           "group": "Lv. 101 ~ 120",
           "level": "Lv. 101 ~ 120",
-          "sourceField": "Empyrean"
-        }
-      ],
-      "codex": [
-        {
-          "name": "YoNang's Doll",
-          "category": "Other",
-          "sourceField": "Empyrean"
-        },
-        {
-          "name": "Goongi's Doll",
-          "category": "Other",
           "sourceField": "Empyrean"
         }
       ],
@@ -1743,23 +1409,10 @@ window.LT_FIELD_DATA = {
           "sourceField": "Factory"
         }
       ],
-      "codex": [],
       "wiki_order": 68
     },
     "Fairy Forest": {
       "illustrations": [],
-      "codex": [
-        {
-          "name": "Wizard Doll",
-          "category": "Other",
-          "sourceField": "Fairy Forest"
-        },
-        {
-          "name": "Jijel Doll",
-          "category": "Other",
-          "sourceField": "Fairy Forest"
-        }
-      ],
       "wiki_order": 1000000000
     },
     "Field Area": {
@@ -1774,13 +1427,6 @@ window.LT_FIELD_DATA = {
           "name": "Psyche",
           "group": "Lv. 1 ~ 20",
           "level": "Lv. 1 ~ 20",
-          "sourceField": "Field Area"
-        }
-      ],
-      "codex": [
-        {
-          "name": "Silk Worm Doll",
-          "category": "Other",
           "sourceField": "Field Area"
         }
       ],
@@ -1819,7 +1465,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Floating City"
         }
       ],
-      "codex": [],
       "wiki_order": 67
     },
     "Flower Valley": {
@@ -1843,7 +1488,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Flower Valley"
         }
       ],
-      "codex": [],
       "wiki_order": 59
     },
     "Foe Mansion": {
@@ -1864,13 +1508,6 @@ window.LT_FIELD_DATA = {
           "name": "Specter",
           "group": "Lv. 61 ~ 80",
           "level": "Lv. 61 ~ 80",
-          "sourceField": "Foe Mansion"
-        }
-      ],
-      "codex": [
-        {
-          "name": "Specter Doll",
-          "category": "Other",
           "sourceField": "Foe Mansion"
         }
       ],
@@ -1903,7 +1540,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Forest Area"
         }
       ],
-      "codex": [],
       "wiki_order": 5
     },
     "Forgotten Fields": {
@@ -1933,7 +1569,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Forgotten Fields"
         }
       ],
-      "codex": [],
       "wiki_order": 77
     },
     "Glaston Admin Area": {
@@ -1957,7 +1592,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Glaston Admin Area"
         }
       ],
-      "codex": [],
       "wiki_order": 122
     },
     "Hangar": {
@@ -1978,18 +1612,6 @@ window.LT_FIELD_DATA = {
           "name": "Fenrir",
           "group": "Lv. 141 ~ 160",
           "level": "Lv. 141 ~ 160",
-          "sourceField": "Hangar"
-        }
-      ],
-      "codex": [
-        {
-          "name": "Garter Doll",
-          "category": "Other",
-          "sourceField": "Hangar"
-        },
-        {
-          "name": "Belt Doll",
-          "category": "Other",
           "sourceField": "Hangar"
         }
       ],
@@ -2022,7 +1644,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Invernell Ruins"
         }
       ],
-      "codex": [],
       "wiki_order": 119
     },
     "Jade Forest": {
@@ -2076,23 +1697,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Jade Forest"
         }
       ],
-      "codex": [
-        {
-          "name": "Blue Shampoo Bottle",
-          "category": "Other",
-          "sourceField": "Jade Forest"
-        },
-        {
-          "name": "White Digested Waste",
-          "category": "Other",
-          "sourceField": "Jade Forest"
-        },
-        {
-          "name": "White Storybook",
-          "category": "Other",
-          "sourceField": "Jade Forest"
-        }
-      ],
       "wiki_order": 81
     },
     "Jude Capital": {
@@ -2128,7 +1732,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Jude Capital"
         }
       ],
-      "codex": [],
       "wiki_order": 93
     },
     "Jungle Area": {
@@ -2164,13 +1767,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Jungle Area"
         }
       ],
-      "codex": [
-        {
-          "name": "Mountain Kong Doll",
-          "category": "Other",
-          "sourceField": "Jungle Area"
-        }
-      ],
       "wiki_order": 25
     },
     "Jungle Area Ktuka Ruins": {
@@ -2194,18 +1790,10 @@ window.LT_FIELD_DATA = {
           "sourceField": "Jungle Area Ktuka Ruins"
         }
       ],
-      "codex": [],
       "wiki_order": 26
     },
     "Jungle area": {
       "illustrations": [],
-      "codex": [
-        {
-          "name": "Feather",
-          "category": "Other",
-          "sourceField": "Jungle area"
-        }
-      ],
       "wiki_order": 1000000000
     },
     "Knossos Field": {
@@ -2235,7 +1823,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Knossos Field"
         }
       ],
-      "codex": [],
       "wiki_order": 110
     },
     "Ktuka Ruins": {
@@ -2271,13 +1858,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Ktuka Ruins"
         }
       ],
-      "codex": [
-        {
-          "name": "Hummingbird Doll",
-          "category": "Other",
-          "sourceField": "Ktuka Ruins"
-        }
-      ],
       "wiki_order": 27
     },
     "Ktuka Underworld": {
@@ -2301,7 +1881,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Ktuka Underworld"
         }
       ],
-      "codex": [],
       "wiki_order": 32
     },
     "LaChouette Slums": {
@@ -2331,7 +1910,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "LaChouette Slums"
         }
       ],
-      "codex": [],
       "wiki_order": 121
     },
     "Laran Road": {
@@ -2361,7 +1939,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Laran Road"
         }
       ],
-      "codex": [],
       "wiki_order": 117
     },
     "Liliput": {
@@ -2403,7 +1980,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Liliput"
         }
       ],
-      "codex": [],
       "wiki_order": 50
     },
     "Lindos, Sacred Place": {
@@ -2427,7 +2003,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Lindos, Sacred Place"
         }
       ],
-      "codex": [],
       "wiki_order": 124
     },
     "Marin Island": {
@@ -2469,7 +2044,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Marin Island"
         }
       ],
-      "codex": [],
       "wiki_order": 88
     },
     "Monster Tower": {
@@ -2535,7 +2109,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Monster Tower"
         }
       ],
-      "codex": [],
       "wiki_order": 63
     },
     "Monster Tree Hill": {
@@ -2565,7 +2138,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Monster Tree Hill"
         }
       ],
-      "codex": [],
       "wiki_order": 102
     },
     "Moros": {
@@ -2595,7 +2167,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Moros"
         }
       ],
-      "codex": [],
       "wiki_order": 105
     },
     "Mossy Temple": {
@@ -2661,7 +2232,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Mossy Temple"
         }
       ],
-      "codex": [],
       "wiki_order": 80
     },
     "Mountain Area": {
@@ -2703,33 +2273,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Mountain Area"
         }
       ],
-      "codex": [
-        {
-          "name": "Soft Tail",
-          "category": "Other",
-          "sourceField": "Mountain Area"
-        },
-        {
-          "name": "Tiger Tail",
-          "category": "Other",
-          "sourceField": "Mountain Area"
-        },
-        {
-          "name": "Gumiho Tail",
-          "category": "Other",
-          "sourceField": "Mountain Area"
-        },
-        {
-          "name": "Moul-Moul Tail",
-          "category": "Other",
-          "sourceField": "Mountain Area"
-        },
-        {
-          "name": "Bear Wolf Tail",
-          "category": "Other",
-          "sourceField": "Mountain Area"
-        }
-      ],
       "wiki_order": 10
     },
     "Mountain Cave": {
@@ -2741,7 +2284,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Mountain Cave"
         }
       ],
-      "codex": [],
       "wiki_order": 11
     },
     "Mushroom Forest": {
@@ -2783,7 +2325,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Mushroom Forest"
         }
       ],
-      "codex": [],
       "wiki_order": 86
     },
     "Nightmare Village": {
@@ -2831,7 +2372,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Nightmare Village"
         }
       ],
-      "codex": [],
       "wiki_order": 43
     },
     "North El Anoir Plains": {
@@ -2885,13 +2425,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "North El Anoir Plains"
         }
       ],
-      "codex": [
-        {
-          "name": "Old Feather",
-          "category": "Other",
-          "sourceField": "North El Anoir Plains"
-        }
-      ],
       "wiki_order": 75
     },
     "Orca Beach": {
@@ -2912,13 +2445,6 @@ window.LT_FIELD_DATA = {
           "name": "Sea Star",
           "group": "Lv. 61 ~ 80",
           "level": "Lv. 61 ~ 80",
-          "sourceField": "Orca Beach"
-        }
-      ],
-      "codex": [
-        {
-          "name": "Sea Star Doll",
-          "category": "Other",
           "sourceField": "Orca Beach"
         }
       ],
@@ -2951,7 +2477,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Orcarium"
         }
       ],
-      "codex": [],
       "wiki_order": 114
     },
     "Oscar Road": {
@@ -2975,7 +2500,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Oscar Road"
         }
       ],
-      "codex": [],
       "wiki_order": 123
     },
     "Owl Castle": {
@@ -3011,28 +2535,10 @@ window.LT_FIELD_DATA = {
           "sourceField": "Owl Castle"
         }
       ],
-      "codex": [],
       "wiki_order": 39
     },
     "Phantom Genesis": {
       "illustrations": [],
-      "codex": [
-        {
-          "name": "FaElemental Intensity Power Metal Piece",
-          "category": "Other",
-          "sourceField": "Phantom Genesis"
-        },
-        {
-          "name": "Weak Power Metal Piece",
-          "category": "Other",
-          "sourceField": "Phantom Genesis"
-        },
-        {
-          "name": "Dim Power Metal Piece",
-          "category": "Other",
-          "sourceField": "Phantom Genesis"
-        }
-      ],
       "wiki_order": 1000000000
     },
     "Phantom Ship": {
@@ -3050,7 +2556,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Phantom Ship"
         }
       ],
-      "codex": [],
       "wiki_order": 24
     },
     "Phobos": {
@@ -3080,7 +2585,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Phobos"
         }
       ],
-      "codex": [],
       "wiki_order": 107
     },
     "Pneumia": {
@@ -3110,7 +2614,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Pneumia"
         }
       ],
-      "codex": [],
       "wiki_order": 112
     },
     "Pyramid": {
@@ -3158,7 +2661,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Pyramid"
         }
       ],
-      "codex": [],
       "wiki_order": 19
     },
     "Quartz Cave": {
@@ -3224,23 +2726,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Quartz Cave"
         }
       ],
-      "codex": [
-        {
-          "name": "Black Village Toy Piece",
-          "category": "Other",
-          "sourceField": "Quartz Cave"
-        },
-        {
-          "name": "Red Golem Blueprint",
-          "category": "Other",
-          "sourceField": "Quartz Cave"
-        },
-        {
-          "name": "Purple Sleeping Socks",
-          "category": "Other",
-          "sourceField": "Quartz Cave"
-        }
-      ],
       "wiki_order": 82
     },
     "Red Crop Field": {
@@ -3258,7 +2743,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Red Crop Field"
         }
       ],
-      "codex": [],
       "wiki_order": 12
     },
     "Royal Dragon Palace": {
@@ -3294,7 +2778,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Royal Dragon Palace"
         }
       ],
-      "codex": [],
       "wiki_order": 85
     },
     "Royal Dragon Place 3": {
@@ -3306,7 +2789,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Royal Dragon Place 3"
         }
       ],
-      "codex": [],
       "wiki_order": 3
     },
     "Salar Coast": {
@@ -3330,7 +2812,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Salar Coast"
         }
       ],
-      "codex": [],
       "wiki_order": 125
     },
     "Saurus Field": {
@@ -3378,39 +2859,10 @@ window.LT_FIELD_DATA = {
           "sourceField": "Saurus Field"
         }
       ],
-      "codex": [
-        {
-          "name": "PurpleHusu's Broken Tail",
-          "category": "Other",
-          "sourceField": "Saurus Field"
-        },
-        {
-          "name": "PurpleHusu Doll",
-          "category": "Other",
-          "sourceField": "Saurus Field"
-        }
-      ],
       "wiki_order": 30
     },
     "Savannah (Jiendia)": {
       "illustrations": [],
-      "codex": [
-        {
-          "name": "Old Leaf Fossil",
-          "category": "Other",
-          "sourceField": "Savannah (Jiendia)"
-        },
-        {
-          "name": "Old Ancient Coin",
-          "category": "Other",
-          "sourceField": "Savannah (Jiendia)"
-        },
-        {
-          "name": "Old Animal Tooth",
-          "category": "Other",
-          "sourceField": "Savannah (Jiendia)"
-        }
-      ],
       "wiki_order": 1000000000
     },
     "Scrap Valey Entrance": {
@@ -3422,7 +2874,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Scrap Valey Entrance"
         }
       ],
-      "codex": [],
       "wiki_order": 60
     },
     "Scrap Valley Entrance": {
@@ -3446,7 +2897,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Scrap Valley Entrance"
         }
       ],
-      "codex": [],
       "wiki_order": 42
     },
     "Scrap Valley Exit": {
@@ -3470,44 +2920,14 @@ window.LT_FIELD_DATA = {
           "sourceField": "Scrap Valley Exit"
         }
       ],
-      "codex": [],
       "wiki_order": 70
     },
     "Silver Ivy Mansion": {
       "illustrations": [],
-      "codex": [
-        {
-          "name": "Star Dwarf Janitor Doll",
-          "category": "Other",
-          "sourceField": "Silver Ivy Mansion"
-        },
-        {
-          "name": "Star Dwarf Collector Doll",
-          "category": "Other",
-          "sourceField": "Silver Ivy Mansion"
-        },
-        {
-          "name": "Star Dwarf Scholar Doll",
-          "category": "Other",
-          "sourceField": "Silver Ivy Mansion"
-        }
-      ],
       "wiki_order": 1000000000
     },
     "Snowfield": {
       "illustrations": [],
-      "codex": [
-        {
-          "name": "Shaggy Tail",
-          "category": "Other",
-          "sourceField": "Snowfield"
-        },
-        {
-          "name": "Shaggy Doll",
-          "category": "Other",
-          "sourceField": "Snowfield"
-        }
-      ],
       "wiki_order": 1000000000
     },
     "Solar Farm": {
@@ -3531,7 +2951,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Solar Farm"
         }
       ],
-      "codex": [],
       "wiki_order": 54
     },
     "Soprano Snowfield": {
@@ -3549,7 +2968,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Soprano Snowfield"
         }
       ],
-      "codex": [],
       "wiki_order": 36
     },
     "South El Anoir Plains": {
@@ -3609,13 +3027,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "South El Anoir Plains"
         }
       ],
-      "codex": [
-        {
-          "name": "Obia Doll",
-          "category": "Other",
-          "sourceField": "South El Anoir Plains"
-        }
-      ],
       "wiki_order": 46
     },
     "Spooky Village": {
@@ -3651,7 +3062,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Spooky Village"
         }
       ],
-      "codex": [],
       "wiki_order": 15
     },
     "Star Dwarf Warehouse": {
@@ -3675,7 +3085,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Star Dwarf Warehouse"
         }
       ],
-      "codex": [],
       "wiki_order": 58
     },
     "Stardust Plains": {
@@ -3717,7 +3126,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Stardust Plains"
         }
       ],
-      "codex": [],
       "wiki_order": 65
     },
     "Storm Watcher Ruins": {
@@ -3777,18 +3185,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Storm Watcher Ruins"
         }
       ],
-      "codex": [
-        {
-          "name": "Yellow Bee Wing",
-          "category": "Other",
-          "sourceField": "Storm Watcher Ruins"
-        },
-        {
-          "name": "Fluffy White Tail",
-          "category": "Other",
-          "sourceField": "Storm Watcher Ruins"
-        }
-      ],
       "wiki_order": 83
     },
     "Storm Watcher Ruins 3": {
@@ -3800,7 +3196,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Storm Watcher Ruins 3"
         }
       ],
-      "codex": [],
       "wiki_order": 2
     },
     "Sunsent Plains": {
@@ -3830,33 +3225,10 @@ window.LT_FIELD_DATA = {
           "sourceField": "Sunsent Plains"
         }
       ],
-      "codex": [],
       "wiki_order": 79
     },
     "Sunset Plains": {
       "illustrations": [],
-      "codex": [
-        {
-          "name": "Cyber Carbuncle Doll",
-          "category": "Other",
-          "sourceField": "Sunset Plains"
-        },
-        {
-          "name": "Hungry Gnoll Doll",
-          "category": "Other",
-          "sourceField": "Sunset Plains"
-        },
-        {
-          "name": "Tough Gnoll Doll",
-          "category": "Other",
-          "sourceField": "Sunset Plains"
-        },
-        {
-          "name": "Kingless Knight's Doll",
-          "category": "Other",
-          "sourceField": "Sunset Plains"
-        }
-      ],
       "wiki_order": 1000000000
     },
     "Temple Courtyard": {
@@ -3886,7 +3258,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Temple Courtyard"
         }
       ],
-      "codex": [],
       "wiki_order": 90
     },
     "Temple Interior": {
@@ -3922,23 +3293,10 @@ window.LT_FIELD_DATA = {
           "sourceField": "Temple Interior"
         }
       ],
-      "codex": [],
       "wiki_order": 91
     },
     "Temple Pluton": {
       "illustrations": [],
-      "codex": [
-        {
-          "name": "Goblin King Hair",
-          "category": "Other",
-          "sourceField": "Temple Pluton"
-        },
-        {
-          "name": "Bogle Doll",
-          "category": "Other",
-          "sourceField": "Temple Pluton"
-        }
-      ],
       "wiki_order": 1000000000
     },
     "Temple of Pluton": {
@@ -3971,13 +3329,6 @@ window.LT_FIELD_DATA = {
           "name": "King Goblin",
           "group": "Lv. 1 ~ 20",
           "level": "Lv. 1 ~ 20",
-          "sourceField": "Temple of Pluton"
-        }
-      ],
-      "codex": [
-        {
-          "name": "Mithril Strength Red Gem (S)",
-          "category": "Other",
           "sourceField": "Temple of Pluton"
         }
       ],
@@ -4016,7 +3367,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "The Tallest Tree"
         }
       ],
-      "codex": [],
       "wiki_order": 31
     },
     "Tiger Temple": {
@@ -4064,7 +3414,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Tiger Temple"
         }
       ],
-      "codex": [],
       "wiki_order": 41
     },
     "Toad Hill": {
@@ -4094,7 +3443,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Toad Hill"
         }
       ],
-      "codex": [],
       "wiki_order": 37
     },
     "Toad Seashore": {
@@ -4106,7 +3454,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Toad Seashore"
         }
       ],
-      "codex": [],
       "wiki_order": 35
     },
     "Treasure Beach": {
@@ -4142,7 +3489,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Treasure Beach"
         }
       ],
-      "codex": [],
       "wiki_order": 94
     },
     "Twilight Cornfield": {
@@ -4178,7 +3524,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Twilight Cornfield"
         }
       ],
-      "codex": [],
       "wiki_order": 84
     },
     "Undercity Construction": {
@@ -4220,7 +3565,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Undercity Construction"
         }
       ],
-      "codex": [],
       "wiki_order": 101
     },
     "Underworld Canal": {
@@ -4241,13 +3585,6 @@ window.LT_FIELD_DATA = {
           "name": "Demon Goblin",
           "group": "Lv. 121 ~ 140",
           "level": "Lv. 121 ~ 140",
-          "sourceField": "Underworld Canal"
-        }
-      ],
-      "codex": [
-        {
-          "name": "Demon Goblin Hair",
-          "category": "Other",
           "sourceField": "Underworld Canal"
         }
       ],
@@ -4274,44 +3611,14 @@ window.LT_FIELD_DATA = {
           "sourceField": "Underworld Cave"
         }
       ],
-      "codex": [],
       "wiki_order": 8
     },
     "Valhalla": {
       "illustrations": [],
-      "codex": [
-        {
-          "name": "Valkyrie Doll",
-          "category": "Other",
-          "sourceField": "Valhalla"
-        }
-      ],
       "wiki_order": 1000000000
     },
     "Vanaheimr": {
       "illustrations": [],
-      "codex": [
-        {
-          "name": "Blue Constellation Handkerchief",
-          "category": "Other",
-          "sourceField": "Vanaheimr"
-        },
-        {
-          "name": "Blue Bead Ornament",
-          "category": "Other",
-          "sourceField": "Vanaheimr"
-        },
-        {
-          "name": "Amber Bead Ornament",
-          "category": "Other",
-          "sourceField": "Vanaheimr"
-        },
-        {
-          "name": "Broken Soul Doll",
-          "category": "Other",
-          "sourceField": "Vanaheimr"
-        }
-      ],
       "wiki_order": 1000000000
     },
     "Vanaheimr - Wailing Coast": {
@@ -4329,7 +3636,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Vanaheimr - Wailing Coast"
         }
       ],
-      "codex": [],
       "wiki_order": 66
     },
     "Vayuna Canyon": {
@@ -4359,7 +3665,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Vayuna Canyon"
         }
       ],
-      "codex": [],
       "wiki_order": 120
     },
     "Velfa Library": {
@@ -4395,7 +3700,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Velfa Library"
         }
       ],
-      "codex": [],
       "wiki_order": 64
     },
     "Vigrid": {
@@ -4425,18 +3729,10 @@ window.LT_FIELD_DATA = {
           "sourceField": "Vigrid"
         }
       ],
-      "codex": [],
       "wiki_order": 118
     },
     "Wailing Coast": {
       "illustrations": [],
-      "codex": [
-        {
-          "name": "Demon King's Oil",
-          "category": "Other",
-          "sourceField": "Wailing Coast"
-        }
-      ],
       "wiki_order": 1000000000
     },
     "Waterlily Forest": {
@@ -4466,7 +3762,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Waterlily Forest"
         }
       ],
-      "codex": [],
       "wiki_order": 97
     },
     "Webfoot Octopus Temple": {
@@ -4526,43 +3821,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Webfoot Octopus Temple"
         }
       ],
-      "codex": [
-        {
-          "name": "Sunny Tail",
-          "category": "Other",
-          "sourceField": "Webfoot Octopus Temple"
-        },
-        {
-          "name": "Sunny Hair",
-          "category": "Other",
-          "sourceField": "Webfoot Octopus Temple"
-        },
-        {
-          "name": "Gangster Cat's Tail",
-          "category": "Other",
-          "sourceField": "Webfoot Octopus Temple"
-        },
-        {
-          "name": "Hamster Slime Doll",
-          "category": "Other",
-          "sourceField": "Webfoot Octopus Temple"
-        },
-        {
-          "name": "Turban Shell Octopus Doll",
-          "category": "Other",
-          "sourceField": "Webfoot Octopus Temple"
-        },
-        {
-          "name": "Webfoot Octopus Mask Doll",
-          "category": "Other",
-          "sourceField": "Webfoot Octopus Temple"
-        },
-        {
-          "name": "Pirate Cat Doll",
-          "category": "Other",
-          "sourceField": "Webfoot Octopus Temple"
-        }
-      ],
       "wiki_order": 48
     },
     "Webfoot Octopus Temple 3": {
@@ -4574,7 +3832,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Webfoot Octopus Temple 3"
         }
       ],
-      "codex": [],
       "wiki_order": 0
     },
     "West El Anoir Plains": {
@@ -4628,7 +3885,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "West El Anoir Plains"
         }
       ],
-      "codex": [],
       "wiki_order": 49
     },
     "Whispering Hill": {
@@ -4652,7 +3908,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Whispering Hill"
         }
       ],
-      "codex": [],
       "wiki_order": 126
     },
     "White Chapel": {
@@ -4673,13 +3928,6 @@ window.LT_FIELD_DATA = {
           "name": "Erazer",
           "group": "Lv. 161 ~ 180",
           "level": "Lv. 161 ~ 180",
-          "sourceField": "White Chapel"
-        }
-      ],
-      "codex": [
-        {
-          "name": "Operster Doll",
-          "category": "Other",
           "sourceField": "White Chapel"
         }
       ],
@@ -4712,7 +3960,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "White Chapel Alley"
         }
       ],
-      "codex": [],
       "wiki_order": 62
     },
     "White Cole Canyon": {
@@ -4748,7 +3995,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "White Cole Canyon"
         }
       ],
-      "codex": [],
       "wiki_order": 95
     },
     "Xenadia Earth Garden Central Area": {
@@ -4766,7 +4012,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Xenadia Earth Garden Central Area"
         }
       ],
-      "codex": [],
       "wiki_order": 33
     },
     "Xenadia: Earth Garden Ruins": {
@@ -4778,7 +4023,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Xenadia: Earth Garden Ruins"
         }
       ],
-      "codex": [],
       "wiki_order": 40
     },
     "Zerenis Hill": {
@@ -4808,7 +4052,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Zerenis Hill"
         }
       ],
-      "codex": [],
       "wiki_order": 104
     },
     "Zisk Plains": {
@@ -4838,7 +4081,6 @@ window.LT_FIELD_DATA = {
           "sourceField": "Zisk Plains"
         }
       ],
-      "codex": [],
       "wiki_order": 106
     }
   }

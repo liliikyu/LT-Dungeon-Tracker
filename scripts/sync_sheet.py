@@ -2,7 +2,7 @@
 """Sync normalized Google Sheet tabs into assets/data.js.
 
 ``dungeon_id`` + ``dungeon_drop`` remain the source of truth for dungeon identity,
-entries, drops/codex rows, and title-material relationships.
+entries, drops, and title-material relationships.
 ``title_id`` is the canonical source of truth for title metadata, including title name,
 unlock type, exchange path, title-set membership, reputation, Ely, and coupon data.
 ``title_set_id`` resolves title-set IDs to display names.
@@ -189,7 +189,6 @@ def add_item(items: list[dict], name: str, **flags) -> None:
         existing = {
             "_key": key,
             "name": name,
-            "codex": False,
             "titleMaterial": False,
             "badge5Material": False,
         }
@@ -198,7 +197,7 @@ def add_item(items: list[dict], name: str, **flags) -> None:
         r"\((?:Event|ETC|Consume|Equipment)\)\s*$", existing["name"], re.I
     ):
         existing["name"] = name
-    for flag_name in ("codex", "titleMaterial", "badge5Material"):
+    for flag_name in ("titleMaterial", "badge5Material"):
         existing[flag_name] = existing[flag_name] or bool(flags.get(flag_name))
 
 
@@ -335,7 +334,6 @@ def build_data(
 
         items: list[dict] = []
         drops: list[str] = []
-        codex_items: list[str] = []
         badge_materials: list[str] = []
 
         for row in rows:
@@ -345,21 +343,19 @@ def build_data(
                 if item_name not in drops:
                     drops.append(item_name)
 
-                codex = is_truthy(row.get("codex_material"))
-                codex_name = clean_text(row.get("codex_name")) or item_name
-                row_category = clean_text(row.get("codex_category")) if codex else None
-                display_category = row_category or category_from_item_type(item_type)
-                codex_display = with_type_suffix(codex_name, display_category) if codex else ""
+                legacy_only = is_truthy(row.get("codex_material"))
                 row_title_id = clean_text(row.get("title_id"))
                 row_title_meta = title_meta_by_id.get(row_title_id, {}) if row_title_id else {}
                 title_material = row_title_meta.get("unlockType") == "material" and bool(row_title_id)
                 upgrade_targets = [clean_text(row.get(col)) for col in UPGRADE_COLUMNS if clean_text(row.get(col))]
                 badge5 = any(str(target).lower().endswith("_badge_5") for target in upgrade_targets)
 
-                display_name = codex_display or with_type_suffix(item_name, display_category)
-                add_item(items, display_name, codex=codex, titleMaterial=title_material, badge5Material=badge5)
-                if codex and codex_display and codex_display not in codex_items:
-                    codex_items.append(codex_display)
+                display_name = with_type_suffix(item_name, category_from_item_type(item_type))
+                if not legacy_only or title_material or badge5 or item_name in {
+                    "Odd Magical Ring", "Odd Magical Bracelet", "Bollywood Treasure Box",
+                    "Black Rose Ornament", "Kyrie's Fang", "Windy Seed Jewel Fragment", "Windy Seed Jewel Frrament",
+                }:
+                    add_item(items, display_name, titleMaterial=title_material, badge5Material=badge5)
                 if badge5 and item_name not in badge_materials:
                     badge_materials.append(item_name)
 
@@ -377,7 +373,7 @@ def build_data(
 
                 if title.get("unlockType") == "material" and item_name:
                     title_material_name = with_type_suffix(
-                        item_name, clean_text(row.get("codex_category")) or category_from_item_type(item_type)
+                        item_name, category_from_item_type(item_type)
                     )
                     if title_material_name not in title["materials"]:
                         title["materials"].append(title_material_name)
@@ -414,13 +410,11 @@ def build_data(
             ],
             "drops": drops,
             "badgeMaterials": badge_materials,
-            "codexItems": codex_items,
             "loot": [
                 {
                     key: value
                     for key, value in {
                         "name": item["name"],
-                        "codex": item["codex"],
                         "titleMaterial": item["titleMaterial"],
                         "badge5Material": item["badge5Material"],
                         "awakeningQuesting": item.get("awakeningQuesting"),
@@ -456,7 +450,7 @@ def build_upcoming_items(rows: list[list[str]]) -> list[dict]:
     items = []
     for row in records:
         item_id = clean_text(row.get("item_id"))
-        if not item_id:
+        if not item_id or (clean_text(row.get("when_update")) or "").lower() == "shining":
             continue
         items.append({
             "itemId": item_id,

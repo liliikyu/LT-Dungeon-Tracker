@@ -1344,28 +1344,7 @@ html[data-theme="light"] .field-card .monster-summary{background:color-mix(in sr
 }
 
 
-/* v13.9.4.31 — Dungeon Conquest placeholder + preview page */
-.dungeon-conquest-placeholder{border-top:1px solid var(--line);background:var(--panel-3);}
-.dungeon-conquest-placeholder-head{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 10px;text-transform:uppercase;letter-spacing:.04em;font-size:11px;color:var(--muted);}
-.dungeon-conquest-placeholder-head strong{color:inherit;}
 .coming-soon-badge{display:inline-flex;align-items:center;padding:2px 7px;border:1px solid var(--line);border-radius:999px;background:var(--panel-2);color:var(--muted);font-size:10px;font-weight:800;letter-spacing:.02em;text-transform:none;}
-.conquest-preview-page{padding-top:18px;padding-bottom:40px;}
-.conquest-preview-shell{max-width:980px;margin:0 auto;border:1px solid var(--line);border-radius:12px;background:color-mix(in srgb,var(--panel) 96%,transparent);overflow:hidden;box-shadow:0 12px 36px rgba(0,0,0,.18);}
-.conquest-preview-hero{padding:22px 24px;border-bottom:1px solid var(--line);background:color-mix(in srgb,var(--panel-2) 90%,var(--accent) 10%);}
-.conquest-preview-kicker{display:inline-block;margin-bottom:6px;color:var(--accent);font-size:11px;font-weight:900;letter-spacing:.09em;text-transform:uppercase;}
-.conquest-preview-hero h1{margin:0 0 8px;font-size:26px;line-height:1.15;}
-.conquest-preview-hero p{margin:0;color:var(--muted);}
-.conquest-preview-content{padding:22px 24px;}
-.conquest-preview-content h2{margin:22px 0 10px;font-size:18px;}
-.conquest-preview-content h2:first-child{margin-top:0;}
-.conquest-preview-content ul{margin:0;padding-left:22px;}
-.conquest-preview-content li{margin:8px 0;}
-.conquest-preview-image{display:block;width:100%;height:auto;margin:14px 0 20px;border:1px solid var(--line);border-radius:10px;background:var(--panel-2);}
-.conquest-preview-note{margin-top:18px;padding:10px 12px;border-left:3px solid var(--accent);background:color-mix(in srgb,var(--panel-2) 92%,var(--accent) 8%);color:var(--muted);font-size:12px;}
-.conquest-preview-source{display:flex;justify-content:flex-end;margin-top:20px;}
-.conquest-preview-source a{display:inline-flex;align-items:center;min-height:34px;padding:0 12px;border:1px solid var(--accent);border-radius:8px;color:var(--accent);text-decoration:none;font-weight:800;}
-.conquest-preview-source a:hover{background:color-mix(in srgb,var(--panel-2) 86%,var(--accent) 14%);}
-@media (max-width:760px){.conquest-preview-hero,.conquest-preview-content{padding:16px}.conquest-preview-hero h1{font-size:22px}}
 
 
 /* v13.9.4.32 — compact collapsed Dungeon cards + final summary color hierarchy */
@@ -1381,8 +1360,7 @@ html[data-theme="light"]{
 /* Collapsed Dungeon cards mirror compact Field cards: header + Overall Progress only. */
 .dungeon-card:not(.expanded) .monster-summary,
 .dungeon-card:not(.expanded) .dungeon-summary,
-.dungeon-card:not(.expanded) .title-summary-row,
-.dungeon-card:not(.expanded) .dungeon-conquest-placeholder{
+.dungeon-card:not(.expanded) .title-summary-row{
   display:none !important;
 }
 
@@ -1398,8 +1376,6 @@ html[data-theme="light"]{
 .monster-illustration-head strong,
 .item-column-head,
 .title-summary-row strong,
-.dungeon-conquest-placeholder-head,
-.dungeon-conquest-placeholder-head strong,
 .monster-summary strong,
 .dungeon-summary strong{
   color:var(--dungeon-heading-muted) !important;
@@ -1917,35 +1893,6 @@ html[data-theme="light"] .flag.legend-questing{
   opacity:.58;
 }
 
-/* v13.9.4.68 Dungeon Conquest beta mode */
-.conquest-beta-toggle{
-  display:inline-flex;
-  align-items:center;
-  gap:8px;
-  min-height:34px;
-  padding:7px 11px;
-  border:1px solid color-mix(in srgb,var(--accent) 48%,var(--line) 52%);
-  border-radius:999px;
-  background:color-mix(in srgb,var(--panel-2) 88%,var(--accent) 12%);
-  color:var(--text);
-  font-size:11px;
-  font-weight:800;
-  letter-spacing:.015em;
-  cursor:pointer;
-  white-space:nowrap;
-  user-select:none;
-}
-.conquest-beta-toggle:hover{border-color:var(--accent);}
-.conquest-beta-toggle input{margin:0;accent-color:var(--accent);}
-body.conquest-mode-active .conquest-beta-toggle{
-  border-color:var(--accent);
-  box-shadow:0 0 0 1px color-mix(in srgb,var(--accent) 28%,transparent);
-}
-
-.item-row.codex-disabled{opacity:.64;}
-.item-row.codex-disabled .item-check{cursor:not-allowed;}
-body.conquest-mode-active .flag.codex{opacity:.55;}
-
 .dungeon-conquest-section{
   margin-top:10px;
   border:1px solid var(--line-soft);
@@ -1966,19 +1913,6 @@ body.conquest-mode-active .flag.codex{opacity:.55;}
   gap:8px;
 }
 .dungeon-conquest-head strong{font-size:12px;}
-.beta-badge{
-  display:inline-flex;
-  align-items:center;
-  min-height:19px;
-  padding:2px 7px;
-  border-radius:999px;
-  background:color-mix(in srgb,var(--accent) 18%,var(--panel-3) 82%);
-  border:1px solid color-mix(in srgb,var(--accent) 42%,var(--line) 58%);
-  color:var(--accent);
-  font-size:9px;
-  font-weight:900;
-  letter-spacing:.08em;
-}
 .dungeon-conquest-section.enabled{
   border-color:color-mix(in srgb,var(--accent) 42%,var(--line) 58%);
   background:color-mix(in srgb,var(--panel-2) 92%,var(--accent) 8%);
@@ -1998,7 +1932,6 @@ body.conquest-mode-active .flag.codex{opacity:.55;}
 }
 .dungeon-conquest-check-row:hover{border-color:var(--accent);}
 .dungeon-conquest-check{margin:0;accent-color:var(--accent);}
-.conquest-disabled-note{color:var(--muted);font-size:10.5px;}
 
 .progress-text-fab{
   width:auto !important;
@@ -2015,12 +1948,10 @@ body.conquest-mode-active .flag.codex{opacity:.55;}
 .progress-text-fab:hover{border-color:var(--accent) !important;color:var(--accent) !important;}
 
 @media (max-width:720px){
-  .conquest-beta-toggle{width:100%;justify-content:center;}
   .dungeon-conquest-head{align-items:flex-start;flex-direction:column;}
   .progress-text-fab{right:10px !important;bottom:10px !important;}
 }
 
-/* Global navigation + Dungeon Conquest beta control */
 .site-nav-divider{
   color:var(--line);
   opacity:.8;
@@ -2028,103 +1959,10 @@ body.conquest-mode-active .flag.codex{opacity:.55;}
   font-weight:400;
   user-select:none;
 }
-.global-conquest-control{
-  display:inline-flex;
-  align-items:center;
-  gap:8px;
-  min-height:30px;
-  padding:4px 2px 4px 5px;
-  color:var(--muted);
-  font-size:13px;
-  font-weight:700;
-  white-space:nowrap;
-  cursor:pointer;
-  user-select:none;
-}
-.global-conquest-label{line-height:1.1;}
-.global-conquest-switch{
-  position:relative;
-  display:inline-block;
-  width:30px;
-  height:16px;
-  flex:0 0 auto;
-}
-.global-conquest-switch input{
-  position:absolute;
-  width:1px;
-  height:1px;
-  opacity:0;
-  pointer-events:none;
-}
-.global-conquest-slider{
-  position:absolute;
-  inset:0;
-  border:1px solid color-mix(in srgb,var(--muted) 58%,transparent);
-  border-radius:999px;
-  background:color-mix(in srgb,var(--panel-3) 88%,black 12%);
-  box-shadow:inset 0 1px 2px rgba(0,0,0,.28);
-  transition:background .16s ease,border-color .16s ease;
-}
-.global-conquest-slider::after{
-  content:"";
-  position:absolute;
-  top:2px;
-  left:2px;
-  width:10px;
-  height:10px;
-  border-radius:50%;
-  background:#f1f1f1;
-  box-shadow:0 1px 3px rgba(0,0,0,.45);
-  transition:transform .16s ease;
-}
-.global-conquest-switch input:checked + .global-conquest-slider{
-  border-color:var(--accent);
-  background:color-mix(in srgb,var(--accent) 72%,var(--panel-3) 28%);
-}
-.global-conquest-switch input:checked + .global-conquest-slider::after{transform:translateX(14px);}
-.global-conquest-switch input:focus-visible + .global-conquest-slider{outline:2px solid var(--accent);outline-offset:2px;}
-.global-conquest-control:hover .global-conquest-slider{border-color:var(--accent);}
-body.conquest-mode-active .global-conquest-label{color:var(--accent);}
-
-/* In Conquest mode, Item Codex is removed from Fields. */
-body.conquest-mode-active .field-card .flag.codex,
-body.conquest-mode-active .field-progress-panel .codex-progress-section,
-body.conquest-mode-active .field-progress-panel #clear-field-codex{
-  display:none !important;
-}
 @media (max-width:980px){
   .site-nav-divider{display:none;}
-  .global-conquest-control{flex:1;justify-content:center;}
 }
 
-/* V13.9.4.69 follow-up: site-native Dungeon Conquest preview modal */
-body.conquest-modal-open{overflow:hidden}
-.conquest-modal-overlay{
-  position:fixed;inset:0;z-index:1000;display:grid;place-items:center;padding:22px;
-  background:rgba(6,12,24,.72);backdrop-filter:blur(7px);-webkit-backdrop-filter:blur(7px)
-}
-.conquest-modal-overlay.hidden{display:none}
-.conquest-modal{
-  width:min(1080px,calc(100vw - 24px));max-height:calc(100vh - 32px);overflow:hidden;
-  border:1px solid var(--line);border-radius:18px;background:var(--panel);box-shadow:0 30px 90px rgba(0,0,0,.46)
-}
-.conquest-modal-topbar{
-  display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px 14px;
-  border-bottom:1px solid var(--line);background:var(--panel-2)
-}
-.conquest-modal-brand{display:flex;align-items:center;gap:9px;min-width:0}
-.conquest-modal-brand img{width:34px;height:34px;object-fit:contain}
-.conquest-modal-brand span{display:grid;min-width:0}
-.conquest-modal-brand strong{font-size:14px;color:var(--text)}
-.conquest-modal-brand small{font-size:11px;color:var(--muted)}
-.conquest-modal-site{max-height:calc(100vh - 92px);overflow:auto;background:var(--bg)}
-.conquest-modal-hero{border-radius:0;margin:0;border-inline:0;border-top:0}
-.conquest-modal-content{margin:0 auto;max-width:940px;padding-bottom:28px}
-@media(max-width:700px){
-  .conquest-modal-overlay{padding:7px}
-  .conquest-modal{width:calc(100vw - 10px);max-height:calc(100vh - 10px);border-radius:12px}
-  .conquest-modal-site{max-height:calc(100vh - 70px)}
-}
 
 /* v13.9.4.69: smoother tab-like switching between Fields / Dungeons / Titles */
 @view-transition { navigation: auto; }
@@ -2223,7 +2061,6 @@ body.conquest-modal-open{overflow:hidden}
   .title-tracker-page .tracker-tab-link{padding-inline:11px;}
   .title-tracker-page .site-nav-divider,
   .title-tracker-page .tracker-primary-divider{margin-inline:3px;}
-  .title-tracker-page .global-conquest-control{gap:5px;padding-inline:2px;font-size:12px;}
   .title-tracker-page .topbar-actions{gap:6px;}
   .title-tracker-page .result-count{margin-right:2px;font-size:12px;}
 }
@@ -2456,7 +2293,6 @@ body.conquest-modal-open{overflow:hidden}
   .title-tracker-page .site-nav{margin-right:3px;}
   .title-tracker-page .site-nav-link{padding-inline:7px;font-size:11.5px;}
   .title-tracker-page .tracker-tab-link{padding-inline:9px;}
-  .title-tracker-page .global-conquest-control{gap:4px;padding-inline:1px;font-size:11.5px;}
   .title-tracker-page .site-nav-divider,
   .title-tracker-page .tracker-primary-divider{margin-inline:2px;}
   .title-tracker-page .topbar-actions{gap:5px;}
@@ -2833,12 +2669,6 @@ body.conquest-modal-open{overflow:hidden}
   .field-tracker-page .tracker-tab-link,
   .dungeon-tracker-page .tracker-tab-link{
     padding-inline:9px;
-  }
-  .field-tracker-page .global-conquest-control,
-  .dungeon-tracker-page .global-conquest-control{
-    gap:4px;
-    padding-inline:1px;
-    font-size:11.5px;
   }
   .field-tracker-page .site-nav-divider,
   .field-tracker-page .tracker-primary-divider,

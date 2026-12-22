@@ -94,7 +94,9 @@
   }
   function catalogSlot(entry){
     const type=String(entry.itemType||"").toLowerCase();
-    if(type==="weapon")return"weapon";if(type==="elemental_stone")return"elemental_stone";
+    if(type==="weapon"||type.startsWith("weapon_"))return "weapon";
+    if(type==="elemental_stone"||type.startsWith("elemental_stone_"))return "elemental_stone";
+    if(entry.itemId==="dng_139_totem")return "ellone_totem";
     if(type==="bindi")return"bindi";if(type==="glasses")return"glasses";if(type==="stockings")return"stockings";
     if(type.startsWith("earrings"))return"earrings";if(type.startsWith("ring"))return"ring";if(type.startsWith("cloak"))return"cloak";
     if(type.startsWith("armor_"))return"armor";
@@ -154,7 +156,7 @@
   }
 
   const dungeonNum=(id)=>Number(String(id||"").match(/(\d+)/)?.[1]||0);
-  const SPECIAL_SLOTS=new Set(["charm","totem","relic","watch","necklace","textbook","sticker","belt","brooch","badge_1","badge_2","badge_3","badge_4","badge_5","badge_6"]);
+  const SPECIAL_SLOTS=new Set(["charm","totem","ellone_totem","relic","watch","necklace","textbook","sticker","belt","brooch","badge_1","badge_2","badge_3","badge_4","badge_5","badge_6"]);
   function specialsForDungeon(dungeonId){
     const seen=new Set(),out=[];
     for(const entry of D.battleCatalog||[]){
@@ -411,6 +413,7 @@
     for(const stage of stages){
       const seq=Number(stage.sequence)||0;
       if(seq<=current||seq>target)continue;
+      if(pendingCost(stage))break;
       const success=rate(stage.successRate);
       const needed=stageMaterialEntries(stage).map(material=>({
         name:material.name,
@@ -433,8 +436,16 @@
     return reachedStage?stageName(item,reachedStage):(item?.progressionType==="enhancement"?"+"+reached:"Stage "+reached);
   }
 
+  function pendingCost(stage){
+    return /TBC/i.test(stage.materialCost)||/TBC/i.test(stage.ascensionStoneCost);
+  }
+  function remainingLabel(req,remaining,stone=false){
+    const pending=stone?req.pendingStone:req.pendingMaterials;
+    return pending?(remaining?remaining.toLocaleString()+" known + TBC":"TBC"):remaining.toLocaleString();
+  }
   function requirements(slot,key,item,entry){
     const {st,stages}=ensureTargets(slot,key,item,entry);
+    let pendingMaterials=false,pendingStone=false;
     const mats={};let stoneRequired=0,stoneName="",expected=false,elyMillions=0,elySupplied=true,selectedStageCount=0;
     for(const s of stages){
       const seq=Number(s.sequence)||0;if(seq<=Number(st.current)||seq>Number(st.target))continue;
@@ -442,6 +453,11 @@
       const rawEly=String(s.elyCostMillions??"").trim();
       const ely=number(rawEly);
       selectedStageCount++;
+      if(/TBC/i.test(s.materialCost))pendingMaterials=true;
+      if(/TBC/i.test(s.ascensionStoneCost)){
+        pendingStone=true;
+        stoneName=s.ascensionStoneName||"Ascension Stone";
+      }
       if(!rawEly)elySupplied=false;
       if(success<1)expected=true;
       if(ely>0)elyMillions+=ely/success;
@@ -465,7 +481,7 @@
     if(st.maxed){
       return {mats,stoneName,stoneRequired:Math.ceil(stoneRequired),stoneRemaining:0,remainingTotal:0,rawTotal,completion:100,expected,elyMillions:0,elySupplied:selectedStageCount>0&&elySupplied};
     }
-    return {mats,stoneName,stoneRequired:Math.ceil(stoneRequired),stoneRemaining,remainingTotal,rawTotal,completion,expected,elyMillions,elySupplied:selectedStageCount>0&&elySupplied};
+    return {pendingMaterials,pendingStone,mats,stoneName,stoneRequired:Math.ceil(stoneRequired),stoneRemaining,remainingTotal,rawTotal,completion,expected,elyMillions,elySupplied:selectedStageCount>0&&elySupplied};
   }
   function runsText(remaining){if(remaining<=0)return"0 runs";const best=Math.ceil(remaining/RUN_MAX),worst=Math.ceil(remaining/RUN_MIN);return best===worst?best+" runs":best+"–"+worst+" runs";}
 
@@ -490,6 +506,7 @@
     return `<select class="battle-${kind}-select" data-key="${esc(key)}" ${st.maxed?"disabled":""}>${opts.join("")}</select>`;
   }
   function detailedMaterialQty(item,stage){
+    if(/TBC/i.test(stage.materialCost))return "TBC";
     const materials=stageMaterialEntries(stage);
     if(!materials.length)return String(stage?.materialCost||"").trim()||"—";
     const quantities=materials.map(m=>{
@@ -504,7 +521,7 @@
 
   function detailTable(item,entry){
     const stages=stagesFor(item,entry);
-    return `<div class="upgrade-detail-table-wrap"><table class="upgrade-detail-table"><thead><tr><th>Stage</th><th>Material Qty</th><th>Ascension Stone</th><th>Ely</th><th>Success</th></tr></thead><tbody>${stages.map(s=>`<tr><td>${esc(stageName(item,s))}</td><td>${esc(detailedMaterialQty(item,s))}</td><td>${s.ascensionStoneCost&&number(s.ascensionStoneCost)>0?esc(s.ascensionStoneCost):"—"}</td><td>${esc(formatStageEly(s.elyCostMillions))}</td><td>${esc(s.successRate||"100%")}</td></tr>`).join("")}</tbody></table></div>`;
+    return `<div class="upgrade-detail-table-wrap"><table class="upgrade-detail-table"><thead><tr><th>Stage</th><th>Material Qty</th><th>Ascension Stone</th><th>Ely</th><th>Success</th></tr></thead><tbody>${stages.map(s=>`<tr><td>${esc(stageName(item,s))}</td><td>${esc(detailedMaterialQty(item,s))}</td><td>${s.ascensionStoneCost&&(/TBC/i.test(s.ascensionStoneCost)||number(s.ascensionStoneCost)>0)?esc(s.ascensionStoneCost):"—"}</td><td>${esc(formatStageEly(s.elyCostMillions))}</td><td>${esc(s.successRate||"100%")}</td></tr>`).join("")}</tbody></table></div>`;
   }
   function materialRows(key,req){
     const st=getState(key),rows=[];
@@ -513,7 +530,7 @@
       rows.push(`<div class="battle-material-row battle-stacked-material">
         <span class="battle-material-name"><small>MATERIAL ${index+1}</small><span>${esc(name)}</span></span>
         <input class="battle-material-input" type="number" readonly title="Edit this quantity using the number field in Summary &amp; Inventory. This field shows the amount allocated to this item by priority." min="0" step="1" data-key="${esc(key)}" data-material="${esc(name)}" value="${esc(owned)}" ${st.maxed?"disabled":""}>
-        <span class="battle-material-total">/ ${remaining.toLocaleString()} remaining</span>
+        <span class="battle-material-total">/ ${remainingLabel(req,remaining)} remaining</span>
       </div>`);
     });
     if(req.stoneName||req.stoneRequired>0){
@@ -522,7 +539,7 @@
       rows.push(`<div class="battle-material-row battle-stacked-material ascension">
         <span class="battle-material-name"><small>ASCENSION STONE</small><span>${esc(req.stoneName||"Ascension Stone")}</span></span>
         <input class="battle-material-input" type="number" readonly title="Edit this quantity using the number field in Summary &amp; Inventory. This field shows the amount allocated to this item by priority." min="0" step="1" data-key="${esc(key)}" data-material="${esc(stoneInventoryName)}" value="${esc(owned)}" ${st.maxed?"disabled":""}>
-        <span class="battle-material-total">/ ${remaining.toLocaleString()} remaining</span>
+        <span class="battle-material-total">/ ${remainingLabel(req,remaining,true)} remaining</span>
       </div>`);
     }else{
       rows.push(`<div class="battle-material-row battle-stacked-material ascension muted">
@@ -588,7 +605,7 @@
         </div>
         <div class="battle-materials">${materialRows(key,req)}</div>
         <div class="battle-estimate battle-approx-stage"><span>Approx. stage</span><strong>${esc(approximateReachableStage(slot,key,item,entry))}</strong></div>
-        <div class="battle-estimate"><span>Estimated runs</span><strong>${runsText(req.remainingTotal)}</strong>${req.stoneRequired>0?`<span class="battle-estimate-separator">,</span><span>Difficulty 5 runs</span><strong>${Math.ceil(req.stoneRemaining/ASCENSION_STONES_PER_D5_RUN).toLocaleString()} runs</strong>`:""}${req.expected?'<small>Expected value adjusted for upgrade success rate.</small>':""}</div>
+        <div class="battle-estimate"><span>Estimated runs</span><strong>${req.pendingMaterials?"TBC":runsText(req.remainingTotal)}</strong>${req.stoneRequired>0?`<span class="battle-estimate-separator">,</span><span>Difficulty 5 runs</span><strong>${Math.ceil(req.stoneRemaining/ASCENSION_STONES_PER_D5_RUN).toLocaleString()} runs</strong>`:""}${req.expected?'<small>Expected value adjusted for upgrade success rate.</small>':""}</div>
         ${mode==="detailed"?detailTable(item,entry):""}
       `}
     </article>`;
@@ -661,7 +678,7 @@
       rows.push(`<div class="battle-material-row battle-stacked-material gem-material-row">
         <span class="battle-material-name"><small>MATERIAL ${index+1}</small><span>${esc(name)}</span></span>
         <input class="battle-material-input" type="number" readonly title="Edit this quantity using the number field in Summary &amp; Inventory. This field shows the amount allocated to this item by priority." min="0" step="1" data-key="${esc(key)}" data-material="${esc(name)}" value="${esc(owned)}" ${st.maxed?"disabled":""}>
-        <span class="battle-material-total">/ ${remaining.toLocaleString()} remaining</span>
+        <span class="battle-material-total">/ ${remainingLabel(req,remaining)} remaining</span>
       </div>`);
     });
     if(!materials.length){
@@ -714,7 +731,7 @@
         </div>
         <div class="battle-materials gem-materials">${gemMaterialRows(key,req)}</div>
         <div class="battle-estimate battle-approx-stage"><span>Approx. stage</span><strong>${esc(approximateReachableStage(slot,key,item,entry))}</strong></div>
-        <div class="battle-estimate"><span>Estimated runs</span><strong>${runsText(req.remainingTotal)}</strong>${req.expected?'<small>Expected value adjusted for upgrade success rate.</small>':""}</div>
+        <div class="battle-estimate"><span>Estimated runs</span><strong>${req.pendingMaterials?"TBC":runsText(req.remainingTotal)}</strong>${req.expected?'<small>Expected value adjusted for upgrade success rate.</small>':""}</div>
         ${mode==="detailed"?gemDetailTable(item,entry):""}
       `}
     </article>`;
@@ -1061,14 +1078,14 @@
           ?(()=>{const {st}=ensureTargets(slot,key,item,entry);const levels=Math.max(0,Number(st.target)-Number(st.current));const lowAttempts=Math.ceil(levels/0.70),highAttempts=Math.ceil(levels/0.60);return `<div class="battle-estimate"><span>Estimated attempts</span><strong>≈${lowAttempts===highAttempts?lowAttempts:lowAttempts+"–"+highAttempts} attempts</strong><small>Based on a 60–70% success rate; actual attempts may vary.</small></div>`;})()
           :item.syntheticRule==="badge6_copy_100_two_per_run"
             ?`<div class="battle-estimate"><span>Estimated runs</span><strong>${Math.ceil(req.remainingTotal/2)} runs</strong><small>Based on 2 badge copies per dungeon run.</small></div>`
-            :`<div class="battle-estimate"><span>${item.progressionType==="evolve"?"Estimated runs to max":"Estimated runs"}</span><strong>${runsText(req.remainingTotal)}</strong>${req.expected?'<small>Expected value adjusted for upgrade success rate.</small>':""}</div>`}
+            :`<div class="battle-estimate"><span>${item.progressionType==="evolve"?"Estimated runs to max":"Estimated runs"}</span><strong>${req.pendingMaterials?"TBC":runsText(req.remainingTotal)}</strong>${req.expected?'<small>Expected value adjusted for upgrade success rate.</small>':""}</div>`}
         ${mode==="detailed"?specialDetailTable(item,entry):""}
       `}
     </article>`;
   }
 
   function renderSpecials(mode){
-    const slots=["charm","totem","relic","watch","necklace","textbook","sticker","belt","brooch","badge_1","badge_2","badge_3","badge_4","badge_5","badge_6"];
+    const slots=["charm","totem","ellone_totem","relic","watch","necklace","textbook","sticker","belt","brooch","badge_1","badge_2","badge_3","badge_4","badge_5","badge_6"];
     return `<section class="upgrade-section-block"><h2>Special Equipment</h2><div class="battle-three-grid specials-card-grid">${slots.map(slot=>{
       if(slot==="pendant") return unavailableCard(slot);
       const title=labels[slot]||slot;
@@ -1096,12 +1113,12 @@
         <label class="battle-field"><span>Target stage</span>${stageSelect(item,{itemName:item.itemName},key,"target")}</label>
       </div>
       <div class="battle-materials special-materials">${gemMaterialRows(key,req)}</div>
-      <div class="battle-estimate"><span>Estimated runs</span><strong>${runsText(req.remainingTotal)}</strong>${req.expected?'<small>Expected value adjusted for upgrade success rate.</small>':""}</div>
+      <div class="battle-estimate"><span>Estimated runs</span><strong>${req.pendingMaterials?"TBC":runsText(req.remainingTotal)}</strong>${req.expected?'<small>Expected value adjusted for upgrade success rate.</small>':""}</div>
       ${mode==="detailed"?gemDetailTable(item,{itemName:item.itemName}):""}
     </article>`;
   }
   const unavailable=new Set(["totem","pendant","badge_5"]);
-  const labels={charm:"Charm",totem:"Totem",relic:"Relic",watch:"Watch",necklace:"Necklace",textbook:"Textbook",sticker:"Sticker",belt:"Belt",brooch:"Brooch",pendant:"Pendant",badge_1:"Badge 1",badge_2:"Badge 2",badge_3:"Badge 3",badge_4:"Badge 4",badge_5:"Badge 5",badge_6:"Badge 6"};
+  const labels={charm:"Charm",totem:"Totem",ellone_totem:"Ellone’s Totem",relic:"Relic",watch:"Watch",necklace:"Necklace",textbook:"Textbook",sticker:"Sticker",belt:"Belt",brooch:"Brooch",pendant:"Pendant",badge_1:"Badge 1",badge_2:"Badge 2",badge_3:"Badge 3",badge_4:"Badge 4",badge_5:"Badge 5",badge_6:"Badge 6"};
   function unavailableCard(slot){return `<article class="upgrade-calc-card unavailable"><header class="upgrade-calc-head"><div><strong>${esc(labels[slot]||slot)}</strong><small>Upgrade data not yet available</small></div></header><div class="upgrade-unavailable-copy">Data not available in <code>item_upgrade</code>.</div></article>`;}
   function renderGems(mode){return renderGemSection(mode);}
 
@@ -1136,7 +1153,7 @@
       ["blue_gem","gems:blue","Blue First Gem","Gems"]
     ];
     if(Boolean(state["battle:weapon2Enabled"]))cards.splice(1,0,["weapon","battle:weapon2","Weapon 2","Battle"]);
-    ["charm","totem","relic","watch","necklace","textbook","sticker","belt","brooch","badge_1","badge_2","badge_3","badge_4","badge_5","badge_6"].forEach(slot=>{
+    ["charm","totem","ellone_totem","relic","watch","necklace","textbook","sticker","belt","brooch","badge_1","badge_2","badge_3","badge_4","badge_5","badge_6"].forEach(slot=>{
       cards.push([slot,"special:"+slot,labels[slot]||slot,"Specials"]);
     });
     return cards.map(row=>({slot:row[0],key:row[1],title:row[2],section:row[3]}));
@@ -1166,7 +1183,7 @@
     const materials={},materialDungeonIds={};
     Object.entries(req.mats||{}).forEach(pair=>{materials[pair[0]]=Math.ceil(pair[1]);materialDungeonIds[pair[0]]=sel.group?.id||"";});
     if(req.stoneRequired>0){const stoneName=req.stoneName||"Ascension Stone";materials[stoneName]=Math.ceil(req.stoneRequired);materialDungeonIds[stoneName]=sel.group?.id||"";}
-    return {materials,materialDungeonIds,progress:req.completion||0,status:"Current progress "+(req.completion||0)+"%",maxed:false};
+    return {pending:req.pendingMaterials||req.pendingStone,materials,materialDungeonIds,progress:req.completion||0,status:"Current progress "+(req.completion||0)+"%",maxed:false};
   }
 
   function buildInventoryPlan(){
@@ -1213,6 +1230,7 @@
     return (plan.groups[index]?.dungeonName||"Unknown dungeon")+" +"+level;
   }
   function summaryRunsText(card,rows){
+    if(card.pending)return "Estimated runs TBC";
     const sel=selectedEntry(card.slot,card.key),item=sel&&upgradeItemFor(sel.entry);
     const stoneNames=new Set(item?stagesFor(item,sel.entry).map(stage=>stage.ascensionStoneName||"Ascension Stone"):[]);
     const stones=rows.filter(row=>stoneNames.has(row.name)).reduce((sum,row)=>sum+row.remaining,0);
@@ -1341,8 +1359,8 @@
       const projected=summaryProjectedProgress(card);
       const rows=allocations[card.key]||[];
       const remaining=rows.reduce((sum,row)=>sum+row.remaining,0);
-      const materials=card.maxed?"No materials required":rows.length?rows.map(row=>esc(row.name)+": "+row.allocated.toLocaleString()+" / "+row.required.toLocaleString()).join("<br>"):"No material requirement available";
-      cardsHtml+='<article class="summary-progress-card '+(card.maxed?"maxed":"")+'"><div class="summary-priority"><label>Priority<input class="summary-priority-input" type="number" min="1" step="1" data-key="'+esc(card.key)+'" value="'+esc(priorities[card.key])+'"></label><div class="summary-priority-arrows"><button class="summary-priority-move" type="button" data-key="'+esc(card.key)+'" data-direction="-1" aria-label="Move '+esc(card.title)+' up" title="Move up" '+(index===0?"disabled":"")+'>△</button><button class="summary-priority-move" type="button" data-key="'+esc(card.key)+'" data-direction="1" aria-label="Move '+esc(card.title)+' down" title="Move down" '+(index===sortedCards.length-1?"disabled":"")+'>▽</button></div></div><div class="summary-progress-main"><div class="summary-progress-title"><strong>'+esc(card.title)+'</strong><span>'+esc(card.section)+'</span></div><div class="summary-progress-track" title="Current '+current+'% · Projected '+projected+'%" aria-label="Current '+current+'%, projected '+projected+'%"><i class="summary-projected-progress" style="width:'+projected+'%"></i><i class="summary-current-progress" style="width:'+current+'%"></i></div><small>'+(card.maxed?"MAXED":esc(summaryStageNames(card)))+'<br>'+(card.maxed?"0":remaining.toLocaleString())+' mats remaining after priority allocation'+(summaryRunsText(card,rows)?'<br>'+esc(summaryRunsText(card,rows)):'')+'</small></div><div class="summary-progress-materials">'+materials+'</div></article>';
+      const materials=card.pending?Object.keys(card.materials).map(name=>esc(name)+": "+(card.materials[name]?card.materials[name].toLocaleString()+" known + ":"")+"TBC").join("<br>"):card.maxed?"No materials required":rows.length?rows.map(row=>esc(row.name)+": "+row.allocated.toLocaleString()+" / "+row.required.toLocaleString()).join("<br>"):"No material requirement available";
+      cardsHtml+='<article class="summary-progress-card '+(card.maxed?"maxed":"")+'"><div class="summary-priority"><label>Priority<input class="summary-priority-input" type="number" min="1" step="1" data-key="'+esc(card.key)+'" value="'+esc(priorities[card.key])+'"></label><div class="summary-priority-arrows"><button class="summary-priority-move" type="button" data-key="'+esc(card.key)+'" data-direction="-1" aria-label="Move '+esc(card.title)+' up" title="Move up" '+(index===0?"disabled":"")+'>△</button><button class="summary-priority-move" type="button" data-key="'+esc(card.key)+'" data-direction="1" aria-label="Move '+esc(card.title)+' down" title="Move down" '+(index===sortedCards.length-1?"disabled":"")+'>▽</button></div></div><div class="summary-progress-main"><div class="summary-progress-title"><strong>'+esc(card.title)+'</strong><span>'+esc(card.section)+'</span></div><div class="summary-progress-track" title="Current '+current+'% · Projected '+projected+'%" aria-label="Current '+current+'%, projected '+projected+'%"><i class="summary-projected-progress" style="width:'+projected+'%"></i><i class="summary-current-progress" style="width:'+current+'%"></i></div><small>'+(card.maxed?"MAXED":esc(summaryStageNames(card)))+'<br>'+(card.maxed?"0":card.pending?(remaining?remaining.toLocaleString()+" known + TBC":"TBC"):remaining.toLocaleString())+' mats remaining after priority allocation'+(summaryRunsText(card,rows)?'<br>'+esc(summaryRunsText(card,rows)):'')+'</small></div><div class="summary-progress-materials">'+materials+'</div></article>';
     });
 
     if(!cardsHtml)cardsHtml='<div class="summary-empty">Everything in your current setup is marked MAXED, so there is nothing left to prioritize.</div>';

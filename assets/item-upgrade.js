@@ -34,6 +34,14 @@
 
   function loadState(){try{return JSON.parse(localStorage.getItem(STATE_KEY)||"{}")||{};}catch{return {};}}
   const state=loadState();
+  // Older saves used alphabetical order (Kaulini first) for Amaranth Nova.
+  if(!state.amaranthSeveranceFirst){
+    for(const key of ["battle:weapon1","battle:weapon2","battle:stone"]){
+      const saved=state[key];
+      if(saved?.seriesId==="dng_140")saved.typeIndex=Number(saved.typeIndex)===1?0:1;
+    }
+    state.amaranthSeveranceFirst=true;
+  }
   // Keep the two calculators' progress independent, including existing saves.
   if(!["totem","ellone_totem"].includes(state.totemSystem)){
     const newer=state["special:ellone_totem"];
@@ -199,6 +207,10 @@
     }
     const out=[...map.values()];
     out.forEach(g=>g.entries.sort((a,b)=>{
+      if(g.id==="dng_140" && (slot==="weapon" || slot==="elemental_stone")){
+        const rank=entry=>entry.itemId.endsWith("_severance")?1:entry.itemId.endsWith("_kaulini")?2:3;
+        if(rank(a)!==rank(b))return rank(a)-rank(b);
+      }
       const ao=Number(a.typeOrder),bo=Number(b.typeOrder);
       const ah=Number.isFinite(ao)&&ao>0,bh=Number.isFinite(bo)&&bo>0;
       if(ah&&bh&&ao!==bo)return ao-bo;

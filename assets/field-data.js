@@ -2,7 +2,7 @@ window.LT_FIELD_DATA = {
   "source": {
     "monsters": "https://latale.wiki.gg/wiki/Monster_Illustrations"
   },
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "fields": {
     "Abyss Ruins": {
       "illustrations": [

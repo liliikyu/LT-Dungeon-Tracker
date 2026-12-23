@@ -1358,11 +1358,19 @@
       return typeRank*1000000+(Number.isFinite(numeric)?numeric:999999);
     };
     const materialDungeonMeta=name=>materialSource(name)?.dungeon||null;
+    const inventoryRole=name=>{
+      const key=window.LT_MATERIAL_SOURCES.materialKey(name);
+      if(key==="nuckalava s feather")return "Necklace Material";
+      if(/\bascension stone$/.test(key))return "Ascension Stone";
+      return "";
+    };
+    const roleOrder={"":0,"Necklace Material":1,"Ascension Stone":2};
     const sortedMaterials=Array.from(names).sort((a,b)=>{
       const am=materialDungeonMeta(a),bm=materialDungeonMeta(b);
       const ar=am?dungeonProgressSort(am):Number.MAX_SAFE_INTEGER;
       const br=bm?dungeonProgressSort(bm):Number.MAX_SAFE_INTEGER;
-      return ar-br||String(am?.name||"").localeCompare(String(bm?.name||""))||window.LT_MATERIAL_SOURCES.compareInventoryMaterials(a,b);
+      return ar-br||String(am?.name||"").localeCompare(String(bm?.name||""))||
+        roleOrder[inventoryRole(a)]-roleOrder[inventoryRole(b)]||window.LT_MATERIAL_SOURCES.compareInventoryMaterials(a,b);
     });
     const inventoryGroups=[];
     const groupByKey=new Map();
@@ -1385,7 +1393,7 @@
       inventoryHtml+='<section class="summary-inventory-group"><div class="summary-inventory-group-head">'+esc(dungeonLabel)+'</div>';
       group.materials.forEach((name,index)=>{
         const difficulty=materialSource(name)?.difficulty;
-        const materialLabel=/\bascension stone$/.test(window.LT_MATERIAL_SOURCES.materialKey(name))?"Ascension Stone":"Material "+(index+1);
+        const materialLabel=inventoryRole(name)||"Material "+(index+1);
         const sourceNote=difficulty?' <small>Difficulty '+esc(difficulty)+'</small>':"";
         const needed=cards.reduce((sum,card)=>sum+Math.max(0,Math.ceil(Number(card.materials?.[name])||0)),0);
         const owned=Math.max(0,Number(inventory[name])||0);

@@ -1342,6 +1342,41 @@
     else input?.focus();
   }
 
+  // Use the full drop list so equipment labels stay stable when only one item is selected.
+  function inventoryRows(group){
+    const {materialKey}=window.LT_MATERIAL_SOURCES;
+    const isStone=name=>/\bascension stone$/.test(materialKey(name));
+    const drops=(window.LT_DATA?.materialSources||[]).filter(source=>
+      source.dungeonId===group.key && source.upgradeItemIds?.length && !isStone(source.name));
+    // The first target is the main equipment. Shared drops can also upgrade a relic.
+    const primary=drops[0]?.upgradeItemIds[0];
+    const byName=new Map(),sizes=new Map();
+    for(const drop of drops){
+      const ids=drop.upgradeItemIds;
+      const slots=ids.map(id=>id.slice(group.key.length+1));
+      let role="";
+      if(!ids.includes(primary)){
+        if(slots.length===1)role=labels[slots[0]]||"";
+        else if(slots.every(slot=>/^(ring|earrings)_/.test(slot)))role="Earrings / Ring";
+      }
+      const position=(sizes.get(role)||0)+1;
+      sizes.set(role,position);
+      for(const name of [drop.name,...(drop.aliases||[])]){
+        byName.set(materialKey(name),{role,position});
+      }
+    }
+    const order=[...sizes.keys()];
+    let number=0;
+    return group.materials.map(name=>{
+      if(isStone(name))return {name,rank:order.length+1,label:"Ascension Stone"};
+      const info=byName.get(materialKey(name));
+      if(!info?.role)return {name,rank:0,label:"Material "+(++number)};
+      const {role,position}=info;
+      const suffix=sizes.get(role)>1?" "+position:"";
+      return {name,rank:order.indexOf(role),position,label:role+" Material"+suffix};
+    }).sort((a,b)=>a.rank-b.rank||(a.position||0)-(b.position||0));
+  }
+
   function renderSummaryInventory(){
     const {cards,names,sortedCards,allocations}=inventoryPlan;
     const overall=cards.length?Math.round(cards.reduce((sum,card)=>sum+(card.maxed?100:(card.progress||0)),0)/cards.length):0;
@@ -1358,19 +1393,12 @@
       return typeRank*1000000+(Number.isFinite(numeric)?numeric:999999);
     };
     const materialDungeonMeta=name=>materialSource(name)?.dungeon||null;
-    const inventoryRole=name=>{
-      const key=window.LT_MATERIAL_SOURCES.materialKey(name);
-      if(key==="nuckalava s feather")return "Necklace Material";
-      if(/\bascension stone$/.test(key))return "Ascension Stone";
-      return "";
-    };
-    const roleOrder={"":0,"Necklace Material":1,"Ascension Stone":2};
     const sortedMaterials=Array.from(names).sort((a,b)=>{
       const am=materialDungeonMeta(a),bm=materialDungeonMeta(b);
       const ar=am?dungeonProgressSort(am):Number.MAX_SAFE_INTEGER;
       const br=bm?dungeonProgressSort(bm):Number.MAX_SAFE_INTEGER;
       return ar-br||String(am?.name||"").localeCompare(String(bm?.name||""))||
-        roleOrder[inventoryRole(a)]-roleOrder[inventoryRole(b)]||window.LT_MATERIAL_SOURCES.compareInventoryMaterials(a,b);
+        window.LT_MATERIAL_SOURCES.compareInventoryMaterials(a,b);
     });
     const inventoryGroups=[];
     const groupByKey=new Map();
@@ -1391,9 +1419,8 @@
       const dungeonLabel=window.LT_MATERIAL_SOURCES.inventoryHeading(
         window.LT_DATA||{},D.battleCatalog||[],group.dungeon,group.materials);
       inventoryHtml+='<section class="summary-inventory-group"><div class="summary-inventory-group-head">'+esc(dungeonLabel)+'</div>';
-      group.materials.forEach((name,index)=>{
+      inventoryRows(group).forEach(({name,label:materialLabel})=>{
         const difficulty=materialSource(name)?.difficulty;
-        const materialLabel=inventoryRole(name)||"Material "+(index+1);
         const sourceNote=difficulty?' <small>Difficulty '+esc(difficulty)+'</small>':"";
         const needed=cards.reduce((sum,card)=>sum+Math.max(0,Math.ceil(Number(card.materials?.[name])||0)),0);
         const owned=Math.max(0,Number(inventory[name])||0);

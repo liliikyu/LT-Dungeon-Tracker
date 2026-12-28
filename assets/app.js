@@ -387,47 +387,27 @@
   function conquestStatDescriptor(reward) {
     const text = String(reward || "").trim();
     if (!text) return null;
-    const parts = text.match(/^(.+?)\s*\+\s*[\d,.]+\s*(%)?\s*$/);
+    const parts = text.match(/^(.+?)\s*\+\s*[\d,.]+\s*%?\s*$/);
     const name = (parts ? parts[1] : text).trim();
-    const percent = Boolean(parts?.[2]);
-    const baseKey = normalize(name);
-    return { name, percent, baseKey, key: `${baseKey}|${percent ? "%" : "flat"}` };
-  }
-
-  function conquestStatGroup(name) {
-    if (/penetration/i.test(name)) return "Combat";
-    if (/basic stats|defense|resistance|damage reduction|evasion|maximum hp/i.test(name)) return "Stats & Defense";
-    if (/attack|damage|accuracy|critical|intensity/i.test(name)) return "Combat";
-    return "Progression & Utility";
+    return { name, key: normalize(name) };
   }
 
   function buildConquestStatOptions(records) {
     const choices = new Map();
-    const variants = new Map();
     for (const dungeon of records) {
       for (const reward of dungeon.conquestRewards || []) {
         const stat = conquestStatDescriptor(reward);
-        if (!stat) continue;
-        choices.set(stat.key, stat);
-        if (!variants.has(stat.baseKey)) variants.set(stat.baseKey, new Set());
-        variants.get(stat.baseKey).add(stat.percent);
+        if (stat && !choices.has(stat.key)) choices.set(stat.key, stat);
       }
     }
-    return [...choices.values()].map((stat) => ({
-      ...stat,
-      group: conquestStatGroup(stat.name),
-      label: stat.name + (stat.percent ? " (%)" : variants.get(stat.baseKey).size > 1 ? " (flat)" : "")
-    })).sort((a,b) => a.label.localeCompare(b.label));
+    return [...choices.values()].sort((a,b) => a.name.localeCompare(b.name));
   }
 
   const conquestStatOptions = buildConquestStatOptions(dungeons);
   if (conquestFilterGroups) {
-    conquestFilterGroups.innerHTML = ["Combat", "Stats & Defense", "Progression & Utility"].map((group) => {
-      const choices = conquestStatOptions.filter((stat) => stat.group === group);
-      return choices.length ? `<fieldset><legend>${esc(group)}</legend>${choices.map((stat) =>
-        `<label><input type="checkbox" value="${esc(stat.key)}"><span class="conquest-stat-label">${esc(stat.label)}</span></label>`
-      ).join("")}</fieldset>` : "";
-    }).join("") || '<p class="loot-filter-help">No conquest stats are available yet.</p>';
+    conquestFilterGroups.innerHTML = conquestStatOptions.map((stat) =>
+      `<label><input type="checkbox" value="${esc(stat.key)}"><span class="conquest-stat-label">${esc(stat.name)}</span></label>`
+    ).join("") || '<p class="loot-filter-help">No conquest stats are available yet.</p>';
   }
   const conquestStatBoxes = [...document.querySelectorAll('#conquest-filter-groups input[type="checkbox"]')];
 

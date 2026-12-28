@@ -561,12 +561,13 @@
       </section>` : "";
 
       const hasAnyItems = (dungeon.items || []).length > 0;
-      const columnsHtml = hasAnyItems ? `
-        <div class="item-columns">
-          ${renderGroup("equipment", "Equipment")}
-          ${renderGroup("event", "Event")}
-          ${renderGroup("etc", "ETC")}
-          ${renderGroup("other", "Other")}
+      const materialSectionHtml = grouped.event.length ? `<section class="unique-loot-section dungeon-material-section">
+        <div class="unique-loot-head"><strong>Material</strong><span class="unique-loot-items">${grouped.event.map((item) => `<span class="material-loot-item">${esc(cleanItemName(item.name))}${renderFlags(item)}</span>`).join(" · ")}</span></div>
+      </section>` : "";
+      const remainingGroups = [["etc", "ETC"], ["other", "Other"]].filter(([key]) => grouped[key].length);
+      const columnsHtml = remainingGroups.length ? `
+        <div class="item-columns dungeon-other-loot-columns">
+          ${remainingGroups.map(([key, label]) => renderGroup(key, label)).join("")}
         </div>` : "";
 
       const meta = dungeon.entriesPerDay ? `${esc(dungeon.entriesPerDay)} ${Number(dungeon.entriesPerDay) === 1 ? "entry" : "entries"}/day${dungeon.entryScope === "account" ? "/account" : ""}` : "";
@@ -658,7 +659,7 @@
         ${overallHtml}
         ${monsterSummaryHtml}
         ${summaryHtml}
-        <div class="dungeon-body">${monsterSectionHtml}${uniqueLootSectionHtml}${achievementSectionHtml}${columnsHtml}${titleNote}${scenarioHtml}${conquestSectionHtml}</div>
+        <div class="dungeon-body">${monsterSectionHtml}${uniqueLootSectionHtml}${materialSectionHtml}${achievementSectionHtml}${columnsHtml}${titleNote}${scenarioHtml}${conquestSectionHtml}</div>
       `;
 
       return `<article class="dungeon-card${isExpanded ? " expanded" : ""} expandable${hasDrops ? " has-drops" : " no-drops"}" data-category="${categoryFor(dungeon.level)}" data-dungeon-key="${esc(dungeonKey)}">

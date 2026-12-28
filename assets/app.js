@@ -631,7 +631,7 @@
             <div class="dungeon-name">${esc(dungeon.name)}</div>
             ${meta ? `<span class="dungeon-meta-inline">${meta}</span>` : ""}
           </div>
-          <div class="dungeon-card-submeta">${illustrations.length} ${illustrations.length > 1 ? "illustrations" : "illustration"} · ${achievements.length} ${achievements.length > 1 ? "achievements" : "achievement"} · ${titleCount} ${titleCount > 1 ? "titles" : "title"}</div>
+          <div class="dungeon-card-submeta">Dungeon Conquest · ${illustrations.length} ${illustrations.length > 1 ? "illustrations" : "illustration"} · ${achievements.length} ${achievements.length > 1 ? "achievements" : "achievement"} · ${titleCount} ${titleCount > 1 ? "titles" : "title"}</div>
         </div>
         <span class="dungeon-head-right">
           <span class="level-badge">${esc(displayLevel(dungeon.level))}</span>
@@ -641,8 +641,8 @@
 
       const rewards = Array.isArray(dungeon.conquestRewards) ? dungeon.conquestRewards : [];
       const rewardHtml = rewards.length
-        ? `<ul class="dungeon-conquest-rewards" aria-label="Dungeon Conquest stat rewards">${rewards.map((reward) => `<li>${esc(reward)}</li>`).join("")}</ul>`
-        : `<p class="dungeon-conquest-reward-note">No conquest reward recorded.</p>`;
+        ? `<ul class="item-list dungeon-conquest-rewards" aria-label="Dungeon Conquest stat rewards">${rewards.map((reward) => `<li class="item-row"><span class="item-main"><span class="item-name">${esc(reward)}</span></span></li>`).join("")}</ul>`
+        : `<div class="item-row dungeon-conquest-reward-note"><span class="item-name">No conquest reward recorded.</span></div>`;
       const conquestSectionHtml = `<section class="dungeon-conquest-section enabled">
         <div class="dungeon-conquest-head">
           <div><strong>Dungeon Conquest</strong></div>

@@ -701,24 +701,24 @@
 
       const rewards = Array.isArray(dungeon.conquestRewards) ? dungeon.conquestRewards : [];
       const rewardHtml = rewards.length
-        ? `<ul class="item-list dungeon-conquest-rewards" aria-label="Dungeon Conquest stat rewards">${rewards.map((reward) => `<li class="item-row"><span class="item-main"><span class="item-name">${esc(reward)}</span></span></li>`).join("")}</ul>`
-        : `<div class="item-row dungeon-conquest-reward-note"><span class="item-name">No conquest reward recorded.</span></div>`;
-      const conquestSectionHtml = `<section class="dungeon-conquest-section enabled">
-        <div class="dungeon-conquest-head">
-          <div><strong>Dungeon Conquest</strong></div>
+        ? rewards.map(esc).join(" · ")
+        : '<span class="dungeon-conquest-reward-note">No conquest reward recorded.</span>';
+      const conquestSectionHtml = `<section class="unique-loot-section dungeon-conquest-inline">
+        <div class="unique-loot-head dungeon-conquest-inline-head">
+          <strong>Dungeon Conquest</strong>
+          <span class="unique-loot-items dungeon-conquest-rewards" aria-label="Dungeon Conquest stat rewards">${rewardHtml}</span>
           <label class="dungeon-conquest-check-row" data-conquest-key="${esc(conquestCompletionKey(dungeon.name))}">
             <input class="dungeon-conquest-check" type="checkbox" ${conquestComplete ? "checked" : ""} aria-label="Mark ${esc(dungeon.name)} Dungeon Conquest as completed">
             <span>Conquest complete</span>
           </label>
         </div>
-        ${rewardHtml}
       </section>`;
 
       const cardContentHtml = `
         ${overallHtml}
         ${monsterSummaryHtml}
         ${summaryHtml}
-        <div class="dungeon-body">${monsterSectionHtml}${uniqueLootSectionHtml}${materialSectionHtml}${achievementSectionHtml}${columnsHtml}${titleNote}${scenarioHtml}${conquestSectionHtml}</div>
+        <div class="dungeon-body">${conquestSectionHtml}${monsterSectionHtml}${uniqueLootSectionHtml}${materialSectionHtml}${achievementSectionHtml}${columnsHtml}${titleNote}${scenarioHtml}</div>
       `;
 
       return `<article class="dungeon-card${isExpanded ? " expanded" : ""} expandable${hasDrops ? " has-drops" : " no-drops"}" data-category="${categoryFor(dungeon.level)}" data-dungeon-key="${esc(dungeonKey)}">

@@ -378,6 +378,83 @@
     lootFilterToggle.setAttribute("aria-expanded", String(open));
   }
 
+  const conquestFilterToggle = $("conquest-filter-toggle");
+  const conquestFilterPopover = $("conquest-filter-popover");
+  const conquestFilterLabel = $("conquest-filter-label");
+  const conquestFilterClear = $("conquest-filter-clear");
+  const conquestFilterGroups = $("conquest-filter-groups");
+
+  function conquestStatDescriptor(reward) {
+    const text = String(reward || "").trim();
+    if (!text) return null;
+    const parts = text.match(/^(.+?)\s*\+\s*[\d,.]+\s*(%)?\s*$/);
+    const name = (parts ? parts[1] : text).trim();
+    const percent = Boolean(parts?.[2]);
+    const baseKey = normalize(name);
+    return { name, percent, baseKey, key: `${baseKey}|${percent ? "%" : "flat"}` };
+  }
+
+  function conquestStatGroup(name) {
+    if (/penetration/i.test(name)) return "Combat";
+    if (/basic stats|defense|resistance|damage reduction|evasion|maximum hp/i.test(name)) return "Stats & Defense";
+    if (/attack|damage|accuracy|critical|intensity/i.test(name)) return "Combat";
+    return "Progression & Utility";
+  }
+
+  function buildConquestStatOptions(records) {
+    const choices = new Map();
+    const variants = new Map();
+    for (const dungeon of records) {
+      for (const reward of dungeon.conquestRewards || []) {
+        const stat = conquestStatDescriptor(reward);
+        if (!stat) continue;
+        choices.set(stat.key, stat);
+        if (!variants.has(stat.baseKey)) variants.set(stat.baseKey, new Set());
+        variants.get(stat.baseKey).add(stat.percent);
+      }
+    }
+    return [...choices.values()].map((stat) => ({
+      ...stat,
+      group: conquestStatGroup(stat.name),
+      label: stat.name + (stat.percent ? " (%)" : variants.get(stat.baseKey).size > 1 ? " (flat)" : "")
+    })).sort((a,b) => a.label.localeCompare(b.label));
+  }
+
+  const conquestStatOptions = buildConquestStatOptions(dungeons);
+  if (conquestFilterGroups) {
+    conquestFilterGroups.innerHTML = ["Combat", "Stats & Defense", "Progression & Utility"].map((group) => {
+      const choices = conquestStatOptions.filter((stat) => stat.group === group);
+      return choices.length ? `<fieldset><legend>${esc(group)}</legend>${choices.map((stat) =>
+        `<label><input type="checkbox" value="${esc(stat.key)}"><span class="conquest-stat-label">${esc(stat.label)}</span></label>`
+      ).join("")}</fieldset>` : "";
+    }).join("") || '<p class="loot-filter-help">No conquest stats are available yet.</p>';
+  }
+  const conquestStatBoxes = [...document.querySelectorAll('#conquest-filter-groups input[type="checkbox"]')];
+
+  function selectedConquestStats() {
+    return new Set(conquestStatBoxes.filter((box) => box.checked).map((box) => box.value));
+  }
+
+  function dungeonMatchesConquestStats(dungeon, selected) {
+    return selected.size === 0 || (dungeon.conquestRewards || []).some((reward) => {
+      const stat = conquestStatDescriptor(reward);
+      return stat && selected.has(stat.key);
+    });
+  }
+
+  function updateConquestFilterLabel() {
+    if (!conquestFilterLabel) return;
+    const count = selectedConquestStats().size;
+    conquestFilterLabel.textContent = count ? `Dungeon Conquest Stats (${count})` : "Dungeon Conquest Stats";
+    conquestFilterToggle?.classList.toggle("active", count > 0);
+  }
+
+  function setConquestPopoverOpen(open) {
+    if (!conquestFilterPopover || !conquestFilterToggle) return;
+    conquestFilterPopover.classList.toggle("hidden", !open);
+    conquestFilterToggle.setAttribute("aria-expanded", String(open));
+  }
+
   function selectedRanges() {
     if (allBox.checked) return new Set(["all"]);
     return new Set(rangeBoxes.filter((box) => box.checked).map((box) => box.value));
@@ -436,10 +513,12 @@
     const query = normalize($("search").value);
     const ranges = selectedRanges();
     const selectedLoot = selectedLootCategories();
+    const selectedConquest = selectedConquestStats();
     const completionStatus = $("completion-status")?.value || "all";
     const visible = dungeons.filter((dungeon) => {
       const category = categoryFor(dungeon.level);
       if (!ranges.has("all") && !ranges.has(category)) return false;
+      if (!dungeonMatchesConquestStats(dungeon, selectedConquest)) return false;
 
       if (completionStatus !== "all") {
         const overall = dungeonOverallState(dungeon);
@@ -691,7 +770,21 @@
   }));
 
   lootFilterToggle?.addEventListener("click", () => {
+    setConquestPopoverOpen(false);
     setLootPopoverOpen(lootFilterToggle.getAttribute("aria-expanded") !== "true");
+  });
+  conquestFilterToggle?.addEventListener("click", () => {
+    setLootPopoverOpen(false);
+    setConquestPopoverOpen(conquestFilterToggle.getAttribute("aria-expanded") !== "true");
+  });
+  conquestStatBoxes.forEach((box) => box.addEventListener("change", () => {
+    updateConquestFilterLabel();
+    render();
+  }));
+  conquestFilterClear?.addEventListener("click", () => {
+    conquestStatBoxes.forEach((box) => { box.checked = false; });
+    updateConquestFilterLabel();
+    render();
   });
 
   lootCategoryBoxes.forEach((box) => box.addEventListener("change", () => {
@@ -706,13 +799,22 @@
   });
 
   document.addEventListener("click", (event) => {
-    if (!lootFilterPopover || lootFilterPopover.classList.contains("hidden")) return;
-    if (event.target.closest(".loot-filter-wrap")) return;
-    setLootPopoverOpen(false);
+    if (lootFilterPopover && !lootFilterPopover.classList.contains("hidden") &&
+        !event.target.closest("#loot-filter-toggle, #loot-filter-popover")) setLootPopoverOpen(false);
+    if (conquestFilterPopover && !conquestFilterPopover.classList.contains("hidden") &&
+        !event.target.closest("#conquest-filter-wrap")) setConquestPopoverOpen(false);
   });
 
   document.addEventListener("keydown", (event) => {
-    if (event.key === "Escape") setLootPopoverOpen(false);
+    if (event.key !== "Escape") return;
+    if (lootFilterToggle?.getAttribute("aria-expanded") === "true") {
+      setLootPopoverOpen(false);
+      lootFilterToggle.focus();
+    }
+    if (conquestFilterToggle?.getAttribute("aria-expanded") === "true") {
+      setConquestPopoverOpen(false);
+      conquestFilterToggle.focus();
+    }
   });
 
   $("search").addEventListener("input", render);
@@ -724,6 +826,9 @@
     lootCategoryBoxes.forEach((box) => { box.checked = false; });
     updateLootFilterLabel();
     setLootPopoverOpen(false);
+    conquestStatBoxes.forEach((box) => { box.checked = false; });
+    updateConquestFilterLabel();
+    setConquestPopoverOpen(false);
     expandedState.clear();
     render();
   });

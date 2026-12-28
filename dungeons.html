@@ -9,21 +9,26 @@
   <title>Latale Fanmade Illustration Book</title>
   <link rel="stylesheet" href="assets/styles.css?v=20261222-1">
   <style>
-    .dungeon-conquest-rewards {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(min(100%, 160px), 1fr));
-      gap: 1px;
-      border-top: 1px solid var(--line-soft);
-      background: var(--line-soft);
+    .dungeon-conquest-inline-head {
+      grid-template-columns: auto minmax(0, 1fr) auto;
+      grid-template-areas: "heading rewards check";
+      column-gap: 12px;
     }
-    .dungeon-conquest-rewards .item-row,
-    .dungeon-conquest-reward-note {
-      border-top: 0;
-      background: var(--panel);
+    .dungeon-conquest-inline-head > strong { grid-area: heading; }
+    .dungeon-conquest-inline-head .dungeon-conquest-rewards { grid-area: rewards; }
+    .dungeon-conquest-inline-head .dungeon-conquest-check-row {
+      grid-area: check;
+      justify-self: end;
+      padding: 3px 6px;
+      white-space: nowrap;
     }
-    .dungeon-conquest-reward-note {
-      border-top: 1px solid var(--line-soft);
-      color: var(--muted);
+    .dungeon-conquest-reward-note { color: var(--muted); }
+    @media (max-width: 620px) {
+      .dungeon-conquest-inline-head {
+        grid-template-columns: minmax(0, 1fr) auto;
+        grid-template-areas: "heading check" "rewards rewards";
+        gap: 4px 8px;
+      }
     }
     .dungeon-material-section .material-loot-item .flag {
       margin-left: 4px;
@@ -242,7 +247,7 @@
         await loadScript(`assets/dungeon-unique-loot.js?ts=${stamp}`);
         await loadScript(`assets/dungeon-achievements.js?ts=${stamp}`);
         await loadScript(`assets/scenario-data.js?ts=${stamp}`);
-        await loadScript("assets/app.js?v=20261228-conquest-filter-simple");
+        await loadScript("assets/app.js?v=20261228-conquest-inline");
       })();
     })();
   </script>

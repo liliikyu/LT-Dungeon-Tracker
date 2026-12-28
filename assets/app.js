@@ -393,6 +393,8 @@
     const achievementDone = achievements.filter((achievement) => achievementCompletionState[achievementCompletionKey(dungeon.name, achievement)] === true).length;
     const conquestTotal = 1;
     const conquestDone = conquestCompletionState[conquestCompletionKey(dungeon.name)] === true ? 1 : 0;
+    const conquestStatus = card.querySelector(".dungeon-conquest-card-status");
+    if (conquestStatus) conquestStatus.textContent = `Dungeon Conquest ${conquestDone ? "Done" : "Not done"}`;
     const total = illustrations.length + titles.length + achievements.length + conquestTotal;
     const done = monsterDone + titleDone + achievementDone + conquestDone;
     return { total, done, complete: total === 0 || done === total };
@@ -631,7 +633,7 @@
             <div class="dungeon-name">${esc(dungeon.name)}</div>
             ${meta ? `<span class="dungeon-meta-inline">${meta}</span>` : ""}
           </div>
-          <div class="dungeon-card-submeta">Dungeon Conquest · ${illustrations.length} ${illustrations.length > 1 ? "illustrations" : "illustration"} · ${achievements.length} ${achievements.length > 1 ? "achievements" : "achievement"} · ${titleCount} ${titleCount > 1 ? "titles" : "title"}</div>
+          <div class="dungeon-card-submeta"><span class="dungeon-conquest-card-status">Dungeon Conquest ${conquestComplete ? "Done" : "Not done"}</span> · ${illustrations.length} ${illustrations.length > 1 ? "illustrations" : "illustration"} · ${achievements.length} ${achievements.length > 1 ? "achievements" : "achievement"} · ${titleCount} ${titleCount > 1 ? "titles" : "title"}</div>
         </div>
         <span class="dungeon-head-right">
           <span class="level-badge">${esc(displayLevel(dungeon.level))}</span>

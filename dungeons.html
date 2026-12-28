@@ -25,6 +25,13 @@
       border-top: 1px solid var(--line-soft);
       color: var(--muted);
     }
+    .dungeon-material-section .material-loot-item .flag {
+      margin-left: 4px;
+      vertical-align: middle;
+    }
+    .dungeon-other-loot-columns {
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr));
+    }
   </style>
 </head>
 <body class="dungeon-tracker-page">
@@ -195,7 +202,7 @@
         await loadScript(`assets/dungeon-unique-loot.js?ts=${stamp}`);
         await loadScript(`assets/dungeon-achievements.js?ts=${stamp}`);
         await loadScript(`assets/scenario-data.js?ts=${stamp}`);
-        await loadScript("assets/app.js?v=20261228-conquest-status-2");
+        await loadScript("assets/app.js?v=20261228-material-row");
       })();
     })();
   </script>

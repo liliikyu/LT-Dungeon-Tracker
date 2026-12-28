@@ -41,6 +41,26 @@
       text-transform: uppercase !important;
       opacity: 1 !important;
     }
+    .dungeon-tracker-page .loot-filter-row {
+      position: relative;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .dungeon-tracker-page .conquest-filter-wrap { position: static; }
+    .conquest-filter-groups {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      max-height: min(52vh, 450px);
+      overflow-y: auto;
+      overscroll-behavior: contain;
+      padding-right: 4px;
+    }
+    .conquest-filter-groups .conquest-stat-label { overflow-wrap: anywhere; }
+    @media (max-width: 680px) {
+      .conquest-filter-groups { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 440px) {
+      .conquest-filter-groups { grid-template-columns: 1fr; }
+    }
   </style>
 </head>
 <body class="dungeon-tracker-page">
@@ -122,6 +142,16 @@
               </fieldset>
             </div>
             <p class="loot-filter-help">Select multiple categories to show dungeons with matching Unique Loot (OR).</p>
+          </div>
+        </div>
+        <div class="loot-filter-wrap conquest-filter-wrap" id="conquest-filter-wrap">
+          <button id="conquest-filter-toggle" class="loot-filter-toggle" type="button" aria-expanded="false" aria-controls="conquest-filter-popover">
+            <span id="conquest-filter-label">Dungeon Conquest Stats</span><span class="loot-filter-chevron" aria-hidden="true">▾</span>
+          </button>
+          <div id="conquest-filter-popover" class="loot-filter-popover hidden" role="dialog" aria-label="Dungeon Conquest stat filters">
+            <div class="loot-filter-popover-head"><strong>Dungeon Conquest Stats</strong><button id="conquest-filter-clear" class="loot-filter-clear" type="button">Clear</button></div>
+            <div id="conquest-filter-groups" class="loot-filter-groups conquest-filter-groups"></div>
+            <p class="loot-filter-help">Select multiple stats to show dungeons with any matching reward (OR).</p>
           </div>
         </div>
       </div>
@@ -211,7 +241,7 @@
         await loadScript(`assets/dungeon-unique-loot.js?ts=${stamp}`);
         await loadScript(`assets/dungeon-achievements.js?ts=${stamp}`);
         await loadScript(`assets/scenario-data.js?ts=${stamp}`);
-        await loadScript("assets/app.js?v=20261228-material-row");
+        await loadScript("assets/app.js?v=20261228-conquest-filter");
       })();
     })();
   </script>

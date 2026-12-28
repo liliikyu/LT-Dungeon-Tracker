@@ -8,6 +8,11 @@
   <link rel="shortcut icon" type="image/x-icon" href="favicon.ico?v=13.9.4.31">
   <title>Latale Fanmade Illustration Book</title>
   <link rel="stylesheet" href="assets/styles.css?v=20261222-1">
+  <style>
+    .dungeon-conquest-rewards { list-style: none; margin: .65rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 218px), 1fr)); gap: .35rem .75rem; }
+    .dungeon-conquest-rewards li { padding: .25rem .5rem; border: 1px solid currentColor; border-color: color-mix(in srgb, currentColor 16%, transparent); border-radius: .35rem; font-size: .85rem; }
+    .dungeon-conquest-reward-note { margin: .65rem 0 0; font-size: .85rem; opacity: .75; }
+  </style>
 </head>
 <body class="dungeon-tracker-page">
   <header class="topbar">
@@ -177,7 +182,7 @@
         await loadScript(`assets/dungeon-unique-loot.js?ts=${stamp}`);
         await loadScript(`assets/dungeon-achievements.js?ts=${stamp}`);
         await loadScript(`assets/scenario-data.js?ts=${stamp}`);
-        await loadScript("assets/app.js?v=20261222-1");
+        await loadScript("assets/app.js?v=20261228-conquest-1");
       })();
     })();
   </script>

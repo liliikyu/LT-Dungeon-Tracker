@@ -393,8 +393,6 @@
     const achievementDone = achievements.filter((achievement) => achievementCompletionState[achievementCompletionKey(dungeon.name, achievement)] === true).length;
     const conquestTotal = 1;
     const conquestDone = conquestCompletionState[conquestCompletionKey(dungeon.name)] === true ? 1 : 0;
-    const conquestStatus = card.querySelector(".dungeon-conquest-card-status");
-    if (conquestStatus) conquestStatus.textContent = `Dungeon Conquest ${conquestDone ? "Done" : "Not done"}`;
     const total = illustrations.length + titles.length + achievements.length + conquestTotal;
     const done = monsterDone + titleDone + achievementDone + conquestDone;
     return { total, done, complete: total === 0 || done === total };
@@ -765,6 +763,8 @@
     const achievements = achievementsFor(dungeon.name);
     const achievementDone = achievements.filter((achievement) => achievementCompletionState[achievementCompletionKey(dungeon.name, achievement)] === true).length;
     const conquestDone = conquestCompletionState[conquestCompletionKey(dungeon.name)] === true ? 1 : 0;
+    const conquestStatus = card.querySelector(".dungeon-conquest-card-status");
+    if (conquestStatus) conquestStatus.textContent = `Dungeon Conquest ${conquestDone ? "Done" : "Not done"}`;
     const total = illustrations.length + titles.length + achievements.length + 1;
     const done = monsterDone + titleDone + achievementDone + conquestDone;
     const pct = total ? Math.round((done / total) * 100) : 100;

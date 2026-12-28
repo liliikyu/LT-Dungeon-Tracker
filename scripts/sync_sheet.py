@@ -2,7 +2,7 @@
 """Sync normalized Google Sheet tabs into assets/data.js.
 
 ``dungeon_id`` + ``dungeon_drop`` remain the source of truth for dungeon identity,
-entries, drops, and title-material relationships.
+entries, Dungeon Conquest rewards, drops, and title-material relationships.
 ``title_id`` is the canonical source of truth for title metadata, including title name,
 unlock type, exchange path, title-set membership, reputation, Ely, and coupon data.
 ``title_set_id`` resolves title-set IDs to display names.
@@ -34,6 +34,7 @@ UPCOMING_OUTPUT = Path(__file__).resolve().parents[1] / "assets" / "upcoming-ite
 UPCOMING_ITEM_SHEET_NAME = "upcoming_item"
 
 UPGRADE_COLUMNS = [f"upgrade_item_{n}_id" for n in range(1, 15)]
+CONQUEST_COLUMNS = [f"conquest_reward_{n}" for n in range(1, 5)]
 
 
 def fetch_rows(sheet_name: str) -> list[list[str]]:
@@ -407,6 +408,10 @@ def build_data(
             "bossName": clean_text(meta.get("boss_name")),
             "miniBosses": [
                 value for value in (clean_text(meta.get("mini_boss_1")), clean_text(meta.get("mini_boss_2"))) if value
+            ],
+            "conquestRewards": [
+                reward for column in CONQUEST_COLUMNS
+                if (reward := clean_text(meta.get(column)))
             ],
             "drops": drops,
             "badgeMaterials": badge_materials,

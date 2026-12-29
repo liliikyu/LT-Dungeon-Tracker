@@ -705,12 +705,11 @@
         : '<span class="dungeon-conquest-reward-note">No conquest reward recorded.</span>';
       const conquestSectionHtml = `<section class="unique-loot-section dungeon-conquest-inline">
         <div class="unique-loot-head dungeon-conquest-inline-head">
-          <strong>Dungeon Conquest</strong>
-          <span class="unique-loot-items dungeon-conquest-rewards" aria-label="Dungeon Conquest stat rewards">${rewardHtml}</span>
           <label class="dungeon-conquest-check-row" data-conquest-key="${esc(conquestCompletionKey(dungeon.name))}">
             <input class="dungeon-conquest-check" type="checkbox" ${conquestComplete ? "checked" : ""} aria-label="Mark ${esc(dungeon.name)} Dungeon Conquest as completed">
             <span>Conquest complete</span>
           </label>
+          <span class="unique-loot-items dungeon-conquest-rewards" aria-label="Dungeon Conquest stat rewards">${rewardHtml}</span>
         </div>
       </section>`;
 

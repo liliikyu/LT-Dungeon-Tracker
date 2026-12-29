@@ -11,11 +11,10 @@
   <style>
     .dungeon-conquest-inline-head {
       grid-template-columns: max-content minmax(0, 1fr);
-      grid-template-areas: "heading rewards" "check rewards";
+      grid-template-areas: "check rewards";
       gap: 4px 12px;
       align-items: center;
     }
-    .dungeon-conquest-inline-head > strong { grid-area: heading; }
     .dungeon-conquest-inline-head .dungeon-conquest-rewards { grid-area: rewards; }
     .dungeon-conquest-inline-head .dungeon-conquest-check-row {
       grid-area: check;
@@ -27,7 +26,7 @@
     @media (max-width: 420px) {
       .dungeon-conquest-inline-head {
         grid-template-columns: minmax(0, 1fr);
-        grid-template-areas: "heading" "check" "rewards";
+        grid-template-areas: "check" "rewards";
         gap: 4px;
       }
     }
@@ -248,7 +247,7 @@
         await loadScript(`assets/dungeon-unique-loot.js?ts=${stamp}`);
         await loadScript(`assets/dungeon-achievements.js?ts=${stamp}`);
         await loadScript(`assets/scenario-data.js?ts=${stamp}`);
-        await loadScript("assets/app.js?v=20261228-conquest-inline");
+        await loadScript("assets/app.js?v=20261229-conquest-checkbox");
       })();
     })();
   </script>

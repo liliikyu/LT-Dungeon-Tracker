@@ -32,8 +32,8 @@
     const wrap=document.createElement("div");
     wrap.className="extra-tools-menu";
     wrap.innerHTML=`
-      <button id="extra-tools-toggle" class="extra-tools-toggle" type="button" aria-haspopup="menu" aria-expanded="false">
-        <span>ex</span><span class="extra-tools-chevron" aria-hidden="true">▾</span>
+      <button id="extra-tools-toggle" class="extra-tools-toggle" type="button" aria-label="Extra tools" title="Extra tools" aria-haspopup="menu" aria-expanded="false">
+        <span aria-hidden="true">+</span><span class="extra-tools-chevron" aria-hidden="true">▾</span>
       </button>
       <div id="extra-tools-dropdown" class="extra-tools-dropdown hidden" role="menu" aria-label="Extra tools">
         <div class="extra-tools-heading">Extra Tools</div>

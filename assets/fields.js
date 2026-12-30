@@ -1,6 +1,8 @@
 (() => {
   const DATA = window.LT_FIELD_DATA || { fields:{} };
   const FIELD_ACH = window.LT_FIELD_ACHIEVEMENTS || { fields:{} };
+  const EXPLORATION_SUPPLEMENT = window.LT_EXPLORATION_SUPPLEMENT || [];
+  const DUNGEON_ACH = window.LT_DUNGEON_ACHIEVEMENTS || { dungeons:{} };
   const $ = (id) => document.getElementById(id);
   const esc = (v) => String(v ?? "").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
   const THEME_KEY="lt-theme", WELCOME_SESSION_KEY="lt-welcome-seen-v1";
@@ -31,7 +33,7 @@
       "Moros","Phobos","Jude Capital","Amarune Desert","Adrica","Under City Construction"
     ]
   };
-  const REGION_ORDER = ["Jiendia","Freios","Western Freios","Eastland","Other / Unmapped"];
+  const REGION_ORDER = ["Jiendia","Freios","Western Freios","Eastland","Exploration locations","Other / Unmapped"];
   const normRegionName=(v)=>String(v??"").toLowerCase().replace(/&/g,"and").replace(/[’']/g,"'").replace(/[^a-z0-9]+/g," ").trim();
   const REGION_LOOKUP = new Map();
   Object.entries(REGION_FIELDS).forEach(([region,names])=>names.forEach(name=>REGION_LOOKUP.set(normRegionName(name),region)));
@@ -147,6 +149,7 @@
     if(REGION_LOOKUP.has(spellingFixed)) return REGION_LOOKUP.get(spellingFixed);
     if(explicitAliases[spellingFixed]) return explicitAliases[spellingFixed];
 
+    if(EXPLORATION_SUPPLEMENT.some(a=>normRegionName(a.field)===raw)) return "Exploration locations";
     return "Other / Unmapped";
   }
   const load=(key)=>{try{const x=JSON.parse(localStorage.getItem(key)||"{}");return x&&typeof x==="object"?x:{}}catch{return {}}};
@@ -234,6 +237,30 @@
       if(!target.achievements.some(x=>`${normField(x?.name)}::${normField(x?.objective)}`===k)) target.achievements.push(a);
     });
   });
+  // The wiki snapshots cover only achievements matched to tracked fields or dungeons.
+  // Keep additional locations available even when they have no illustration data.
+  // If a future sync adds an entry, use that entry and avoid a second checkbox.
+  const coveredExploreNames=new Set([
+    ...Object.values(FIELD_ACH.fields||{}).flat(),
+    ...Object.values(DUNGEON_ACH.dungeons||{}).flat()
+  ].filter(a=>a.category==="Explore").map(a=>normField(a.name)));
+  const supplementFieldAliases={
+    "City of Lilliput":"Liliput",
+    "Knossos":"Knossos Field",
+    "Pheuma":"Pneumia"
+  };
+  EXPLORATION_SUPPLEMENT.forEach(a=>{
+    if(coveredExploreNames.has(normField(a.name)))return;
+    const fieldName=supplementFieldAliases[a.field]||a.field;
+    const name=canonicalFieldName(fieldName);
+    let target=mergedFields.get(name);
+    if(!target){
+      target={name,illustrations:[],achievements:[],wikiOrder:Number.POSITIVE_INFINITY};
+      mergedFields.set(name,target);
+    }
+    target.achievements.push({...a,sourceField:name});
+    coveredExploreNames.add(normField(a.name));
+  });
   const FIELD_LEVEL_FALLBACK={
     "Webfoot Octopus Temple":101
   };
@@ -278,6 +305,7 @@
           <span class="dungeon-achievement-name">${esc(a.name)} <span class="dungeon-achievement-via">(via ${esc(a.category||"Explore")})</span></span>
           <span class="dungeon-achievement-objective"><strong>Objective:</strong> ${esc(a.objective||"—")}</span>
           ${notes?`<span class="dungeon-achievement-notes"><strong>Notes:</strong> ${esc(notes)}</span>`:""}
+          ${a.source&&/^https:\/\/(latale\.info|latale\.wiki\.gg)\//.test(a.source)?`<span class="dungeon-achievement-notes"><a href="${esc(a.source)}" target="_blank" rel="noopener noreferrer">Guide source ↗</a></span>`:""}
         </span>
         ${a.points?`<span class="dungeon-achievement-points">${esc(a.points)} pts</span>`:""}
       </label>`;

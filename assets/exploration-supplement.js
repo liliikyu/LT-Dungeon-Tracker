@@ -1,0 +1,183 @@
+// Additional exploration locations and instructions. Kept separate from wiki sync snapshots.
+window.LT_EXPLORATION_SUPPLEMENT = [
+  {
+    "field": "Dragon's Lair",
+    "name": "Beginning the Scenario",
+    "objective": "Enter Dragon's Lair",
+    "category": "Explore",
+    "notes": "Dungeon: Dragon's Lair 1 (428,1247) · Dungeon List - Lv.1~150",
+    "points": 10,
+    "source": "https://latale.wiki.gg/wiki/Achievement"
+  },
+  {
+    "field": "Hel's Door",
+    "name": "Hel's Door",
+    "objective": "Enter Hel's Door",
+    "category": "Explore",
+    "notes": "Dungeon: Hel's Door (420,887) · Dungeon List - Lv.151~199",
+    "points": 25,
+    "source": "https://latale.wiki.gg/wiki/Achievement"
+  },
+  {
+    "field": "Selki Spa",
+    "name": "Ice Lady's Retirement",
+    "objective": "Enter Selki Spa / Enter Garden of Daydream",
+    "category": "Explore",
+    "notes": "Must enter Guild Boss and Spa crop rooms",
+    "points": 45,
+    "source": "https://latale.wiki.gg/wiki/Achievement"
+  },
+  {
+    "field": "Shuttle Launch Site",
+    "name": "Jiendia Under My Skin",
+    "objective": "Enter Shuttle Launch Site",
+    "category": "Explore",
+    "notes": "Shuttle Launch Site (727,623) · Dungeon List - Lv.1~150 - Valhalla, then enter Shuttle Launch Site",
+    "points": 20,
+    "source": "https://latale.wiki.gg/wiki/Achievement"
+  },
+  {
+    "field": "City of Lilliput",
+    "name": "Very Spicy Pepper",
+    "objective": "Enter Lilliput Highway",
+    "category": "Explore",
+    "notes": "Lilliput Highway (550,1311) · Quest - Lv.140~160 - City of Lilliput, then enter Lilliput Field and walk or teleport right",
+    "points": 30,
+    "source": "https://latale.wiki.gg/wiki/Achievement"
+  },
+  {
+    "field": "Bridge of Merhen",
+    "name": "Beautiful Snow",
+    "objective": "Enter Bridge of Merhen",
+    "category": "Explore",
+    "notes": "Bridge of Merhen (1759,799) · Quest - Lv.120~140 - City of Atlantis, then take portal to Snowfield",
+    "points": 20,
+    "source": "https://latale.wiki.gg/wiki/Achievement"
+  },
+  {
+    "field": "City of Elias",
+    "name": "Blind Spot",
+    "objective": "Go to the Elias Tool Shop",
+    "category": "Explore",
+    "notes": "City of Elias (773,1253) · Quest - Lv.1~20 - City of Elias",
+    "points": 40,
+    "source": "https://latale.wiki.gg/wiki/Achievement"
+  },
+  {
+    "field": "City of Atlantis",
+    "name": "Wright Brothers",
+    "objective": "Ride Nai's Apparatus",
+    "category": "Explore",
+    "notes": "Nai's Apparatus (400,479) · Quest - Lv.120~140 - City of Atlantis, then talk to Nai on the left and choose to warp to Toad Town",
+    "points": 40,
+    "source": "https://latale.wiki.gg/wiki/Achievement"
+  },
+  {
+    "field": "Druid Ridge",
+    "name": "New Discovery",
+    "objective": "Discover the Druid Ridge",
+    "category": "Explore",
+    "notes": "Druid Ridge (306,1455) · Quest - Lv.200~220 - Druid Ridge",
+    "points": 30,
+    "source": "https://latale.wiki.gg/wiki/Achievement"
+  },
+  {
+    "field": "Jude Capital",
+    "name": "New Continent",
+    "objective": "Enter Eastern Jude Frontier",
+    "category": "Explore",
+    "notes": "Eastern Jude Frontier (1459,1391) · Quest - Lv.220~235 - Jude Capital",
+    "points": 30,
+    "source": "https://latale.wiki.gg/wiki/Achievement"
+  },
+  {
+    "field": "Lumen",
+    "name": "The City of Hope?!",
+    "objective": "Enter Lumen",
+    "category": "Explore",
+    "notes": "Lumen (1378,1495) · Quest - Lv.220~235 - Lumen",
+    "points": 30,
+    "source": "https://latale.wiki.gg/wiki/Achievement"
+  },
+  {
+    "field": "Old Belos",
+    "name": "Memories",
+    "objective": "Enter Old Belos",
+    "category": "Explore",
+    "notes": "Old Belos (475,1455) · Quest - Lv.220~235 - Lumen Headquarters, then enter Old Belos",
+    "points": 30,
+    "source": "https://latale.wiki.gg/wiki/Achievement"
+  },
+  {
+    "field": "Tartaros",
+    "name": "Underworld City",
+    "objective": "Enter Tartaros",
+    "category": "Explore",
+    "notes": "Tartaros (2730,1455) · Quest - *Lv.1~ - Tartaros",
+    "points": 30,
+    "source": "https://latale.wiki.gg/wiki/Achievement"
+  },
+  {
+    "field": "Knossos",
+    "name": "Knossos",
+    "objective": "Knossos",
+    "category": "Explore",
+    "notes": "Knossos 1 (90,1375) · Quest - *Lv.1~ - Knossos",
+    "points": 30,
+    "source": "https://latale.wiki.gg/wiki/Achievement"
+  },
+  {
+    "field": "Pheuma",
+    "name": "Pneuma",
+    "objective": "Pneuma",
+    "category": "Explore",
+    "notes": "Pneuma 2 (2448,168) · Quest - *Lv.1~ - Pneuma",
+    "points": 30,
+    "source": "https://latale.wiki.gg/wiki/Achievement"
+  },
+  {
+    "field": "Glaston Central Plaza",
+    "name": "Glaston Central Plaza",
+    "objective": "Glaston Central Plaza",
+    "category": "Explore",
+    "notes": "Northern Plaza (3217,927) · Town List - Freios [Western] - Glaston Central Plaza - Jump on tree besides Postman",
+    "points": 30,
+    "source": "https://latale.wiki.gg/wiki/Achievement"
+  },
+  {
+    "field": "Nidaros",
+    "name": "Nidaros",
+    "objective": "Nidros",
+    "category": "Explore",
+    "notes": "Enter Nidaros Village from Salar Coast 3. Climb the clock tower near the save stone, then jump toward the house at the far right. Trigger area near X 5067, Y 393.",
+    "points": 30,
+    "source": "https://latale.wiki.gg/wiki/Achievement"
+  },
+  {
+    "field": "Debesys",
+    "name": "Debesys",
+    "objective": "Debesys",
+    "category": "Explore",
+    "notes": "Enter the left portal in Rikimo Pelke to reach Debesys. Climb the house behind NPC Lashelis, then double-jump from the highest point of the roof. Trigger area near X 2067, Y 0.",
+    "points": 30,
+    "source": "https://latale.wiki.gg/wiki/Achievement"
+  },
+  {
+    "field": "Mistwood",
+    "name": "Mistwood",
+    "objective": "Mistwood",
+    "category": "Explore",
+    "notes": "Go to the entrance of Silent Spiral in Mistwood, around X 968, Y 1300. Move around the entrance to trigger the achievement.",
+    "points": 30,
+    "source": "https://latale.info/75"
+  },
+  {
+    "field": "Aether Road",
+    "name": "Aether Road",
+    "objective": "The road to the City of Angels",
+    "category": "Explore",
+    "notes": "From Whispering Hill 2, enter Aether Road. Reach Aether Road 3 and move around X 3200, Y 220 to trigger the achievement.",
+    "points": 30,
+    "source": "https://latale.info/75"
+  }
+];

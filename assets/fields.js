@@ -40,7 +40,7 @@
     ],
     "Western Freios": [
       "Invernel Ruins","Glaston Admin Area","LaChouette Slums","Oscar Road","Linlos, Sacred place","Ygdir","Salar Coast",
-      "Crystal Moon Forest","Laran Road","Whispering Hill","Vayuna Canyon","Oracrium","Air Island"
+      "Crystal Moon Forest","Laran Road","Whispering Hill","Vayuna Canyon","Oracrium","Air Island","Aether Road"
     ],
     "Eastland": [
       "Deborah Snowfield","Avalon","Old Belos","Burning City","Zisk Plains","White Cole Canyon","Waterlily Forest",

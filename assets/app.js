@@ -133,12 +133,46 @@
     return tag ? `${name} (${tag})` : name;
   }
 
+  function normalizeMonsterIllustrationStats(values) {
+    const result = values.map((value) => String(value || "").trim()).filter(Boolean);
+    const pairs = [
+      { left: /^Minimum Attack\\s+(.+)$/i, right: /^Maximum Attack\\s+(.+)$/i, label: "Dual Attack" },
+      { left: /^Weapon Minimum Attack\\s+(.+)$/i, right: /^Weapon Maximum Attack\\s+(.+)$/i, label: "Weapon Dual Attack" },
+      { left: /^Magic(?:al)? Back Attack Damage\\s+(.+)$/i, right: /^Physical Back Attack Damage\\s+(.+)$/i, label: "Dual Back Attack Damage" },
+    ];
+    for (const pair of pairs) {
+      let index = 0;
+      while (index < result.length) {
+        const left = pair.left.exec(result[index]);
+        if (!left) {
+          index += 1;
+          continue;
+        }
+        const rightIndex = result.findIndex((stat, statIndex) => {
+          if (statIndex === index) return false;
+          const match = pair.right.exec(stat);
+          return match && match[1] === left[1];
+        });
+        if (rightIndex < 0) {
+          index += 1;
+          continue;
+        }
+        const keepIndex = Math.min(index, rightIndex);
+        const removeIndex = Math.max(index, rightIndex);
+        result[keepIndex] = `${pair.label} ${left[1]}`;
+        result.splice(removeIndex, 1);
+        index = keepIndex + 1;
+      }
+    }
+    return result;
+  }
+
   function monsterEntryStats(monster) {
     if (!monster || typeof monster === "string") return [];
-    if (Array.isArray(monster.stats)) return monster.stats.map((stat) => String(stat || "").trim()).filter(Boolean);
-    return ["stat_1", "stat_2", "stat_3", "stat_4", "stat_5"]
-      .map((key) => String(monster[key] || "").trim())
-      .filter(Boolean);
+    const stats = Array.isArray(monster.stats)
+      ? monster.stats
+      : ["stat_1", "stat_2", "stat_3", "stat_4", "stat_5"].map((key) => monster[key]);
+    return normalizeMonsterIllustrationStats(stats);
   }
 
   function monsterCompletionKey(dungeonName, monsterName) {

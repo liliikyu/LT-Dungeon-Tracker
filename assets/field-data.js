@@ -1,8 +1,8 @@
 window.LT_FIELD_DATA = {
   "source": {
-    "monsters": "https://latale.wiki.gg/wiki/Monster_Illustrations"
+    "monsters": "https://docs.google.com/spreadsheets/d/15aKwZohEpEwa9fOOnrcqZvAQ-JdHrVLcRTKglM2g1EQ/edit#gid=1838972912"
   },
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "fields": {
     "Abyss Ruins": {
       "illustrations": [
@@ -10,28 +10,42 @@ window.LT_FIELD_DATA = {
           "name": "Grell",
           "group": "Lv. 81 ~ 100",
           "level": "Lv. 81 ~ 100",
-          "sourceField": "Abyss Ruins"
+          "sourceField": "Abyss Ruins",
+          "stats": [
+            "Strength +3"
+          ]
         },
         {
           "name": "Hippocampus",
           "group": "Lv. 81 ~ 100",
           "level": "Lv. 81 ~ 100",
-          "sourceField": "Abyss Ruins"
+          "sourceField": "Abyss Ruins",
+          "stats": [
+            "Magic +3"
+          ]
         },
         {
           "name": "Camper",
           "group": "Lv. 81 ~ 100",
           "level": "Lv. 81 ~ 100",
-          "sourceField": "Abyss Ruins"
+          "sourceField": "Abyss Ruins",
+          "stats": [
+            "Magic +3"
+          ]
         },
         {
           "name": "Corala",
           "group": "Lv. 81 ~ 100",
           "level": "Lv. 81 ~ 100",
-          "sourceField": "Abyss Ruins"
+          "sourceField": "Abyss Ruins",
+          "stats": [
+            "Magic +3"
+          ]
         }
       ],
-      "wiki_order": 34
+      "region": "Jiendia",
+      "continent": "Jiendia",
+      "wiki_order": 131
     },
     "Adrica": {
       "illustrations": [
@@ -39,28 +53,42 @@ window.LT_FIELD_DATA = {
           "name": "Hungry Grayjewel",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Adrica"
+          "sourceField": "Adrica",
+          "stats": [
+            "Magic +13"
+          ]
         },
         {
           "name": "DS",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Adrica"
+          "sourceField": "Adrica",
+          "stats": [
+            "Luck +13"
+          ]
         },
         {
           "name": "Flag Agnus",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Adrica"
+          "sourceField": "Adrica",
+          "stats": [
+            "Strength +13"
+          ]
         },
         {
           "name": "Sleepy Tremendes",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Adrica"
+          "sourceField": "Adrica",
+          "stats": [
+            "Stamina +13"
+          ]
         }
       ],
-      "wiki_order": 103
+      "region": "Eastland",
+      "continent": "Eastland",
+      "wiki_order": 814
     },
     "Aie Island": {
       "illustrations": [
@@ -68,28 +96,42 @@ window.LT_FIELD_DATA = {
           "name": "Pigma No.1",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Aie Island"
+          "sourceField": "Aie Island",
+          "stats": [
+            "Maximum HP +15"
+          ]
         },
         {
           "name": "Sheep Dolly",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Aie Island"
+          "sourceField": "Aie Island",
+          "stats": [
+            "Strength +20"
+          ]
         },
         {
           "name": "Red Controller",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Aie Island"
+          "sourceField": "Aie Island",
+          "stats": [
+            "Dual Static Damage +25"
+          ]
         },
         {
           "name": "Negligent Focalo",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Aie Island"
+          "sourceField": "Aie Island",
+          "stats": [
+            "Dual Static Damage +25"
+          ]
         }
       ],
-      "wiki_order": 113
+      "region": "Western Freios",
+      "continent": "Freios",
+      "wiki_order": 855
     },
     "Aircraft Crash Site": {
       "illustrations": [
@@ -97,51 +139,70 @@ window.LT_FIELD_DATA = {
           "name": "Imperial Engineer",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "Aircraft Crash Site"
+          "sourceField": "Aircraft Crash Site",
+          "stats": [
+            "Stamina +5"
+          ]
         },
         {
           "name": "Imperial Evil Golem",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "Aircraft Crash Site"
+          "sourceField": "Aircraft Crash Site",
+          "stats": [
+            "Luck +5"
+          ]
         },
         {
           "name": "Evil Drone Golem",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "Aircraft Crash Site"
+          "sourceField": "Aircraft Crash Site",
+          "stats": [
+            "Magic +5"
+          ]
         },
         {
           "name": "Advanced Ranger",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "Aircraft Crash Site"
+          "sourceField": "Aircraft Crash Site",
+          "stats": [
+            "Strength +5"
+          ]
         },
         {
           "name": "Imperial Advanced Golem",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "Aircraft Crash Site"
+          "sourceField": "Aircraft Crash Site",
+          "stats": [
+            "Stamina +5"
+          ]
         },
         {
           "name": "Advanced Drone Golem",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "Aircraft Crash Site"
-        }
-      ],
-      "wiki_order": 76
-    },
-    "Aircraft Crash Site 3": {
-      "illustrations": [
+          "sourceField": "Aircraft Crash Site",
+          "stats": [
+            "Luck +5"
+          ]
+        },
         {
           "name": "Mutant Mechapring",
-          "group": "",
+          "group": "Mutant Monster",
           "level": "",
-          "sourceField": "Aircraft Crash Site 3"
+          "sourceField": "Aircraft Crash Site",
+          "stats": [
+            "Maximum HP +300",
+            "Critical Damage +2"
+          ]
         }
       ],
-      "wiki_order": 1
+      "region": "Freios",
+      "continent": "Freios",
+      "wiki_order": 363
     },
     "Aki City": {
       "illustrations": [
@@ -149,34 +210,133 @@ window.LT_FIELD_DATA = {
           "name": "Yellow Aki Golem",
           "group": "Lv. 221 ~ 240",
           "level": "Lv. 221 ~ 240",
-          "sourceField": "Aki City"
+          "sourceField": "Aki City",
+          "stats": [
+            "Strength +6",
+            "Magic +6"
+          ]
         },
         {
           "name": "Blaster Kitty Bot",
           "group": "Lv. 221 ~ 240",
           "level": "Lv. 221 ~ 240",
-          "sourceField": "Aki City"
+          "sourceField": "Aki City",
+          "stats": [
+            "Stamina +6",
+            "Luck +6"
+          ]
         },
         {
           "name": "Boxer Bot",
           "group": "Lv. 221 ~ 240",
           "level": "Lv. 221 ~ 240",
-          "sourceField": "Aki City"
+          "sourceField": "Aki City",
+          "stats": [
+            "Basic Stats +4"
+          ]
         },
         {
           "name": "Acid Lava Bubble",
           "group": "Lv. 221 ~ 240",
           "level": "Lv. 221 ~ 240",
-          "sourceField": "Aki City"
+          "sourceField": "Aki City",
+          "stats": [
+            "Maximum HP +50",
+            "Strength +3"
+          ]
         },
         {
           "name": "Venom Lava Bubble",
           "group": "Lv. 221 ~ 240",
           "level": "Lv. 221 ~ 240",
-          "sourceField": "Aki City"
+          "sourceField": "Aki City",
+          "stats": [
+            "Maximum HP +50",
+            "Magic +3"
+          ]
+        },
+        {
+          "name": "Gatling Squad",
+          "group": "Lv. 221 ~ 240",
+          "level": "Lv. 221 ~ 240",
+          "sourceField": "Aki City",
+          "stats": [
+            "Dual Static Damage +30"
+          ]
+        },
+        {
+          "name": "Cannon Squad",
+          "group": "Lv. 221 ~ 240",
+          "level": "Lv. 221 ~ 240",
+          "sourceField": "Aki City",
+          "stats": [
+            "Dual Static Damage +30"
+          ]
+        },
+        {
+          "name": "Shotgun Squad",
+          "group": "Lv. 221 ~ 240",
+          "level": "Lv. 221 ~ 240",
+          "sourceField": "Aki City",
+          "stats": [
+            "Defense +12",
+            "Basic Stats +2"
+          ]
+        },
+        {
+          "name": "Pink Aki Golem",
+          "group": "Lv. 221 ~ 240",
+          "level": "Lv. 221 ~ 240",
+          "sourceField": "Aki City",
+          "stats": [
+            "Elemental Resistance +12",
+            "Basic Stats +2"
+          ]
+        },
+        {
+          "name": "Blue Aki Golem",
+          "group": "Lv. 221 ~ 240",
+          "level": "Lv. 221 ~ 240",
+          "sourceField": "Aki City",
+          "stats": [
+            "Dual Static Defense +5",
+            "Basic Stats +2"
+          ]
+        },
+        {
+          "name": "Thief Kitty Bot",
+          "group": "Lv. 221 ~ 240",
+          "level": "Lv. 221 ~ 240",
+          "sourceField": "Aki City",
+          "stats": [
+            "Dual Static Defense +5",
+            "Basic Stats +2"
+          ]
+        },
+        {
+          "name": "Knight Kitty Bot",
+          "group": "Lv. 221 ~ 240",
+          "level": "Lv. 221 ~ 240",
+          "sourceField": "Aki City",
+          "stats": [
+            "Dual Static Defense +5",
+            "Basic Stats +2"
+          ]
+        },
+        {
+          "name": "Akiragon",
+          "group": "Lv. 221 ~ 240",
+          "level": "Lv. 221 ~ 240",
+          "sourceField": "Aki City",
+          "stats": [
+            "Attack +5",
+            "Elemental Intensity +5"
+          ]
         }
       ],
-      "wiki_order": 92
+      "region": "Freios",
+      "continent": "Freios",
+      "wiki_order": 597
     },
     "Amalrune Desert": {
       "illustrations": [
@@ -184,28 +344,42 @@ window.LT_FIELD_DATA = {
           "name": "Priestess of Fear",
           "group": "Lv. 241 ~ 260",
           "level": "Lv. 241 ~ 260",
-          "sourceField": "Amalrune Desert"
+          "sourceField": "Amalrune Desert",
+          "stats": [
+            "Magic +13"
+          ]
         },
         {
           "name": "Sandstorm Fighter",
           "group": "Lv. 241 ~ 260",
           "level": "Lv. 241 ~ 260",
-          "sourceField": "Amalrune Desert"
+          "sourceField": "Amalrune Desert",
+          "stats": [
+            "Luck +13"
+          ]
         },
         {
           "name": "Ra's Bodyguard",
           "group": "Lv. 241 ~ 260",
           "level": "Lv. 241 ~ 260",
-          "sourceField": "Amalrune Desert"
+          "sourceField": "Amalrune Desert",
+          "stats": [
+            "Strength +13"
+          ]
         },
         {
           "name": "Desert Nakba",
           "group": "Lv. 241 ~ 260",
           "level": "Lv. 241 ~ 260",
-          "sourceField": "Amalrune Desert"
+          "sourceField": "Amalrune Desert",
+          "stats": [
+            "Stamina +13"
+          ]
         }
       ],
-      "wiki_order": 100
+      "region": "Eastland",
+      "continent": "Eastland",
+      "wiki_order": 783
     },
     "Ancient Forest": {
       "illustrations": [
@@ -213,22 +387,34 @@ window.LT_FIELD_DATA = {
           "name": "Blue Wolf",
           "group": "Lv. 1 ~ 20",
           "level": "Lv. 1 ~ 20",
-          "sourceField": "Ancient Forest"
+          "sourceField": "Ancient Forest",
+          "stats": [
+            "Strength +10",
+            "Magic +10"
+          ]
         },
         {
           "name": "Fusu Husu",
           "group": "Lv. 1 ~ 20",
           "level": "Lv. 1 ~ 20",
-          "sourceField": "Ancient Forest"
+          "sourceField": "Ancient Forest",
+          "stats": [
+            "Magic +1"
+          ]
         },
         {
           "name": "Wild Boar",
           "group": "Lv. 1 ~ 20",
           "level": "Lv. 1 ~ 20",
-          "sourceField": "Ancient Forest"
+          "sourceField": "Ancient Forest",
+          "stats": [
+            "Strength +1"
+          ]
         }
       ],
-      "wiki_order": 6
+      "region": "Jiendia",
+      "continent": "Jiendia",
+      "wiki_order": 4
     },
     "Ant Cave": {
       "illustrations": [
@@ -236,45 +422,24 @@ window.LT_FIELD_DATA = {
           "name": "Ant Fighter",
           "group": "Lv. 61 ~ 80",
           "level": "Lv. 61 ~ 80",
-          "sourceField": "Ant Cave"
+          "sourceField": "Ant Cave",
+          "stats": [
+            "Magic +1"
+          ]
         },
         {
           "name": "Ant Queen",
           "group": "Lv. 81 ~ 100",
           "level": "Lv. 81 ~ 100",
-          "sourceField": "Ant Cave"
+          "sourceField": "Ant Cave",
+          "stats": [
+            "Stamina +1"
+          ]
         }
       ],
-      "wiki_order": 22
-    },
-    "Aqua Garden": {
-      "illustrations": [
-        {
-          "name": "Lime Dragon",
-          "group": "Lv. 81 ~ 100",
-          "level": "Lv. 81 ~ 100",
-          "sourceField": "Aqua Garden"
-        },
-        {
-          "name": "Baby Earth Dragon",
-          "group": "Lv. 81 ~ 100",
-          "level": "Lv. 81 ~ 100",
-          "sourceField": "Aqua Garden"
-        },
-        {
-          "name": "Baby Wind Dragon",
-          "group": "Lv. 81 ~ 100",
-          "level": "Lv. 81 ~ 100",
-          "sourceField": "Aqua Garden"
-        },
-        {
-          "name": "Baby Water Dragon",
-          "group": "Lv. 81 ~ 100",
-          "level": "Lv. 81 ~ 100",
-          "sourceField": "Aqua Garden"
-        }
-      ],
-      "wiki_order": 29
+      "region": "Jiendia",
+      "continent": "Jiendia",
+      "wiki_order": 84
     },
     "Aquarium": {
       "illustrations": [
@@ -282,28 +447,42 @@ window.LT_FIELD_DATA = {
           "name": "Hameha",
           "group": "Lv. 121 ~ 140",
           "level": "Lv. 121 ~ 140",
-          "sourceField": "Aquarium"
+          "sourceField": "Aquarium",
+          "stats": [
+            "Strength +4"
+          ]
         },
         {
           "name": "Swellfish",
           "group": "Lv. 121 ~ 140",
           "level": "Lv. 121 ~ 140",
-          "sourceField": "Aquarium"
+          "sourceField": "Aquarium",
+          "stats": [
+            "Luck +4"
+          ]
         },
         {
           "name": "Shachi",
           "group": "Lv. 121 ~ 140",
           "level": "Lv. 121 ~ 140",
-          "sourceField": "Aquarium"
+          "sourceField": "Aquarium",
+          "stats": [
+            "Stamina +4"
+          ]
         },
         {
           "name": "Shirena",
           "group": "Lv. 121 ~ 140",
           "level": "Lv. 121 ~ 140",
-          "sourceField": "Aquarium"
+          "sourceField": "Aquarium",
+          "stats": [
+            "Magical Minimum Damage +1"
+          ]
         }
       ],
-      "wiki_order": 47
+      "region": "Jiendia",
+      "continent": "Jiendia",
+      "wiki_order": 192
     },
     "Arcadia": {
       "illustrations": [
@@ -311,46 +490,69 @@ window.LT_FIELD_DATA = {
           "name": "Frog G",
           "group": "Lv. 21 ~ 40",
           "level": "Lv. 21 ~ 40",
-          "sourceField": "Arcadia"
+          "sourceField": "Arcadia",
+          "stats": [
+            "Strength+1"
+          ]
         },
         {
           "name": "White-Tailed Gumiho",
           "group": "Lv. 21 ~ 40",
           "level": "Lv. 21 ~ 40",
-          "sourceField": "Arcadia"
+          "sourceField": "Arcadia",
+          "stats": [
+            "Luck +1"
+          ]
         },
         {
           "name": "Privaring",
           "group": "Lv. 21 ~ 40",
           "level": "Lv. 21 ~ 40",
-          "sourceField": "Arcadia"
+          "sourceField": "Arcadia",
+          "stats": [
+            "Magic +1"
+          ]
         },
         {
           "name": "Great Monkey",
           "group": "Lv. 21 ~ 40",
           "level": "Lv. 21 ~ 40",
-          "sourceField": "Arcadia"
+          "sourceField": "Arcadia",
+          "stats": [
+            "Stamina +1"
+          ]
         },
         {
           "name": "Mouth Peach",
           "group": "Lv. 21 ~ 40",
           "level": "Lv. 21 ~ 40",
-          "sourceField": "Arcadia"
+          "sourceField": "Arcadia",
+          "stats": [
+            "Strength+1"
+          ]
         },
         {
           "name": "Black Tiger",
           "group": "Lv. 21 ~ 40",
           "level": "Lv. 21 ~ 40",
-          "sourceField": "Arcadia"
+          "sourceField": "Arcadia",
+          "stats": [
+            "Magic +1"
+          ]
         },
         {
           "name": "White Tiger",
           "group": "Lv. 21 ~ 40",
           "level": "Lv. 21 ~ 40",
-          "sourceField": "Arcadia"
+          "sourceField": "Arcadia",
+          "stats": [
+            "Stamina +1"
+          ]
         }
       ],
-      "wiki_order": 13
+      "region": "Jiendia",
+      "continent": "Jiendia",
+      "wiki_order": 28
     },
     "Aurora Forest": {
       "illustrations": [
@@ -358,45 +560,63 @@ window.LT_FIELD_DATA = {
           "name": "Gardener Head",
           "group": "Lv. 201 ~ 220",
           "level": "Lv. 201 ~ 220",
-          "sourceField": "Aurora Forest"
+          "sourceField": "Aurora Forest",
+          "stats": [
+            "Strength +7"
+          ]
         },
         {
           "name": "Flower Bush",
           "group": "Lv. 201 ~ 220",
           "level": "Lv. 201 ~ 220",
-          "sourceField": "Aurora Forest"
+          "sourceField": "Aurora Forest",
+          "stats": [
+            "Magic +7"
+          ]
         },
         {
           "name": "Aurora Guardian",
           "group": "Lv. 201 ~ 220",
           "level": "Lv. 201 ~ 220",
-          "sourceField": "Aurora Forest"
+          "sourceField": "Aurora Forest",
+          "stats": [
+            "Stamina +7"
+          ]
         },
         {
           "name": "Ace of Diamonds",
           "group": "Lv. 201 ~ 220",
           "level": "Lv. 201 ~ 220",
-          "sourceField": "Aurora Forest"
+          "sourceField": "Aurora Forest",
+          "stats": [
+            "Luck +7"
+          ]
         },
         {
           "name": "Ace of Clubs",
           "group": "Lv. 201 ~ 220",
           "level": "Lv. 201 ~ 220",
-          "sourceField": "Aurora Forest"
-        }
-      ],
-      "wiki_order": 87
-    },
-    "Aurora Forest 3": {
-      "illustrations": [
+          "sourceField": "Aurora Forest",
+          "stats": [
+            "Basic Stats +5"
+          ]
+        },
         {
           "name": "Mutant Specter",
-          "group": "",
+          "group": "Mutant Monster",
           "level": "",
-          "sourceField": "Aurora Forest 3"
+          "sourceField": "Aurora Forest",
+          "stats": [
+            "Stun Res +1%",
+            "Defense +50",
+            "Elemental Resistance +50",
+            "Basic Stats +50"
+          ]
         }
       ],
-      "wiki_order": 4
+      "region": "Freios",
+      "continent": "Freios",
+      "wiki_order": 484
     },
     "Avalon": {
       "illustrations": [
@@ -404,45 +624,43 @@ window.LT_FIELD_DATA = {
           "name": "Recently Gamiel",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Avalon"
+          "sourceField": "Avalon",
+          "stats": [
+            "Strength +10"
+          ]
         },
         {
           "name": "Apple Tariel",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Avalon"
+          "sourceField": "Avalon",
+          "stats": [
+            "Magic +10"
+          ]
         },
         {
           "name": "Green Beaked Harab",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Avalon"
+          "sourceField": "Avalon",
+          "stats": [
+            "Stamina +10"
+          ]
         },
         {
           "name": "Gha'agsheblah of Destruction",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Avalon"
+          "sourceField": "Avalon",
+          "stats": [
+            "Strength +5",
+            "Magic +5"
+          ]
         }
       ],
-      "wiki_order": 111
-    },
-    "Base Snowfield": {
-      "illustrations": [
-        {
-          "name": "White Beetle G",
-          "group": "Lv. 81 ~ 100",
-          "level": "Lv. 81 ~ 100",
-          "sourceField": "Base Snowfield"
-        },
-        {
-          "name": "Shaggy",
-          "group": "Lv. 81 ~ 100",
-          "level": "Lv. 81 ~ 100",
-          "sourceField": "Base Snowfield"
-        }
-      ],
-      "wiki_order": 28
+      "region": "Eastland",
+      "continent": "Eastland",
+      "wiki_order": 847
     },
     "Behemoth's Stomach": {
       "illustrations": [
@@ -450,46 +668,69 @@ window.LT_FIELD_DATA = {
           "name": "Super Germs",
           "group": "Lv. 61 ~ 80",
           "level": "Lv. 61 ~ 80",
-          "sourceField": "Behemoth's Stomach"
+          "sourceField": "Behemoth's Stomach",
+          "stats": [
+            "Luck +1"
+          ]
         },
         {
           "name": "Super Germs Leader",
           "group": "Lv. 61 ~ 80",
           "level": "Lv. 61 ~ 80",
-          "sourceField": "Behemoth's Stomach"
+          "sourceField": "Behemoth's Stomach",
+          "stats": [
+            "Magic +1"
+          ]
         },
         {
           "name": "Nurse White",
           "group": "Lv. 61 ~ 80",
           "level": "Lv. 61 ~ 80",
-          "sourceField": "Behemoth's Stomach"
+          "sourceField": "Behemoth's Stomach",
+          "stats": [
+            "Strength +1"
+          ]
         },
         {
           "name": "Doctor Red",
           "group": "Lv. 61 ~ 80",
           "level": "Lv. 61 ~ 80",
-          "sourceField": "Behemoth's Stomach"
+          "sourceField": "Behemoth's Stomach",
+          "stats": [
+            "Stamina +1"
+          ]
         },
         {
           "name": "Germ Spore",
           "group": "Lv. 61 ~ 80",
           "level": "Lv. 61 ~ 80",
-          "sourceField": "Behemoth's Stomach"
+          "sourceField": "Behemoth's Stomach",
+          "stats": [
+            "Magic +1"
+          ]
         },
         {
           "name": "Germ Spore Leader",
           "group": "Lv. 61 ~ 80",
           "level": "Lv. 61 ~ 80",
-          "sourceField": "Behemoth's Stomach"
+          "sourceField": "Behemoth's Stomach",
+          "stats": [
+            "Magic +1"
+          ]
         },
         {
           "name": "Puke",
           "group": "Lv. 61 ~ 80",
           "level": "Lv. 61 ~ 80",
-          "sourceField": "Behemoth's Stomach"
+          "sourceField": "Behemoth's Stomach",
+          "stats": [
+            "Strength +1"
+          ]
         }
       ],
-      "wiki_order": 21
+      "region": "Jiendia",
+      "continent": "Jiendia",
+      "wiki_order": 77
     },
     "Bifrost": {
       "illustrations": [
@@ -497,28 +738,42 @@ window.LT_FIELD_DATA = {
           "name": "Shinden Kai",
           "group": "Lv. 141 ~ 160",
           "level": "Lv. 141 ~ 160",
-          "sourceField": "Bifrost"
+          "sourceField": "Bifrost",
+          "stats": [
+            "Strength +4"
+          ]
         },
         {
           "name": "Gotha",
           "group": "Lv. 141 ~ 160",
           "level": "Lv. 141 ~ 160",
-          "sourceField": "Bifrost"
+          "sourceField": "Bifrost",
+          "stats": [
+            "Magic +4"
+          ]
         },
         {
           "name": "Mustang",
           "group": "Lv. 141 ~ 160",
           "level": "Lv. 141 ~ 160",
-          "sourceField": "Bifrost"
+          "sourceField": "Bifrost",
+          "stats": [
+            "Physical Minimum Damage +1"
+          ]
         },
         {
           "name": "Lightning",
           "group": "Lv. 141 ~ 160",
           "level": "Lv. 141 ~ 160",
-          "sourceField": "Bifrost"
+          "sourceField": "Bifrost",
+          "stats": [
+            "Magic +4"
+          ]
         }
       ],
-      "wiki_order": 52
+      "region": "Jiendia",
+      "continent": "Jiendia",
+      "wiki_order": 236
     },
     "Bongolle Train": {
       "illustrations": [
@@ -526,28 +781,41 @@ window.LT_FIELD_DATA = {
           "name": "Nez",
           "group": "Lv. 121 ~ 140",
           "level": "Lv. 121 ~ 140",
-          "sourceField": "Bongolle Train"
+          "sourceField": "Bongolle Train",
+          "stats": []
         },
         {
           "name": "Zal",
           "group": "Lv. 121 ~ 140",
           "level": "Lv. 121 ~ 140",
-          "sourceField": "Bongolle Train"
+          "sourceField": "Bongolle Train",
+          "stats": [
+            "Magic +3"
+          ]
         },
         {
           "name": "Rattlesnake",
           "group": "Lv. 121 ~ 140",
           "level": "Lv. 121 ~ 140",
-          "sourceField": "Bongolle Train"
+          "sourceField": "Bongolle Train",
+          "stats": [
+            "Luck +3"
+          ]
         },
         {
           "name": "Calamity Jane",
           "group": "Lv. 121 ~ 140",
           "level": "Lv. 121 ~ 140",
-          "sourceField": "Bongolle Train"
+          "sourceField": "Bongolle Train",
+          "stats": [
+            "Stamina +6",
+            "Magical Back Attack Damage +1"
+          ]
         }
       ],
-      "wiki_order": 45
+      "region": "Jiendia",
+      "continent": "Jiendia",
+      "wiki_order": 180
     },
     "Burning City": {
       "illustrations": [
@@ -555,34 +823,51 @@ window.LT_FIELD_DATA = {
           "name": "Destructive Spirit of Fire",
           "group": "Lv. 241 ~ 260",
           "level": "Lv. 241 ~ 260",
-          "sourceField": "Burning City"
+          "sourceField": "Burning City",
+          "stats": [
+            "Strength +12"
+          ]
         },
         {
           "name": "Corrupted Spirit of Water",
           "group": "Lv. 241 ~ 260",
           "level": "Lv. 241 ~ 260",
-          "sourceField": "Burning City"
+          "sourceField": "Burning City",
+          "stats": [
+            "Magic +12"
+          ]
         },
         {
           "name": "Corrupted Darkness",
           "group": "Lv. 241 ~ 260",
           "level": "Lv. 241 ~ 260",
-          "sourceField": "Burning City"
+          "sourceField": "Burning City",
+          "stats": [
+            "Stamina +12"
+          ]
         },
         {
           "name": "Evil Servant",
           "group": "Lv. 241 ~ 260",
           "level": "Lv. 241 ~ 260",
-          "sourceField": "Burning City"
+          "sourceField": "Burning City",
+          "stats": [
+            "Luck +12"
+          ]
         },
         {
           "name": "Corrupted Spirit of Wind",
           "group": "Lv. 241 ~ 260",
           "level": "Lv. 241 ~ 260",
-          "sourceField": "Burning City"
+          "sourceField": "Burning City",
+          "stats": [
+            "Basic Stats +3"
+          ]
         }
       ],
-      "wiki_order": 99
+      "region": "Eastland",
+      "continent": "Eastland",
+      "wiki_order": 762
     },
     "Cherry Lake": {
       "illustrations": [
@@ -590,34 +875,51 @@ window.LT_FIELD_DATA = {
           "name": "Hound",
           "group": "Lv. 21 ~ 40",
           "level": "Lv. 21 ~ 40",
-          "sourceField": "Cherry Lake"
+          "sourceField": "Cherry Lake",
+          "stats": [
+            "Luck +1"
+          ]
         },
         {
           "name": "Kappa",
           "group": "Lv. 21 ~ 40",
           "level": "Lv. 21 ~ 40",
-          "sourceField": "Cherry Lake"
+          "sourceField": "Cherry Lake",
+          "stats": [
+            "Item Drop Rate +1"
+          ]
         },
         {
           "name": "Warrior Kobold",
           "group": "Lv. 21 ~ 40",
           "level": "Lv. 21 ~ 40",
-          "sourceField": "Cherry Lake"
+          "sourceField": "Cherry Lake",
+          "stats": [
+            "Strength+1"
+          ]
         },
         {
           "name": "Cherry Ghost",
           "group": "Lv. 41 ~ 60",
           "level": "Lv. 41 ~ 60",
-          "sourceField": "Cherry Lake"
+          "sourceField": "Cherry Lake",
+          "stats": [
+            "Magic +1"
+          ]
         },
         {
           "name": "White Cherry Ghost",
           "group": "Lv. 41 ~ 60",
           "level": "Lv. 41 ~ 60",
-          "sourceField": "Cherry Lake"
+          "sourceField": "Cherry Lake",
+          "stats": [
+            "Stamina +2"
+          ]
         }
       ],
-      "wiki_order": 14
+      "region": "Jiendia",
+      "continent": "Jiendia",
+      "wiki_order": 37
     },
     "Chunsik Castle": {
       "illustrations": [
@@ -625,28 +927,42 @@ window.LT_FIELD_DATA = {
           "name": "Pierrot",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "Chunsik Castle"
+          "sourceField": "Chunsik Castle",
+          "stats": [
+            "Luck +3"
+          ]
         },
         {
           "name": "Medium Set",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "Chunsik Castle"
+          "sourceField": "Chunsik Castle",
+          "stats": [
+            "Luck +3"
+          ]
         },
         {
           "name": "Gandolf",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "Chunsik Castle"
+          "sourceField": "Chunsik Castle",
+          "stats": [
+            "Stamina +3"
+          ]
         },
         {
           "name": "Large Set",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "Chunsik Castle"
+          "sourceField": "Chunsik Castle",
+          "stats": [
+            "Strength +4"
+          ]
         }
       ],
-      "wiki_order": 74
+      "region": "Jiendia",
+      "continent": "Jiendia",
+      "wiki_order": 351
     },
     "Chunsik Land": {
       "illustrations": [
@@ -654,28 +970,42 @@ window.LT_FIELD_DATA = {
           "name": "Heart 3",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "Chunsik Land"
+          "sourceField": "Chunsik Land",
+          "stats": [
+            "Luck +3"
+          ]
         },
         {
           "name": "Spade 5",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "Chunsik Land"
+          "sourceField": "Chunsik Land",
+          "stats": [
+            "Luck +3"
+          ]
         },
         {
           "name": "Living Sword",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "Chunsik Land"
+          "sourceField": "Chunsik Land",
+          "stats": [
+            "Luck +3"
+          ]
         },
         {
           "name": "Checkers Knight",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "Chunsik Land"
+          "sourceField": "Chunsik Land",
+          "stats": [
+            "Physical Minimum Damage +1"
+          ]
         }
       ],
-      "wiki_order": 72
+      "region": "Jiendia",
+      "continent": "Jiendia",
+      "wiki_order": 325
     },
     "Chunsik Tunnel": {
       "illustrations": [
@@ -683,33 +1013,49 @@ window.LT_FIELD_DATA = {
           "name": "DigDig",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "Chunsik Tunnel"
+          "sourceField": "Chunsik Tunnel",
+          "stats": [
+            "Stamina +3"
+          ]
         },
         {
           "name": "BokuBoku",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "Chunsik Tunnel"
+          "sourceField": "Chunsik Tunnel",
+          "stats": [
+            "Strength +3"
+          ]
         },
         {
           "name": "HaniHani",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "Chunsik Tunnel"
+          "sourceField": "Chunsik Tunnel",
+          "stats": [
+            "Magic +3"
+          ]
         }
       ],
-      "wiki_order": 71
+      "region": "Jiendia",
+      "continent": "Jiendia",
+      "wiki_order": 318
     },
-    "Collapsed Tower": {
+    "Collapsed Tower (Vanaheimr)": {
       "illustrations": [
         {
           "name": "Melted Container",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "Collapsed Tower"
+          "sourceField": "Collapsed Tower (Vanaheimr)",
+          "stats": [
+            "Basic Stats +3"
+          ]
         }
       ],
-      "wiki_order": 78
+      "region": "Freios",
+      "continent": "Freios",
+      "wiki_order": 397
     },
     "Cookie Garden": {
       "illustrations": [
@@ -717,40 +1063,60 @@ window.LT_FIELD_DATA = {
           "name": "Fish Bread",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "Cookie Garden"
+          "sourceField": "Cookie Garden",
+          "stats": [
+            "Physical Maximum Damage +1"
+          ]
         },
         {
           "name": "Twin Ice Cream",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "Cookie Garden"
+          "sourceField": "Cookie Garden",
+          "stats": [
+            "Luck +3"
+          ]
         },
         {
           "name": "Large Twin Ice Cream",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "Cookie Garden"
+          "sourceField": "Cookie Garden",
+          "stats": [
+            "Stamina +3"
+          ]
         },
         {
           "name": "Burger",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "Cookie Garden"
+          "sourceField": "Cookie Garden",
+          "stats": [
+            "Strength +3"
+          ]
         },
         {
           "name": "Hot Fish Bread",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "Cookie Garden"
+          "sourceField": "Cookie Garden",
+          "stats": [
+            "Luck +3"
+          ]
         },
         {
           "name": "Gingerbread Man",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "Cookie Garden"
+          "sourceField": "Cookie Garden",
+          "stats": [
+            "Magic +3"
+          ]
         }
       ],
-      "wiki_order": 69
+      "region": "Jiendia",
+      "continent": "Jiendia",
+      "wiki_order": 309
     },
     "Coral City": {
       "illustrations": [
@@ -758,28 +1124,42 @@ window.LT_FIELD_DATA = {
           "name": "Hermit Crab Warrior",
           "group": "Lv. 241 ~ 260",
           "level": "Lv. 241 ~ 260",
-          "sourceField": "Coral City"
+          "sourceField": "Coral City",
+          "stats": [
+            "Strength +12"
+          ]
         },
         {
           "name": "Stingray Bodyguard",
           "group": "Lv. 241 ~ 260",
           "level": "Lv. 241 ~ 260",
-          "sourceField": "Coral City"
+          "sourceField": "Coral City",
+          "stats": [
+            "Magic +12"
+          ]
         },
         {
           "name": "Coral Lobster Private",
           "group": "Lv. 241 ~ 260",
           "level": "Lv. 241 ~ 260",
-          "sourceField": "Coral City"
+          "sourceField": "Coral City",
+          "stats": [
+            "Stamina +12"
+          ]
         },
         {
           "name": "Sawfish Coral Dragon Soldier",
           "group": "Lv. 241 ~ 260",
           "level": "Lv. 241 ~ 260",
-          "sourceField": "Coral City"
+          "sourceField": "Coral City",
+          "stats": [
+            "Luck +12"
+          ]
         }
       ],
-      "wiki_order": 98
+      "region": "Jiendia",
+      "continent": "Jiendia",
+      "wiki_order": 742
     },
     "Coral Forest": {
       "illustrations": [
@@ -787,52 +1167,78 @@ window.LT_FIELD_DATA = {
           "name": "Summer Entity",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "Coral Forest"
+          "sourceField": "Coral Forest",
+          "stats": [
+            "Strength +7"
+          ]
         },
         {
           "name": "Autumn Entity",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "Coral Forest"
+          "sourceField": "Coral Forest",
+          "stats": [
+            "Stamina +7"
+          ]
         },
         {
           "name": "Shadow Entity",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "Coral Forest"
+          "sourceField": "Coral Forest",
+          "stats": [
+            "Magic +7"
+          ]
         },
         {
           "name": "Chocoring",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "Coral Forest"
+          "sourceField": "Coral Forest",
+          "stats": [
+            "Luck +7"
+          ]
         },
         {
           "name": "Mintring",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "Coral Forest"
+          "sourceField": "Coral Forest",
+          "stats": [
+            "Strength +7"
+          ]
         },
         {
           "name": "Gobust",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "Coral Forest"
+          "sourceField": "Coral Forest",
+          "stats": [
+            "Stamina +7"
+          ]
         },
         {
-          "name": "Homme Ninja siblings",
+          "name": "Homme Ninja Siblings",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "Coral Forest"
+          "sourceField": "Coral Forest",
+          "stats": [
+            "Magic +7"
+          ]
         },
         {
           "name": "Carrot Tribe SCV",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "Coral Forest"
+          "sourceField": "Coral Forest",
+          "stats": [
+            "Luck +7"
+          ]
         }
       ],
-      "wiki_order": 73
+      "region": "Freios",
+      "continent": "Freios",
+      "wiki_order": 332
     },
     "Crystal Moon Forest": {
       "illustrations": [
@@ -840,28 +1246,46 @@ window.LT_FIELD_DATA = {
           "name": "Pleasent Amdusias",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Crystal Moon Forest"
+          "sourceField": "Crystal Moon Forest",
+          "stats": [
+            "Strength +4",
+            "Magic +5"
+          ]
         },
         {
           "name": "QB of Despair",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Crystal Moon Forest"
+          "sourceField": "Crystal Moon Forest",
+          "stats": [
+            "Strength +4",
+            "Magic +5"
+          ]
         },
         {
           "name": "Lovely Hamama",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Crystal Moon Forest"
+          "sourceField": "Crystal Moon Forest",
+          "stats": [
+            "Strength +4",
+            "Magic +5"
+          ]
         },
         {
           "name": "White Hedgehog",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Crystal Moon Forest"
+          "sourceField": "Crystal Moon Forest",
+          "stats": [
+            "Strength +4",
+            "Magic +5"
+          ]
         }
       ],
-      "wiki_order": 115
+      "region": "Western Freios",
+      "continent": "Freios",
+      "wiki_order": 863
     },
     "D-Labo": {
       "illustrations": [
@@ -869,22 +1293,33 @@ window.LT_FIELD_DATA = {
           "name": "Unknown Female",
           "group": "Lv. 141 ~ 160",
           "level": "Lv. 141 ~ 160",
-          "sourceField": "D-Labo"
+          "sourceField": "D-Labo",
+          "stats": [
+            "Stamina +4"
+          ]
         },
         {
           "name": "Unknown Male",
           "group": "Lv. 141 ~ 160",
           "level": "Lv. 141 ~ 160",
-          "sourceField": "D-Labo"
+          "sourceField": "D-Labo",
+          "stats": [
+            "Luck +4"
+          ]
         },
         {
           "name": "Loki",
           "group": "Lv. 141 ~ 160",
           "level": "Lv. 141 ~ 160",
-          "sourceField": "D-Labo"
+          "sourceField": "D-Labo",
+          "stats": [
+            "Magical Maximum Damage +1"
+          ]
         }
       ],
-      "wiki_order": 56
+      "region": "Jiendia",
+      "continent": "Jiendia",
+      "wiki_order": 259
     },
     "Dark Forest": {
       "illustrations": [
@@ -892,28 +1327,42 @@ window.LT_FIELD_DATA = {
           "name": "Flower Snake",
           "group": "Lv. 41 ~ 60",
           "level": "Lv. 41 ~ 60",
-          "sourceField": "Dark Forest"
+          "sourceField": "Dark Forest",
+          "stats": [
+            "Stamina +2"
+          ]
         },
         {
           "name": "Arachne",
           "group": "Lv. 41 ~ 60",
           "level": "Lv. 41 ~ 60",
-          "sourceField": "Dark Forest"
+          "sourceField": "Dark Forest",
+          "stats": [
+            "Strength +2"
+          ]
         },
         {
           "name": "Gargoyle (Dark Forest)",
           "group": "Lv. 41 ~ 60",
           "level": "Lv. 41 ~ 60",
-          "sourceField": "Dark Forest"
+          "sourceField": "Dark Forest",
+          "stats": [
+            "Strength +2"
+          ]
         },
         {
           "name": "Walking Flower",
           "group": "Lv. 41 ~ 60",
           "level": "Lv. 41 ~ 60",
-          "sourceField": "Dark Forest"
+          "sourceField": "Dark Forest",
+          "stats": [
+            "Magic +2"
+          ]
         }
       ],
-      "wiki_order": 17
+      "region": "Jiendia",
+      "continent": "Jiendia",
+      "wiki_order": 50
     },
     "Dark Moon Castle": {
       "illustrations": [
@@ -921,58 +1370,88 @@ window.LT_FIELD_DATA = {
           "name": "Blue Shadow Ninja",
           "group": "Lv. 41 ~ 60",
           "level": "Lv. 41 ~ 60",
-          "sourceField": "Dark Moon Castle"
+          "sourceField": "Dark Moon Castle",
+          "stats": [
+            "Strength +2"
+          ]
         },
         {
           "name": "Red Shadow Ninja",
           "group": "Lv. 41 ~ 60",
           "level": "Lv. 41 ~ 60",
-          "sourceField": "Dark Moon Castle"
+          "sourceField": "Dark Moon Castle",
+          "stats": [
+            "Luck +2"
+          ]
         },
         {
           "name": "Purple Shadow Ninja",
           "group": "Lv. 41 ~ 60",
           "level": "Lv. 41 ~ 60",
-          "sourceField": "Dark Moon Castle"
+          "sourceField": "Dark Moon Castle",
+          "stats": [
+            "Magic +2"
+          ]
         },
         {
           "name": "Black Shadow Ninja",
           "group": "Lv. 41 ~ 60",
           "level": "Lv. 41 ~ 60",
-          "sourceField": "Dark Moon Castle"
+          "sourceField": "Dark Moon Castle",
+          "stats": [
+            "Stamina +2"
+          ]
         },
         {
           "name": "White Shadow Ninja",
           "group": "Lv. 41 ~ 60",
           "level": "Lv. 41 ~ 60",
-          "sourceField": "Dark Moon Castle"
+          "sourceField": "Dark Moon Castle",
+          "stats": [
+            "Magic +2"
+          ]
         },
         {
           "name": "Mechapring",
           "group": "Lv. 41 ~ 60",
           "level": "Lv. 41 ~ 60",
-          "sourceField": "Dark Moon Castle"
+          "sourceField": "Dark Moon Castle",
+          "stats": [
+            "Luck +2",
+            "Magic +2"
+          ]
         },
         {
           "name": "Canine God",
           "group": "Lv. 41 ~ 60",
           "level": "Lv. 41 ~ 60",
-          "sourceField": "Dark Moon Castle"
+          "sourceField": "Dark Moon Castle",
+          "stats": [
+            "Dual Defense Penetration +1"
+          ]
         },
         {
           "name": "Ghost Warrior",
           "group": "Lv. 41 ~ 60",
           "level": "Lv. 41 ~ 60",
-          "sourceField": "Dark Moon Castle"
+          "sourceField": "Dark Moon Castle",
+          "stats": [
+            "Luck +2"
+          ]
         },
         {
           "name": "King Shadow Ninja",
           "group": "Lv. 41 ~ 60",
           "level": "Lv. 41 ~ 60",
-          "sourceField": "Dark Moon Castle"
+          "sourceField": "Dark Moon Castle",
+          "stats": [
+            "Luck +3"
+          ]
         }
       ],
-      "wiki_order": 16
+      "region": "Jiendia",
+      "continent": "Jiendia",
+      "wiki_order": 45
     },
     "Deborah Snowfield": {
       "illustrations": [
@@ -980,34 +1459,51 @@ window.LT_FIELD_DATA = {
           "name": "Deborah Snow Weasel",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Deborah Snowfield"
+          "sourceField": "Deborah Snowfield",
+          "stats": [
+            "Strength +10"
+          ]
         },
         {
           "name": "Raving Snow Weasel",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Deborah Snowfield"
+          "sourceField": "Deborah Snowfield",
+          "stats": [
+            "Magic +10"
+          ]
         },
         {
           "name": "Regular Snowman",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Deborah Snowfield"
+          "sourceField": "Deborah Snowfield",
+          "stats": [
+            "Stamina +10"
+          ]
         },
         {
           "name": "Nameless Wendigo",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Deborah Snowfield"
+          "sourceField": "Deborah Snowfield",
+          "stats": [
+            "Elemental Resistance +10"
+          ]
         },
         {
           "name": "Narke Of Eternity",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Deborah Snowfield"
+          "sourceField": "Deborah Snowfield",
+          "stats": [
+            "Luck +10"
+          ]
         }
       ],
-      "wiki_order": 109
+      "region": "Eastland",
+      "continent": "Eastland",
+      "wiki_order": 838
     },
     "Desert Area": {
       "illustrations": [
@@ -1015,40 +1511,60 @@ window.LT_FIELD_DATA = {
           "name": "Prispring",
           "group": "Lv. 41 ~ 60",
           "level": "Lv. 41 ~ 60",
-          "sourceField": "Desert Area"
+          "sourceField": "Desert Area",
+          "stats": [
+            "Magic +2"
+          ]
         },
         {
           "name": "Axe Beak",
           "group": "Lv. 41 ~ 60",
           "level": "Lv. 41 ~ 60",
-          "sourceField": "Desert Area"
+          "sourceField": "Desert Area",
+          "stats": [
+            "Stamina +2"
+          ]
         },
         {
           "name": "Liquid Cube",
           "group": "Lv. 41 ~ 60",
           "level": "Lv. 41 ~ 60",
-          "sourceField": "Desert Area"
+          "sourceField": "Desert Area",
+          "stats": [
+            "Strength +2"
+          ]
         },
         {
           "name": "Blood Cube",
           "group": "Lv. 41 ~ 60",
           "level": "Lv. 41 ~ 60",
-          "sourceField": "Desert Area"
+          "sourceField": "Desert Area",
+          "stats": [
+            "Stamina +2"
+          ]
         },
         {
           "name": "Shotaro",
           "group": "Lv. 41 ~ 60",
           "level": "Lv. 41 ~ 60",
-          "sourceField": "Desert Area"
+          "sourceField": "Desert Area",
+          "stats": [
+            "Luck +2"
+          ]
         },
         {
           "name": "Berserker Sandman",
           "group": "Lv. 41 ~ 60",
           "level": "Lv. 41 ~ 60",
-          "sourceField": "Desert Area"
+          "sourceField": "Desert Area",
+          "stats": [
+            "Strength +2"
+          ]
         }
       ],
-      "wiki_order": 18
+      "region": "Jiendia",
+      "continent": "Jiendia",
+      "wiki_order": 56
     },
     "Devil's Mountain": {
       "illustrations": [
@@ -1056,28 +1572,44 @@ window.LT_FIELD_DATA = {
           "name": "Dark Valkyrie",
           "group": "Lv. 201 ~ 220",
           "level": "Lv. 201 ~ 220",
-          "sourceField": "Devil's Mountain"
+          "sourceField": "Devil's Mountain",
+          "stats": [
+            "Strength +5",
+            "Magic +5"
+          ]
         },
         {
           "name": "Ice Lizard",
           "group": "Lv. 201 ~ 220",
           "level": "Lv. 201 ~ 220",
-          "sourceField": "Devil's Mountain"
+          "sourceField": "Devil's Mountain",
+          "stats": [
+            "Stamina +5",
+            "Luck +5"
+          ]
         },
         {
-          "name": "Ice Walker",
+          "name": "Ice Jabberwock",
           "group": "Lv. 201 ~ 220",
           "level": "Lv. 201 ~ 220",
-          "sourceField": "Devil's Mountain"
+          "sourceField": "Devil's Mountain",
+          "stats": [
+            "Basic Stats +3"
+          ]
         },
         {
           "name": "Dark Giant",
           "group": "Lv. 201 ~ 220",
           "level": "Lv. 201 ~ 220",
-          "sourceField": "Devil's Mountain"
+          "sourceField": "Devil's Mountain",
+          "stats": [
+            "Basic Stats +6"
+          ]
         }
       ],
-      "wiki_order": 89
+      "region": "Freios",
+      "continent": "Freios",
+      "wiki_order": 509
     },
     "Doll Street": {
       "illustrations": [
@@ -1085,28 +1617,42 @@ window.LT_FIELD_DATA = {
           "name": "Fin, Symbol of Peace",
           "group": "Lv. 241 ~ 260",
           "level": "Lv. 241 ~ 260",
-          "sourceField": "Doll Street"
+          "sourceField": "Doll Street",
+          "stats": [
+            "Strength +12"
+          ]
         },
         {
           "name": "Unique Patchwork Bunny Scalp",
           "group": "Lv. 241 ~ 260",
           "level": "Lv. 241 ~ 260",
-          "sourceField": "Doll Street"
+          "sourceField": "Doll Street",
+          "stats": [
+            "Magic +12"
+          ]
         },
         {
           "name": "Heart Pirate Mate",
           "group": "Lv. 241 ~ 260",
           "level": "Lv. 241 ~ 260",
-          "sourceField": "Doll Street"
+          "sourceField": "Doll Street",
+          "stats": [
+            "Stamina +12"
+          ]
         },
         {
           "name": "Fairy Bear Honey",
           "group": "Lv. 241 ~ 260",
           "level": "Lv. 241 ~ 260",
-          "sourceField": "Doll Street"
+          "sourceField": "Doll Street",
+          "stats": [
+            "Luck +12"
+          ]
         }
       ],
-      "wiki_order": 96
+      "region": "Jiendia",
+      "continent": "Jiendia",
+      "wiki_order": 692
     },
     "East El Anoir Plains": {
       "illustrations": [
@@ -1114,58 +1660,88 @@ window.LT_FIELD_DATA = {
           "name": "Imperial Puppy",
           "group": "Lv. 141 ~ 160",
           "level": "Lv. 141 ~ 160",
-          "sourceField": "East El Anoir Plains"
+          "sourceField": "East El Anoir Plains",
+          "stats": [
+            "Stamina +4"
+          ]
         },
         {
           "name": "Corrupted Imperial Puppy",
           "group": "Lv. 141 ~ 160",
           "level": "Lv. 141 ~ 160",
-          "sourceField": "East El Anoir Plains"
+          "sourceField": "East El Anoir Plains",
+          "stats": [
+            "Magic +4"
+          ]
         },
         {
           "name": "Imperial Rifleman",
           "group": "Lv. 141 ~ 160",
           "level": "Lv. 141 ~ 160",
-          "sourceField": "East El Anoir Plains"
+          "sourceField": "East El Anoir Plains",
+          "stats": [
+            "Strength +4"
+          ]
         },
         {
           "name": "Corrupted Imperial Rifleman",
           "group": "Lv. 141 ~ 160",
           "level": "Lv. 141 ~ 160",
-          "sourceField": "East El Anoir Plains"
+          "sourceField": "East El Anoir Plains",
+          "stats": [
+            "Stamina +4"
+          ]
         },
         {
           "name": "Imperial Sergeant",
           "group": "Lv. 141 ~ 160",
           "level": "Lv. 141 ~ 160",
-          "sourceField": "East El Anoir Plains"
+          "sourceField": "East El Anoir Plains",
+          "stats": [
+            "Luck +4"
+          ]
         },
         {
           "name": "Corrupted Imperial Sergeant",
           "group": "Lv. 141 ~ 160",
           "level": "Lv. 141 ~ 160",
-          "sourceField": "East El Anoir Plains"
+          "sourceField": "East El Anoir Plains",
+          "stats": [
+            "Strength +4"
+          ]
         },
         {
           "name": "Imperial Knight",
           "group": "Lv. 141 ~ 160",
           "level": "Lv. 141 ~ 160",
-          "sourceField": "East El Anoir Plains"
+          "sourceField": "East El Anoir Plains",
+          "stats": [
+            "Luck +4"
+          ]
         },
         {
           "name": "Corrupted Imperial Knight",
           "group": "Lv. 141 ~ 160",
           "level": "Lv. 141 ~ 160",
-          "sourceField": "East El Anoir Plains"
+          "sourceField": "East El Anoir Plains",
+          "stats": [
+            "Strength +4"
+          ]
         },
         {
           "name": "Imperial Knight Commander",
           "group": "Lv. 141 ~ 160",
           "level": "Lv. 141 ~ 160",
-          "sourceField": "East El Anoir Plains"
+          "sourceField": "East El Anoir Plains",
+          "stats": [
+            "Magic +8",
+            "Maximum Attack+3"
+          ]
         }
       ],
-      "wiki_order": 55
+      "region": "Freios",
+      "continent": "Freios",
+      "wiki_order": 247
     },
     "Egg Castle": {
       "illustrations": [
@@ -1173,40 +1749,60 @@ window.LT_FIELD_DATA = {
           "name": "Egg Rider",
           "group": "Lv. 141 ~ 160",
           "level": "Lv. 141 ~ 160",
-          "sourceField": "Egg Castle"
+          "sourceField": "Egg Castle",
+          "stats": [
+            "Stamina +3"
+          ]
         },
         {
           "name": "Super Egg Rider",
           "group": "Lv. 141 ~ 160",
           "level": "Lv. 141 ~ 160",
-          "sourceField": "Egg Castle"
+          "sourceField": "Egg Castle",
+          "stats": [
+            "Magic +3"
+          ]
         },
         {
           "name": "EggEgg Artillery",
           "group": "Lv. 141 ~ 160",
           "level": "Lv. 141 ~ 160",
-          "sourceField": "Egg Castle"
+          "sourceField": "Egg Castle",
+          "stats": [
+            "Strength +3"
+          ]
         },
         {
-          "name": "Egg special force",
+          "name": "Egg Special Force",
           "group": "Lv. 141 ~ 160",
           "level": "Lv. 141 ~ 160",
-          "sourceField": "Egg Castle"
+          "sourceField": "Egg Castle",
+          "stats": [
+            "Magic +3"
+          ]
         },
         {
           "name": "Super Egg Special Force",
           "group": "Lv. 141 ~ 160",
           "level": "Lv. 141 ~ 160",
-          "sourceField": "Egg Castle"
+          "sourceField": "Egg Castle",
+          "stats": [
+            "Stamina +3"
+          ]
         },
         {
-          "name": "Giant Guliver",
+          "name": "Giant Gulliver",
           "group": "Lv. 141 ~ 160",
           "level": "Lv. 141 ~ 160",
-          "sourceField": "Egg Castle"
+          "sourceField": "Egg Castle",
+          "stats": [
+            "Luck +3"
+          ]
         }
       ],
-      "wiki_order": 51
+      "region": "Jiendia",
+      "continent": "Jiendia",
+      "wiki_order": 227
     },
     "Eidos The Sanctuary": {
       "illustrations": [
@@ -1214,28 +1810,38 @@ window.LT_FIELD_DATA = {
           "name": "Gremory of The Future",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Eidos The Sanctuary"
+          "sourceField": "Eidos The Sanctuary",
+          "stats": [
+            "Luck +10"
+          ]
         },
         {
           "name": "Saint Valkyrie Ranger",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Eidos The Sanctuary"
+          "sourceField": "Eidos The Sanctuary",
+          "stats": []
         },
         {
           "name": "Void Phantom Warrior",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Eidos The Sanctuary"
+          "sourceField": "Eidos The Sanctuary",
+          "stats": [
+            "Strength +10"
+          ]
         },
         {
           "name": "Saint Steed",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Eidos The Sanctuary"
+          "sourceField": "Eidos The Sanctuary",
+          "stats": []
         }
       ],
-      "wiki_order": 108
+      "region": "Freios",
+      "continent": "Freios",
+      "wiki_order": 834
     },
     "El Anoir Mountains": {
       "illustrations": [
@@ -1243,76 +1849,115 @@ window.LT_FIELD_DATA = {
           "name": "Wingring",
           "group": "Lv. 141 ~ 160",
           "level": "Lv. 141 ~ 160",
-          "sourceField": "El Anoir Mountains"
+          "sourceField": "El Anoir Mountains",
+          "stats": [
+            "Strength +5"
+          ]
         },
         {
           "name": "Mountain Ram",
           "group": "Lv. 141 ~ 160",
           "level": "Lv. 141 ~ 160",
-          "sourceField": "El Anoir Mountains"
+          "sourceField": "El Anoir Mountains",
+          "stats": [
+            "Stamina +5"
+          ]
         },
         {
           "name": "Fiery Obia",
           "group": "Lv. 141 ~ 160",
           "level": "Lv. 141 ~ 160",
-          "sourceField": "El Anoir Mountains"
+          "sourceField": "El Anoir Mountains",
+          "stats": [
+            "Strength +5"
+          ]
         },
         {
           "name": "Diaring",
           "group": "Lv. 161 ~ 180",
           "level": "Lv. 161 ~ 180",
-          "sourceField": "El Anoir Mountains"
+          "sourceField": "El Anoir Mountains",
+          "stats": [
+            "Luck +5"
+          ]
         },
         {
           "name": "Angry Ram",
           "group": "Lv. 161 ~ 180",
           "level": "Lv. 161 ~ 180",
-          "sourceField": "El Anoir Mountains"
+          "sourceField": "El Anoir Mountains",
+          "stats": [
+            "Magic +5"
+          ]
         },
         {
           "name": "Hallein Girl",
           "group": "Lv. 161 ~ 180",
           "level": "Lv. 161 ~ 180",
-          "sourceField": "El Anoir Mountains"
+          "sourceField": "El Anoir Mountains",
+          "stats": [
+            "Strength +5"
+          ]
         },
         {
           "name": "Heartring",
           "group": "Lv. 161 ~ 180",
           "level": "Lv. 161 ~ 180",
-          "sourceField": "El Anoir Mountains"
+          "sourceField": "El Anoir Mountains",
+          "stats": [
+            "Stamina +5"
+          ]
         },
         {
           "name": "Baby Griffon",
           "group": "Lv. 161 ~ 180",
           "level": "Lv. 161 ~ 180",
-          "sourceField": "El Anoir Mountains"
+          "sourceField": "El Anoir Mountains",
+          "stats": [
+            "Luck +5"
+          ]
         },
         {
           "name": "Hallein Griffon",
           "group": "Lv. 161 ~ 180",
           "level": "Lv. 161 ~ 180",
-          "sourceField": "El Anoir Mountains"
+          "sourceField": "El Anoir Mountains",
+          "stats": [
+            "Magic +5"
+          ]
         },
         {
           "name": "Boss Ram",
           "group": "Lv. 161 ~ 180",
           "level": "Lv. 161 ~ 180",
-          "sourceField": "El Anoir Mountains"
+          "sourceField": "El Anoir Mountains",
+          "stats": [
+            "Strength +10",
+            "Option Rate +40"
+          ]
         },
         {
           "name": "Wolfish Sheep",
           "group": "Lv. 161 ~ 180",
           "level": "Lv. 161 ~ 180",
-          "sourceField": "El Anoir Mountains"
+          "sourceField": "El Anoir Mountains",
+          "stats": [
+            "Magic +5"
+          ]
         },
         {
           "name": "Baby Sphinx",
           "group": "Lv. 161 ~ 180",
           "level": "Lv. 161 ~ 180",
-          "sourceField": "El Anoir Mountains"
+          "sourceField": "El Anoir Mountains",
+          "stats": [
+            "Basic Stats +2"
+          ]
         }
       ],
-      "wiki_order": 57
+      "region": "Freios",
+      "continent": "Freios",
+      "wiki_order": 262
     },
     "Elysia": {
       "illustrations": [
@@ -1320,28 +1965,46 @@ window.LT_FIELD_DATA = {
           "name": "Anz of Correction",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Elysia"
+          "sourceField": "Elysia",
+          "stats": [
+            "Strength +4",
+            "Magic +5"
+          ]
         },
         {
           "name": "Honest Lesser Kulla",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Elysia"
+          "sourceField": "Elysia",
+          "stats": [
+            "Strength +5",
+            "Magic +4"
+          ]
         },
         {
           "name": "The Urta",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Elysia"
+          "sourceField": "Elysia",
+          "stats": [
+            "Strength +4",
+            "Magic +5"
+          ]
         },
         {
           "name": "Manun Guardian of Death",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Elysia"
+          "sourceField": "Elysia",
+          "stats": [
+            "Strength +5",
+            "Magic +4"
+          ]
         }
       ],
-      "wiki_order": 116
+      "region": "Western Freios",
+      "continent": "Freios",
+      "wiki_order": 867
     },
     "Empyrean": {
       "illustrations": [
@@ -1349,51 +2012,104 @@ window.LT_FIELD_DATA = {
           "name": "YoNang",
           "group": "Lv. 101 ~ 120",
           "level": "Lv. 101 ~ 120",
-          "sourceField": "Empyrean"
+          "sourceField": "Empyrean",
+          "stats": [
+            "Strength +3"
+          ]
         },
         {
           "name": "Imp",
           "group": "Lv. 101 ~ 120",
           "level": "Lv. 101 ~ 120",
-          "sourceField": "Empyrean"
+          "sourceField": "Empyrean",
+          "stats": [
+            "Magic +3"
+          ]
         },
         {
           "name": "Moran",
           "group": "Lv. 101 ~ 120",
           "level": "Lv. 101 ~ 120",
-          "sourceField": "Empyrean"
+          "sourceField": "Empyrean",
+          "stats": [
+            "Magical Maximum Damage +1"
+          ]
+        },
+        {
+          "name": "Asura Tiger Master",
+          "group": "Lv. 181 ~ 200",
+          "level": "Lv. 181 ~ 200",
+          "sourceField": "Empyrean",
+          "stats": [
+            "Stamina +2"
+          ]
+        },
+        {
+          "name": "Asura Choen Pam",
+          "group": "Lv. 181 ~ 200",
+          "level": "Lv. 181 ~ 200",
+          "sourceField": "Empyrean",
+          "stats": [
+            "Luck +2"
+          ]
+        },
+        {
+          "name": "King Asura",
+          "group": "Lv. 181 ~ 200",
+          "level": "Lv. 181 ~ 200",
+          "sourceField": "Empyrean",
+          "stats": [
+            "Strength +3"
+          ]
         }
       ],
-      "wiki_order": 38
+      "region": "Jiendia",
+      "continent": "Jiendia",
+      "wiki_order": 165
     },
-    "Factory": {
+    "Factory (City of Iron)": {
       "illustrations": [
         {
           "name": "Qurot",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "Factory"
+          "sourceField": "Factory (City of Iron)",
+          "stats": [
+            "Magic +4"
+          ]
         },
         {
           "name": "Pedestrian",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "Factory"
+          "sourceField": "Factory (City of Iron)",
+          "stats": [
+            "Physical Maximum Damage +1"
+          ]
         },
         {
           "name": "Pants",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "Factory"
+          "sourceField": "Factory (City of Iron)",
+          "stats": [
+            "Strength +4"
+          ]
         },
         {
           "name": "Mermech",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "Factory"
+          "sourceField": "Factory (City of Iron)",
+          "stats": [
+            "Stamina +10",
+            "Minimum Attack +3"
+          ]
         }
       ],
-      "wiki_order": 68
+      "region": "Jiendia",
+      "continent": "Jiendia",
+      "wiki_order": 308
     },
     "Field Area": {
       "illustrations": [
@@ -1401,16 +2117,24 @@ window.LT_FIELD_DATA = {
           "name": "Silk Worm",
           "group": "Lv. 1 ~ 20",
           "level": "Lv. 1 ~ 20",
-          "sourceField": "Field Area"
+          "sourceField": "Field Area",
+          "stats": [
+            "Stamina +1"
+          ]
         },
         {
           "name": "Psyche",
           "group": "Lv. 1 ~ 20",
           "level": "Lv. 1 ~ 20",
-          "sourceField": "Field Area"
+          "sourceField": "Field Area",
+          "stats": [
+            "Stamina +1"
+          ]
         }
       ],
-      "wiki_order": 9
+      "region": "Jiendia",
+      "continent": "Jiendia",
+      "wiki_order": 12
     },
     "Floating City": {
       "illustrations": [
@@ -1418,34 +2142,51 @@ window.LT_FIELD_DATA = {
           "name": "Armored Mustang",
           "group": "Lv. 161 ~ 180",
           "level": "Lv. 161 ~ 180",
-          "sourceField": "Floating City"
+          "sourceField": "Floating City",
+          "stats": [
+            "Strength +5"
+          ]
         },
         {
           "name": "Remodeled Kai",
           "group": "Lv. 161 ~ 180",
           "level": "Lv. 161 ~ 180",
-          "sourceField": "Floating City"
+          "sourceField": "Floating City",
+          "stats": [
+            "Stamina +5"
+          ]
         },
         {
           "name": "Lightning Dancer",
           "group": "Lv. 161 ~ 180",
           "level": "Lv. 161 ~ 180",
-          "sourceField": "Floating City"
+          "sourceField": "Floating City",
+          "stats": [
+            "Luck +5"
+          ]
         },
         {
           "name": "Maiden Gotha",
           "group": "Lv. 161 ~ 180",
           "level": "Lv. 161 ~ 180",
-          "sourceField": "Floating City"
+          "sourceField": "Floating City",
+          "stats": [
+            "Magic +5"
+          ]
         },
         {
           "name": "Agent Shubalt",
           "group": "Lv. 161 ~ 180",
           "level": "Lv. 161 ~ 180",
-          "sourceField": "Floating City"
+          "sourceField": "Floating City",
+          "stats": [
+            "Basic Stats +5"
+          ]
         }
       ],
-      "wiki_order": 67
+      "region": "Freios",
+      "continent": "Freios",
+      "wiki_order": 301
     },
     "Flower Valley": {
       "illustrations": [
@@ -1453,22 +2194,60 @@ window.LT_FIELD_DATA = {
           "name": "Wizzle",
           "group": "Lv. 161 ~ 180",
           "level": "Lv. 161 ~ 180",
-          "sourceField": "Flower Valley"
+          "sourceField": "Flower Valley",
+          "stats": [
+            "Strength +2"
+          ]
         },
         {
           "name": "Giselle",
           "group": "Lv. 161 ~ 180",
           "level": "Lv. 161 ~ 180",
-          "sourceField": "Flower Valley"
+          "sourceField": "Flower Valley",
+          "stats": [
+            "Luck +2"
+          ]
         },
         {
           "name": "Nutcracker",
           "group": "Lv. 161 ~ 180",
           "level": "Lv. 161 ~ 180",
-          "sourceField": "Flower Valley"
+          "sourceField": "Flower Valley",
+          "stats": [
+            "Magic +2"
+          ]
+        },
+        {
+          "name": "Fairy Coa",
+          "group": "Lv. 181 ~ 200",
+          "level": "Lv. 181 ~ 200",
+          "sourceField": "Flower Valley",
+          "stats": [
+            "Magic +3"
+          ]
+        },
+        {
+          "name": "Fairy Oberon and Titania",
+          "group": "Lv. 181 ~ 200",
+          "level": "Lv. 181 ~ 200",
+          "sourceField": "Flower Valley",
+          "stats": [
+            "Strength +3"
+          ]
+        },
+        {
+          "name": "Fairy Mountain Kong",
+          "group": "Lv. 181 ~ 200",
+          "level": "Lv. 181 ~ 200",
+          "sourceField": "Flower Valley",
+          "stats": [
+            "Magic +3"
+          ]
         }
       ],
-      "wiki_order": 59
+      "region": "Jiendia",
+      "continent": "Jiendia",
+      "wiki_order": 267
     },
     "Foe Mansion": {
       "illustrations": [
@@ -1476,22 +2255,33 @@ window.LT_FIELD_DATA = {
           "name": "Victor",
           "group": "Lv. 41 ~ 60",
           "level": "Lv. 41 ~ 60",
-          "sourceField": "Foe Mansion"
+          "sourceField": "Foe Mansion",
+          "stats": [
+            "Stamina +2"
+          ]
         },
         {
           "name": "Vampanelar",
           "group": "Lv. 41 ~ 60",
           "level": "Lv. 41 ~ 60",
-          "sourceField": "Foe Mansion"
+          "sourceField": "Foe Mansion",
+          "stats": [
+            "Strength +2"
+          ]
         },
         {
           "name": "Specter",
           "group": "Lv. 61 ~ 80",
           "level": "Lv. 61 ~ 80",
-          "sourceField": "Foe Mansion"
+          "sourceField": "Foe Mansion",
+          "stats": [
+            "Stamina +2"
+          ]
         }
       ],
-      "wiki_order": 20
+      "region": "Jiendia",
+      "continent": "Jiendia",
+      "wiki_order": 72
     },
     "Forest Area": {
       "illustrations": [
@@ -1499,28 +2289,42 @@ window.LT_FIELD_DATA = {
           "name": "Priring",
           "group": "Lv. 1 ~ 20",
           "level": "Lv. 1 ~ 20",
-          "sourceField": "Forest Area"
+          "sourceField": "Forest Area",
+          "stats": [
+            "Strength +1"
+          ]
         },
         {
           "name": "Beetle G",
           "group": "Lv. 1 ~ 20",
           "level": "Lv. 1 ~ 20",
-          "sourceField": "Forest Area"
+          "sourceField": "Forest Area",
+          "stats": [
+            "Stamina +1"
+          ]
         },
         {
           "name": "Wild Dog",
           "group": "Lv. 1 ~ 20",
           "level": "Lv. 1 ~ 20",
-          "sourceField": "Forest Area"
+          "sourceField": "Forest Area",
+          "stats": [
+            "Magic +1"
+          ]
         },
         {
           "name": "Wolf",
           "group": "Lv. 1 ~ 20",
           "level": "Lv. 1 ~ 20",
-          "sourceField": "Forest Area"
+          "sourceField": "Forest Area",
+          "stats": [
+            "Luck +1"
+          ]
         }
       ],
-      "wiki_order": 5
+      "region": "Jiendia",
+      "continent": "Jiendia",
+      "wiki_order": 0
     },
     "Forgotten Fields": {
       "illustrations": [
@@ -1528,28 +2332,42 @@ window.LT_FIELD_DATA = {
           "name": "Baby Unicorn",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "Forgotten Fields"
+          "sourceField": "Forgotten Fields",
+          "stats": [
+            "Stamina +5"
+          ]
         },
         {
           "name": "Baby Pegasus",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "Forgotten Fields"
+          "sourceField": "Forgotten Fields",
+          "stats": [
+            "Luck +5"
+          ]
         },
         {
           "name": "Ruby Carbuncle",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "Forgotten Fields"
+          "sourceField": "Forgotten Fields",
+          "stats": [
+            "Magic +5"
+          ]
         },
         {
           "name": "Toy Knight",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "Forgotten Fields"
+          "sourceField": "Forgotten Fields",
+          "stats": [
+            "Strength +5"
+          ]
         }
       ],
-      "wiki_order": 77
+      "region": "Freios",
+      "continent": "Freios",
+      "wiki_order": 379
     },
     "Glaston Admin Area": {
       "illustrations": [
@@ -1557,22 +2375,36 @@ window.LT_FIELD_DATA = {
           "name": "Rookie Owl Wizard",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Glaston Admin Area"
+          "sourceField": "Glaston Admin Area",
+          "stats": [
+            "Strength +4",
+            "Magic +5"
+          ]
         },
         {
           "name": "Sharp Optica",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Glaston Admin Area"
+          "sourceField": "Glaston Admin Area",
+          "stats": [
+            "Strength +5",
+            "Magic +4"
+          ]
         },
         {
           "name": "Elemental Book Golem",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Glaston Admin Area"
+          "sourceField": "Glaston Admin Area",
+          "stats": [
+            "Strength +4",
+            "Magic +5"
+          ]
         }
       ],
-      "wiki_order": 122
+      "region": "Western Freios",
+      "continent": "Freios",
+      "wiki_order": 891
     },
     "Hangar": {
       "illustrations": [
@@ -1580,22 +2412,33 @@ window.LT_FIELD_DATA = {
           "name": "Garter",
           "group": "Lv. 141 ~ 160",
           "level": "Lv. 141 ~ 160",
-          "sourceField": "Hangar"
+          "sourceField": "Hangar",
+          "stats": [
+            "Stamina +4"
+          ]
         },
         {
           "name": "Belt",
           "group": "Lv. 141 ~ 160",
           "level": "Lv. 141 ~ 160",
-          "sourceField": "Hangar"
+          "sourceField": "Hangar",
+          "stats": [
+            "Magic +4"
+          ]
         },
         {
           "name": "Fenrir",
           "group": "Lv. 141 ~ 160",
           "level": "Lv. 141 ~ 160",
-          "sourceField": "Hangar"
+          "sourceField": "Hangar",
+          "stats": [
+            "Magic +4"
+          ]
         }
       ],
-      "wiki_order": 53
+      "region": "Jiendia",
+      "continent": "Jiendia",
+      "wiki_order": 242
     },
     "Invernell Ruins": {
       "illustrations": [
@@ -1603,28 +2446,46 @@ window.LT_FIELD_DATA = {
           "name": "Sneaky Kalesa",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Invernell Ruins"
+          "sourceField": "Invernell Ruins",
+          "stats": [
+            "Strength +5",
+            "Magic +4"
+          ]
         },
         {
           "name": "Angel Winged Nero",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Invernell Ruins"
+          "sourceField": "Invernell Ruins",
+          "stats": [
+            "Strength +5",
+            "Magic +4"
+          ]
         },
         {
           "name": "Baby Aiona",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Invernell Ruins"
+          "sourceField": "Invernell Ruins",
+          "stats": [
+            "Strength +5",
+            "Magic +4"
+          ]
         },
         {
           "name": "Happy Griffon",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Invernell Ruins"
+          "sourceField": "Invernell Ruins",
+          "stats": [
+            "Strength +5",
+            "Magic +4"
+          ]
         }
       ],
-      "wiki_order": 119
+      "region": "Western Freios",
+      "continent": "Freios",
+      "wiki_order": 879
     },
     "Jade Forest": {
       "illustrations": [
@@ -1632,52 +2493,78 @@ window.LT_FIELD_DATA = {
           "name": "Hieva Mariposa",
           "group": "Lv. 201 ~ 220",
           "level": "Lv. 201 ~ 220",
-          "sourceField": "Jade Forest"
+          "sourceField": "Jade Forest",
+          "stats": [
+            "Strength +6"
+          ]
         },
         {
           "name": "Laguna Mariposa",
           "group": "Lv. 201 ~ 220",
           "level": "Lv. 201 ~ 220",
-          "sourceField": "Jade Forest"
+          "sourceField": "Jade Forest",
+          "stats": [
+            "Stamina +6"
+          ]
         },
         {
           "name": "Biento Mariposa",
           "group": "Lv. 201 ~ 220",
           "level": "Lv. 201 ~ 220",
-          "sourceField": "Jade Forest"
+          "sourceField": "Jade Forest",
+          "stats": [
+            "Magic +6"
+          ]
         },
         {
           "name": "Snail Bubble",
           "group": "Lv. 201 ~ 220",
           "level": "Lv. 201 ~ 220",
-          "sourceField": "Jade Forest"
+          "sourceField": "Jade Forest",
+          "stats": [
+            "Luck +6"
+          ]
         },
         {
           "name": "Jelly Bubble",
           "group": "Lv. 201 ~ 220",
           "level": "Lv. 201 ~ 220",
-          "sourceField": "Jade Forest"
+          "sourceField": "Jade Forest",
+          "stats": [
+            "Stamina +6"
+          ]
         },
         {
           "name": "Guardian Rose",
           "group": "Lv. 201 ~ 220",
           "level": "Lv. 201 ~ 220",
-          "sourceField": "Jade Forest"
+          "sourceField": "Jade Forest",
+          "stats": [
+            "Stamina +6"
+          ]
         },
         {
           "name": "Guardian Dandelion",
           "group": "Lv. 201 ~ 220",
           "level": "Lv. 201 ~ 220",
-          "sourceField": "Jade Forest"
+          "sourceField": "Jade Forest",
+          "stats": [
+            "Magic +6"
+          ]
         },
         {
           "name": "Guardian Hydrangea",
           "group": "Lv. 201 ~ 220",
           "level": "Lv. 201 ~ 220",
-          "sourceField": "Jade Forest"
+          "sourceField": "Jade Forest",
+          "stats": [
+            "Luck +6"
+          ]
         }
       ],
-      "wiki_order": 81
+      "region": "Freios",
+      "continent": "Freios",
+      "wiki_order": 437
     },
     "Jude Capital": {
       "illustrations": [
@@ -1685,34 +2572,51 @@ window.LT_FIELD_DATA = {
           "name": "Desert Fox Assassin",
           "group": "Lv. 221 ~ 240",
           "level": "Lv. 221 ~ 240",
-          "sourceField": "Jude Capital"
+          "sourceField": "Jude Capital",
+          "stats": [
+            "Basic Stats +4"
+          ]
         },
         {
           "name": "Scorching Genie",
           "group": "Lv. 221 ~ 240",
           "level": "Lv. 221 ~ 240",
-          "sourceField": "Jude Capital"
+          "sourceField": "Jude Capital",
+          "stats": [
+            "Basic Stats +4"
+          ]
         },
         {
           "name": "Death Shaman",
           "group": "Lv. 221 ~ 240",
           "level": "Lv. 221 ~ 240",
-          "sourceField": "Jude Capital"
+          "sourceField": "Jude Capital",
+          "stats": [
+            "Dual Accuracy +2"
+          ]
         },
         {
           "name": "Insane Sand Spirit",
           "group": "Lv. 221 ~ 240",
           "level": "Lv. 221 ~ 240",
-          "sourceField": "Jude Capital"
+          "sourceField": "Jude Capital",
+          "stats": [
+            "Dual Accuracy +2"
+          ]
         },
         {
           "name": "Enraged Agni Warrior",
           "group": "Lv. 221 ~ 240",
           "level": "Lv. 221 ~ 240",
-          "sourceField": "Jude Capital"
+          "sourceField": "Jude Capital",
+          "stats": [
+            "Dual Accuracy +2"
+          ]
         }
       ],
-      "wiki_order": 93
+      "region": "Eastland",
+      "continent": "Eastland",
+      "wiki_order": 616
     },
     "Jungle Area": {
       "illustrations": [
@@ -1720,57 +2624,82 @@ window.LT_FIELD_DATA = {
           "name": "Kukuri",
           "group": "Lv. 61 ~ 80",
           "level": "Lv. 61 ~ 80",
-          "sourceField": "Jungle Area"
+          "sourceField": "Jungle Area",
+          "stats": [
+            "Magic +2"
+          ]
+        },
+        {
+          "name": "Ubuntoo Sui",
+          "group": "Lv. 61 ~ 80",
+          "level": "Lv. 61 ~ 80",
+          "sourceField": "Jungle Area",
+          "stats": [
+            "Elemental Intensity +1",
+            "Elemental Resistance +10"
+          ]
         },
         {
           "name": "Woodhead",
           "group": "Lv. 61 ~ 80",
           "level": "Lv. 61 ~ 80",
-          "sourceField": "Jungle Area"
-        },
-        {
-          "name": "Trent",
-          "group": "Lv. 61 ~ 80",
-          "level": "Lv. 61 ~ 80",
-          "sourceField": "Jungle Area"
-        },
-        {
-          "name": "Ubuntoo Kaa",
-          "group": "Lv. 61 ~ 80",
-          "level": "Lv. 61 ~ 80",
-          "sourceField": "Jungle Area"
-        },
-        {
-          "name": "Mountain Kong",
-          "group": "Lv. 61 ~ 80",
-          "level": "Lv. 61 ~ 80",
-          "sourceField": "Jungle Area"
-        }
-      ],
-      "wiki_order": 25
-    },
-    "Jungle Area Ktuka Ruins": {
-      "illustrations": [
-        {
-          "name": "Ubuntoo Sui",
-          "group": "Lv. 61 ~ 80",
-          "level": "Lv. 61 ~ 80",
-          "sourceField": "Jungle Area Ktuka Ruins"
+          "sourceField": "Jungle Area",
+          "stats": [
+            "Strength +2"
+          ]
         },
         {
           "name": "Ubuntoo Chii",
           "group": "Lv. 61 ~ 80",
           "level": "Lv. 61 ~ 80",
-          "sourceField": "Jungle Area Ktuka Ruins"
+          "sourceField": "Jungle Area",
+          "stats": [
+            "Elemental Intensity +1",
+            "Elemental Resistance +10"
+          ]
+        },
+        {
+          "name": "Trent",
+          "group": "Lv. 61 ~ 80",
+          "level": "Lv. 61 ~ 80",
+          "sourceField": "Jungle Area",
+          "stats": [
+            "Strength +2"
+          ]
         },
         {
           "name": "Ubuntoo Huu",
           "group": "Lv. 61 ~ 80",
           "level": "Lv. 61 ~ 80",
-          "sourceField": "Jungle Area Ktuka Ruins"
+          "sourceField": "Jungle Area",
+          "stats": [
+            "Elemental Intensity +1",
+            "Elemental Resistance +10"
+          ]
+        },
+        {
+          "name": "Ubuntoo Kaa",
+          "group": "Lv. 61 ~ 80",
+          "level": "Lv. 61 ~ 80",
+          "sourceField": "Jungle Area",
+          "stats": [
+            "Elemental Intensity +1",
+            "Elemental Resistance +10"
+          ]
+        },
+        {
+          "name": "Mountain Kong",
+          "group": "Lv. 61 ~ 80",
+          "level": "Lv. 61 ~ 80",
+          "sourceField": "Jungle Area",
+          "stats": [
+            "Luck +3"
+          ]
         }
       ],
-      "wiki_order": 26
+      "region": "Jiendia",
+      "continent": "Jiendia",
+      "wiki_order": 93
     },
     "Knossos Field": {
       "illustrations": [
@@ -1778,28 +2707,42 @@ window.LT_FIELD_DATA = {
           "name": "Hungry Liocat",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Knossos Field"
+          "sourceField": "Knossos Field",
+          "stats": [
+            "Strength +10"
+          ]
         },
         {
           "name": "Life Homun",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Knossos Field"
+          "sourceField": "Knossos Field",
+          "stats": [
+            "Magic +10"
+          ]
         },
         {
           "name": "Nakun Rogue",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Knossos Field"
+          "sourceField": "Knossos Field",
+          "stats": [
+            "Stamina +10"
+          ]
         },
         {
           "name": "Aquila Fighter",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Knossos Field"
+          "sourceField": "Knossos Field",
+          "stats": [
+            "Ele Resist +10"
+          ]
         }
       ],
-      "wiki_order": 110
+      "region": "Freios",
+      "continent": "Freios",
+      "wiki_order": 843
     },
     "Ktuka Ruins": {
       "illustrations": [
@@ -1807,34 +2750,51 @@ window.LT_FIELD_DATA = {
           "name": "Hummingbird",
           "group": "Lv. 61 ~ 80",
           "level": "Lv. 61 ~ 80",
-          "sourceField": "Ktuka Ruins"
+          "sourceField": "Ktuka Ruins",
+          "stats": [
+            "Magic +2"
+          ]
         },
         {
           "name": "Trench",
           "group": "Lv. 61 ~ 80",
           "level": "Lv. 61 ~ 80",
-          "sourceField": "Ktuka Ruins"
+          "sourceField": "Ktuka Ruins",
+          "stats": [
+            "Luck +2"
+          ]
         },
         {
           "name": "Mantrap",
           "group": "Lv. 61 ~ 80",
           "level": "Lv. 61 ~ 80",
-          "sourceField": "Ktuka Ruins"
+          "sourceField": "Ktuka Ruins",
+          "stats": [
+            "Luck +2"
+          ]
         },
         {
           "name": "Jabberwock",
           "group": "Lv. 61 ~ 80",
           "level": "Lv. 61 ~ 80",
-          "sourceField": "Ktuka Ruins"
+          "sourceField": "Ktuka Ruins",
+          "stats": [
+            "Magic +2"
+          ]
         },
         {
           "name": "LaviKong",
           "group": "Lv. 61 ~ 80",
           "level": "Lv. 61 ~ 80",
-          "sourceField": "Ktuka Ruins"
+          "sourceField": "Ktuka Ruins",
+          "stats": [
+            "Magic +3"
+          ]
         }
       ],
-      "wiki_order": 27
+      "region": "Jiendia",
+      "continent": "Jiendia",
+      "wiki_order": 101
     },
     "Ktuka Underworld": {
       "illustrations": [
@@ -1842,22 +2802,33 @@ window.LT_FIELD_DATA = {
           "name": "Bukuri",
           "group": "Lv. 81 ~ 100",
           "level": "Lv. 81 ~ 100",
-          "sourceField": "Ktuka Underworld"
+          "sourceField": "Ktuka Underworld",
+          "stats": [
+            "Luck +2"
+          ]
         },
         {
           "name": "Hotkuri",
           "group": "Lv. 81 ~ 100",
           "level": "Lv. 81 ~ 100",
-          "sourceField": "Ktuka Underworld"
+          "sourceField": "Ktuka Underworld",
+          "stats": [
+            "Luck +3"
+          ]
         },
         {
           "name": "Fikkuri",
           "group": "Lv. 81 ~ 100",
           "level": "Lv. 81 ~ 100",
-          "sourceField": "Ktuka Underworld"
+          "sourceField": "Ktuka Underworld",
+          "stats": [
+            "Magical Minimum Damage +1"
+          ]
         }
       ],
-      "wiki_order": 32
+      "region": "Jiendia",
+      "continent": "Jiendia",
+      "wiki_order": 126
     },
     "LaChouette Slums": {
       "illustrations": [
@@ -1865,28 +2836,43 @@ window.LT_FIELD_DATA = {
           "name": "Working Sophie",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "LaChouette Slums"
+          "sourceField": "LaChouette Slums",
+          "stats": [
+            "Strength +10"
+          ]
         },
         {
           "name": "Ball Epiustin",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "LaChouette Slums"
+          "sourceField": "LaChouette Slums",
+          "stats": [
+            "Magic +10"
+          ]
         },
         {
           "name": "Archoness",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "LaChouette Slums"
+          "sourceField": "LaChouette Slums",
+          "stats": [
+            "Stamina +10"
+          ]
         },
         {
           "name": "Ratscy",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "LaChouette Slums"
+          "sourceField": "LaChouette Slums",
+          "stats": [
+            "Strength +5",
+            "Magic +5"
+          ]
         }
       ],
-      "wiki_order": 121
+      "region": "Western Freios",
+      "continent": "Freios",
+      "wiki_order": 887
     },
     "Laran Road": {
       "illustrations": [
@@ -1894,69 +2880,107 @@ window.LT_FIELD_DATA = {
           "name": "Bronze Madillo",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Laran Road"
+          "sourceField": "Laran Road",
+          "stats": [
+            "Strength +8",
+            "Maximum HP +10"
+          ]
         },
         {
           "name": "Leader Hiyade",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Laran Road"
+          "sourceField": "Laran Road",
+          "stats": [
+            "Magic +8",
+            "Maximum HP +10"
+          ]
         },
         {
           "name": "Drooling Hefring",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Laran Road"
+          "sourceField": "Laran Road",
+          "stats": [
+            "Stamina +8",
+            "Maximum HP +10"
+          ]
         },
         {
           "name": "Parupa",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Laran Road"
+          "sourceField": "Laran Road",
+          "stats": [
+            "Strength +5",
+            "Magic +5"
+          ]
         }
       ],
-      "wiki_order": 117
+      "region": "Western Freios",
+      "continent": "Freios",
+      "wiki_order": 871
     },
-    "Liliput": {
+    "Liliput Field": {
       "illustrations": [
         {
-          "name": "Liliput Airforce",
+          "name": "Lilliput Airforce",
           "group": "Lv. 141 ~ 160",
           "level": "Lv. 141 ~ 160",
-          "sourceField": "Liliput"
+          "sourceField": "Liliput Field",
+          "stats": [
+            "Magic +2"
+          ]
         },
         {
           "name": "Liliput Navy",
           "group": "Lv. 141 ~ 160",
           "level": "Lv. 141 ~ 160",
-          "sourceField": "Liliput"
+          "sourceField": "Liliput Field",
+          "stats": [
+            "Strength +2"
+          ]
         },
         {
           "name": "Neo Liliput Navy",
           "group": "Lv. 141 ~ 160",
           "level": "Lv. 141 ~ 160",
-          "sourceField": "Liliput"
+          "sourceField": "Liliput Field",
+          "stats": [
+            "Stamina +2"
+          ]
         },
         {
           "name": "Circus Division",
           "group": "Lv. 141 ~ 160",
           "level": "Lv. 141 ~ 160",
-          "sourceField": "Liliput"
+          "sourceField": "Liliput Field",
+          "stats": [
+            "Stamina +2"
+          ]
         },
         {
           "name": "Neo Circus Division",
           "group": "Lv. 141 ~ 160",
           "level": "Lv. 141 ~ 160",
-          "sourceField": "Liliput"
+          "sourceField": "Liliput Field",
+          "stats": [
+            "Magic +2"
+          ]
         },
         {
           "name": "Liliput Artillery",
           "group": "Lv. 141 ~ 160",
           "level": "Lv. 141 ~ 160",
-          "sourceField": "Liliput"
+          "sourceField": "Liliput Field",
+          "stats": [
+            "Stamina +2"
+          ]
         }
       ],
-      "wiki_order": 50
+      "region": "Jiendia",
+      "continent": "Jiendia",
+      "wiki_order": 221
     },
     "Lindos, Sacred Place": {
       "illustrations": [
@@ -1964,22 +2988,33 @@ window.LT_FIELD_DATA = {
           "name": "Crucru",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Lindos, Sacred Place"
+          "sourceField": "Lindos, Sacred Place",
+          "stats": [
+            "Dual Static Damage +16"
+          ]
         },
         {
           "name": "Annoying Decarabi",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Lindos, Sacred Place"
+          "sourceField": "Lindos, Sacred Place",
+          "stats": [
+            "Dual Static Damage +16"
+          ]
         },
         {
           "name": "Positive Tyren",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Lindos, Sacred Place"
+          "sourceField": "Lindos, Sacred Place",
+          "stats": [
+            "Dual Static Damage +16"
+          ]
         }
       ],
-      "wiki_order": 124
+      "region": "Western Freios",
+      "continent": "Freios",
+      "wiki_order": 897
     },
     "Marin Island": {
       "illustrations": [
@@ -1987,105 +3022,122 @@ window.LT_FIELD_DATA = {
           "name": "Ironshell Scout",
           "group": "Lv. 201 ~ 220",
           "level": "Lv. 201 ~ 220",
-          "sourceField": "Marin Island"
+          "sourceField": "Marin Island",
+          "stats": [
+            "Strength +6"
+          ]
         },
         {
           "name": "Ironshell Fighter",
           "group": "Lv. 201 ~ 220",
           "level": "Lv. 201 ~ 220",
-          "sourceField": "Marin Island"
+          "sourceField": "Marin Island",
+          "stats": [
+            "Magic +6"
+          ]
         },
         {
           "name": "Ironshell Raider",
           "group": "Lv. 201 ~ 220",
           "level": "Lv. 201 ~ 220",
-          "sourceField": "Marin Island"
+          "sourceField": "Marin Island",
+          "stats": [
+            "Stamina +6"
+          ]
         },
         {
           "name": "Red Rabbit Charger",
           "group": "Lv. 201 ~ 220",
           "level": "Lv. 201 ~ 220",
-          "sourceField": "Marin Island"
+          "sourceField": "Marin Island",
+          "stats": [
+            "Luck +6"
+          ]
         },
         {
           "name": "Red Rabbit Elite",
           "group": "Lv. 201 ~ 220",
           "level": "Lv. 201 ~ 220",
-          "sourceField": "Marin Island"
+          "sourceField": "Marin Island",
+          "stats": [
+            "Basic Stats +4"
+          ]
         },
         {
           "name": "Red Rabbit Striker",
           "group": "Lv. 201 ~ 220",
           "level": "Lv. 201 ~ 220",
-          "sourceField": "Marin Island"
+          "sourceField": "Marin Island",
+          "stats": [
+            "Basic Stats +4"
+          ]
         }
       ],
-      "wiki_order": 88
+      "region": "Freios",
+      "continent": "Freios",
+      "wiki_order": 497
+    },
+    "Mistwood": {
+      "illustrations": [
+        {
+          "name": "weed-ring A",
+          "group": "Lv. 261 ~ 280",
+          "level": "Lv. 261 ~ 280",
+          "sourceField": "Mistwood",
+          "stats": [
+            "Strength +3",
+            "Magic +3"
+          ]
+        },
+        {
+          "name": "Surikata Knight",
+          "group": "Lv. 261 ~ 280",
+          "level": "Lv. 261 ~ 280",
+          "sourceField": "Mistwood",
+          "stats": [
+            "Strength +3",
+            "Magic +3"
+          ]
+        },
+        {
+          "name": "Camelot Busy Eating",
+          "group": "Lv. 261 ~ 280",
+          "level": "Lv. 261 ~ 280",
+          "sourceField": "Mistwood",
+          "stats": [
+            "Strength +3",
+            "Magic +3"
+          ]
+        }
+      ],
+      "region": "Eastland",
+      "continent": "Eastland",
+      "wiki_order": 906
     },
     "Monster Tower": {
       "illustrations": [
         {
-          "name": "Tower Mountain Kong (Lv. 110)",
-          "group": "Lv. 101 ~ 120",
-          "level": "Lv. 101 ~ 120",
-          "sourceField": "Monster Tower"
-        },
-        {
-          "name": "Tower Calamity Jane (Lv. 120)",
-          "group": "Lv. 101 ~ 120",
-          "level": "Lv. 101 ~ 120",
-          "sourceField": "Monster Tower"
-        },
-        {
-          "name": "Tower Lavi Kong (Lv. 130)",
-          "group": "Lv. 121 ~ 140",
-          "level": "Lv. 121 ~ 140",
-          "sourceField": "Monster Tower"
-        },
-        {
-          "name": "Tower PPPPriring (Lv. 140)",
-          "group": "Lv. 121 ~ 140",
-          "level": "Lv. 121 ~ 140",
-          "sourceField": "Monster Tower"
-        },
-        {
-          "name": "Tower Mermech (Lv. 150)",
-          "group": "Lv. 141 ~ 160",
-          "level": "Lv. 141 ~ 160",
-          "sourceField": "Monster Tower"
-        },
-        {
-          "name": "Tower Rabana (Lv. 160)",
-          "group": "Lv. 141 ~ 160",
-          "level": "Lv. 141 ~ 160",
-          "sourceField": "Monster Tower"
-        },
-        {
           "name": "Tower Undertaker (Lv. 170)",
           "group": "Lv. 161 ~ 180",
           "level": "Lv. 161 ~ 180",
-          "sourceField": "Monster Tower"
+          "sourceField": "Monster Tower",
+          "stats": [
+            "Luck +2"
+          ]
         },
         {
           "name": "Tower King Asura (Lv. 180)",
           "group": "Lv. 161 ~ 180",
           "level": "Lv. 161 ~ 180",
-          "sourceField": "Monster Tower"
-        },
-        {
-          "name": "Tower Cerberus (Lv. 190)",
-          "group": "Lv. 181 ~ 200",
-          "level": "Lv. 181 ~ 200",
-          "sourceField": "Monster Tower"
-        },
-        {
-          "name": "Tower Siam (Lv. 200)",
-          "group": "Lv. 181 ~ 200",
-          "level": "Lv. 181 ~ 200",
-          "sourceField": "Monster Tower"
+          "sourceField": "Monster Tower",
+          "stats": [
+            "Strength +2"
+          ]
         }
       ],
-      "wiki_order": 63
+      "region": "Jiendia",
+      "continent": "Jiendia",
+      "wiki_order": 281
     },
     "Monster Tree Hill": {
       "illustrations": [
@@ -2093,28 +3145,42 @@ window.LT_FIELD_DATA = {
           "name": "Gardener Hill Ogre",
           "group": "Lv. 241 ~ 260",
           "level": "Lv. 241 ~ 260",
-          "sourceField": "Monster Tree Hill"
+          "sourceField": "Monster Tree Hill",
+          "stats": [
+            "Magic +13"
+          ]
         },
         {
           "name": "Boar Warrior",
           "group": "Lv. 241 ~ 260",
           "level": "Lv. 241 ~ 260",
-          "sourceField": "Monster Tree Hill"
+          "sourceField": "Monster Tree Hill",
+          "stats": [
+            "Luck +13"
+          ]
         },
         {
           "name": "Chocolate Shukri",
           "group": "Lv. 241 ~ 260",
           "level": "Lv. 241 ~ 260",
-          "sourceField": "Monster Tree Hill"
+          "sourceField": "Monster Tree Hill",
+          "stats": [
+            "Strength +13"
+          ]
         },
         {
           "name": "Talkative Pupping",
           "group": "Lv. 241 ~ 260",
           "level": "Lv. 241 ~ 260",
-          "sourceField": "Monster Tree Hill"
+          "sourceField": "Monster Tree Hill",
+          "stats": [
+            "Stamina +13"
+          ]
         }
       ],
-      "wiki_order": 102
+      "region": "Freios",
+      "continent": "Freios",
+      "wiki_order": 810
     },
     "Moros": {
       "illustrations": [
@@ -2122,28 +3188,42 @@ window.LT_FIELD_DATA = {
           "name": "Tuxedo Schrodinger",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Moros"
+          "sourceField": "Moros",
+          "stats": [
+            "Stamina +13"
+          ]
         },
         {
           "name": "Mose Kingdom Knight",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Moros"
+          "sourceField": "Moros",
+          "stats": [
+            "Stamina +13"
+          ]
         },
         {
           "name": "Mose Kingdom Wizard",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Moros"
+          "sourceField": "Moros",
+          "stats": [
+            "Magic +13"
+          ]
         },
         {
           "name": "Red Golden Bear",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Moros"
+          "sourceField": "Moros",
+          "stats": [
+            "Luck +13"
+          ]
         }
       ],
-      "wiki_order": 105
+      "region": "Eastland",
+      "continent": "Eastland",
+      "wiki_order": 822
     },
     "Mossy Temple": {
       "illustrations": [
@@ -2151,64 +3231,96 @@ window.LT_FIELD_DATA = {
           "name": "Ninja Sunny",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "Mossy Temple"
+          "sourceField": "Mossy Temple",
+          "stats": [
+            "Magic +5"
+          ]
         },
         {
           "name": "Mossy Sunny",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "Mossy Temple"
+          "sourceField": "Mossy Temple",
+          "stats": [
+            "Luck +5"
+          ]
         },
         {
           "name": "Blue Conch Shell Octopus",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "Mossy Temple"
+          "sourceField": "Mossy Temple",
+          "stats": [
+            "Strength +5"
+          ]
         },
         {
           "name": "Green Conch Shell Octopus",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "Mossy Temple"
+          "sourceField": "Mossy Temple",
+          "stats": [
+            "Stamina +5"
+          ]
         },
         {
           "name": "Brown Footprint Cat",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "Mossy Temple"
+          "sourceField": "Mossy Temple",
+          "stats": [
+            "Maximum HP +50"
+          ]
         },
         {
-          "name": "Grey Footprint Intensity Cat",
+          "name": "Grey Footprint Cat",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "Mossy Temple"
+          "sourceField": "Mossy Temple",
+          "stats": [
+            "Magic +5"
+          ]
         },
         {
-          "name": "Ruined Octopus of Greedom",
+          "name": "Ruined Octopus of Freedom",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "Mossy Temple"
+          "sourceField": "Mossy Temple",
+          "stats": [
+            "Luck +5"
+          ]
         },
         {
-          "name": "Mossy Octopus of Greedom",
+          "name": "Mossy Octopus of Freedom",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "Mossy Temple"
+          "sourceField": "Mossy Temple",
+          "stats": [
+            "Strength +5"
+          ]
         },
         {
           "name": "Mossy Gangster Cat",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "Mossy Temple"
+          "sourceField": "Mossy Temple",
+          "stats": [
+            "Stamina +5"
+          ]
         },
         {
           "name": "Black Gangster Cat",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "Mossy Temple"
+          "sourceField": "Mossy Temple",
+          "stats": [
+            "Maximum HP +50"
+          ]
         }
       ],
-      "wiki_order": 80
+      "region": "Jiendia",
+      "continent": "Jiendia",
+      "wiki_order": 402
     },
     "Mountain Area": {
       "illustrations": [
@@ -2216,40 +3328,60 @@ window.LT_FIELD_DATA = {
           "name": "Kobold",
           "group": "Lv. 21 ~ 40",
           "level": "Lv. 21 ~ 40",
-          "sourceField": "Mountain Area"
+          "sourceField": "Mountain Area",
+          "stats": [
+            "Luck +1"
+          ]
         },
         {
           "name": "Brown Bear",
           "group": "Lv. 21 ~ 40",
           "level": "Lv. 21 ~ 40",
-          "sourceField": "Mountain Area"
+          "sourceField": "Mountain Area",
+          "stats": [
+            "Stamina +1"
+          ]
         },
         {
           "name": "Black Bear",
           "group": "Lv. 21 ~ 40",
           "level": "Lv. 21 ~ 40",
-          "sourceField": "Mountain Area"
+          "sourceField": "Mountain Area",
+          "stats": [
+            "Magic +1"
+          ]
         },
         {
           "name": "Moul-Moul",
           "group": "Lv. 21 ~ 40",
           "level": "Lv. 21 ~ 40",
-          "sourceField": "Mountain Area"
+          "sourceField": "Mountain Area",
+          "stats": [
+            "Strength+1"
+          ]
         },
         {
           "name": "Gumiho",
           "group": "Lv. 21 ~ 40",
           "level": "Lv. 21 ~ 40",
-          "sourceField": "Mountain Area"
+          "sourceField": "Mountain Area",
+          "stats": [
+            "Magic +1"
+          ]
         },
         {
           "name": "Tiger",
           "group": "Lv. 21 ~ 40",
           "level": "Lv. 21 ~ 40",
-          "sourceField": "Mountain Area"
+          "sourceField": "Mountain Area",
+          "stats": [
+            "Strength+1"
+          ]
         }
       ],
-      "wiki_order": 10
+      "region": "Jiendia",
+      "continent": "Jiendia",
+      "wiki_order": 19
     },
     "Mountain Cave": {
       "illustrations": [
@@ -2257,10 +3389,16 @@ window.LT_FIELD_DATA = {
           "name": "Bear Wolf",
           "group": "Lv. 21 ~ 40",
           "level": "Lv. 21 ~ 40",
-          "sourceField": "Mountain Cave"
+          "sourceField": "Mountain Cave",
+          "stats": [
+            "Movement Speed +1",
+            "Rope Speed +10"
+          ]
         }
       ],
-      "wiki_order": 11
+      "region": "Jiendia",
+      "continent": "Jiendia",
+      "wiki_order": 26
     },
     "Mushroom Forest": {
       "illustrations": [
@@ -2268,40 +3406,60 @@ window.LT_FIELD_DATA = {
           "name": "Dusk Dragon",
           "group": "Lv. 201 ~ 220",
           "level": "Lv. 201 ~ 220",
-          "sourceField": "Mushroom Forest"
+          "sourceField": "Mushroom Forest",
+          "stats": [
+            "Magic +7"
+          ]
         },
         {
           "name": "Dawn Dragon",
           "group": "Lv. 201 ~ 220",
           "level": "Lv. 201 ~ 220",
-          "sourceField": "Mushroom Forest"
+          "sourceField": "Mushroom Forest",
+          "stats": [
+            "Luck +7"
+          ]
         },
         {
           "name": "Topaz Cameron",
           "group": "Lv. 201 ~ 220",
           "level": "Lv. 201 ~ 220",
-          "sourceField": "Mushroom Forest"
+          "sourceField": "Mushroom Forest",
+          "stats": [
+            "Strength +7"
+          ]
         },
         {
           "name": "Spotted Bubble",
           "group": "Lv. 201 ~ 220",
           "level": "Lv. 201 ~ 220",
-          "sourceField": "Mushroom Forest"
+          "sourceField": "Mushroom Forest",
+          "stats": [
+            "Stamina +7"
+          ]
         },
         {
           "name": "Dark Elf Warrior",
           "group": "Lv. 201 ~ 220",
           "level": "Lv. 201 ~ 220",
-          "sourceField": "Mushroom Forest"
+          "sourceField": "Mushroom Forest",
+          "stats": [
+            "Basic Stats +2"
+          ]
         },
         {
           "name": "Dark Elf Archer",
           "group": "Lv. 201 ~ 220",
           "level": "Lv. 201 ~ 220",
-          "sourceField": "Mushroom Forest"
+          "sourceField": "Mushroom Forest",
+          "stats": [
+            "Basic Stats +2"
+          ]
         }
       ],
-      "wiki_order": 86
+      "region": "Freios",
+      "continent": "Freios",
+      "wiki_order": 474
     },
     "Nightmare Village": {
       "illustrations": [
@@ -2309,46 +3467,69 @@ window.LT_FIELD_DATA = {
           "name": "Oni Head",
           "group": "Lv. 101 ~ 120",
           "level": "Lv. 101 ~ 120",
-          "sourceField": "Nightmare Village"
+          "sourceField": "Nightmare Village",
+          "stats": [
+            "Basic Stats +2"
+          ]
         },
         {
           "name": "Evil Jar",
           "group": "Lv. 121 ~ 140",
           "level": "Lv. 121 ~ 140",
-          "sourceField": "Nightmare Village"
+          "sourceField": "Nightmare Village",
+          "stats": [
+            "Basic Stats +2"
+          ]
         },
         {
           "name": "Shadow Goblin",
           "group": "Lv. 121 ~ 140",
           "level": "Lv. 121 ~ 140",
-          "sourceField": "Nightmare Village"
+          "sourceField": "Nightmare Village",
+          "stats": [
+            "Basic Stats +2"
+          ]
         },
         {
           "name": "Hongran",
           "group": "Lv. 121 ~ 140",
           "level": "Lv. 121 ~ 140",
-          "sourceField": "Nightmare Village"
+          "sourceField": "Nightmare Village",
+          "stats": [
+            "Basic Stats +2"
+          ]
         },
         {
           "name": "Otaki",
           "group": "Lv. 121 ~ 140",
           "level": "Lv. 121 ~ 140",
-          "sourceField": "Nightmare Village"
+          "sourceField": "Nightmare Village",
+          "stats": [
+            "Basic Stats +2"
+          ]
         },
         {
           "name": "Chief Undertaker",
           "group": "Lv. 121 ~ 140",
           "level": "Lv. 121 ~ 140",
-          "sourceField": "Nightmare Village"
+          "sourceField": "Nightmare Village",
+          "stats": [
+            "Basic Stats +4"
+          ]
         },
         {
           "name": "Giseng Girl",
           "group": "Lv. 121 ~ 140",
           "level": "Lv. 121 ~ 140",
-          "sourceField": "Nightmare Village"
+          "sourceField": "Nightmare Village",
+          "stats": [
+            "Basic Stats +2"
+          ]
         }
       ],
-      "wiki_order": 43
+      "region": "Jiendia",
+      "continent": "Jiendia",
+      "wiki_order": 173
     },
     "North El Anoir Plains": {
       "illustrations": [
@@ -2356,52 +3537,78 @@ window.LT_FIELD_DATA = {
           "name": "Weak Goblin Kid",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "North El Anoir Plains"
+          "sourceField": "North El Anoir Plains",
+          "stats": [
+            "Luck +5"
+          ]
         },
         {
           "name": "Weak Goblin Woman",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "North El Anoir Plains"
+          "sourceField": "North El Anoir Plains",
+          "stats": [
+            "Stamina +5"
+          ]
         },
         {
           "name": "Weak Goblin Soldier",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "North El Anoir Plains"
+          "sourceField": "North El Anoir Plains",
+          "stats": [
+            "Magic +5"
+          ]
         },
         {
           "name": "Goblin Kid",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "North El Anoir Plains"
+          "sourceField": "North El Anoir Plains",
+          "stats": [
+            "Luck +5"
+          ]
         },
         {
           "name": "Goblin Woman",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "North El Anoir Plains"
+          "sourceField": "North El Anoir Plains",
+          "stats": [
+            "Stamina +5"
+          ]
         },
         {
           "name": "Goblin Soldier",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "North El Anoir Plains"
+          "sourceField": "North El Anoir Plains",
+          "stats": [
+            "Magic +5"
+          ]
         },
         {
           "name": "Acala Goblin",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "North El Anoir Plains"
+          "sourceField": "North El Anoir Plains",
+          "stats": [
+            "Luck +5"
+          ]
         },
         {
           "name": "Iron Goblin",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "North El Anoir Plains"
+          "sourceField": "North El Anoir Plains",
+          "stats": [
+            "Strength +5"
+          ]
         }
       ],
-      "wiki_order": 75
+      "region": "Freios",
+      "continent": "Freios",
+      "wiki_order": 355
     },
     "Orca Beach": {
       "illustrations": [
@@ -2409,22 +3616,33 @@ window.LT_FIELD_DATA = {
           "name": "Crab",
           "group": "Lv. 61 ~ 80",
           "level": "Lv. 61 ~ 80",
-          "sourceField": "Orca Beach"
+          "sourceField": "Orca Beach",
+          "stats": [
+            "Magic +2"
+          ]
         },
         {
           "name": "Violet Crab",
           "group": "Lv. 61 ~ 80",
           "level": "Lv. 61 ~ 80",
-          "sourceField": "Orca Beach"
+          "sourceField": "Orca Beach",
+          "stats": [
+            "Strength +2"
+          ]
         },
         {
           "name": "Sea Star",
           "group": "Lv. 61 ~ 80",
           "level": "Lv. 61 ~ 80",
-          "sourceField": "Orca Beach"
+          "sourceField": "Orca Beach",
+          "stats": [
+            "Strength +2"
+          ]
         }
       ],
-      "wiki_order": 23
+      "region": "Jiendia",
+      "continent": "Jiendia",
+      "wiki_order": 89
     },
     "Orcarium": {
       "illustrations": [
@@ -2432,28 +3650,42 @@ window.LT_FIELD_DATA = {
           "name": "Joyful Moreni",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Orcarium"
+          "sourceField": "Orcarium",
+          "stats": [
+            "Basic Stats +7"
+          ]
         },
         {
           "name": "Calm Alparin",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Orcarium"
+          "sourceField": "Orcarium",
+          "stats": [
+            "Magic +10"
+          ]
         },
         {
           "name": "Magic Golem No. 0",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Orcarium"
+          "sourceField": "Orcarium",
+          "stats": [
+            "Strength +10"
+          ]
         },
         {
           "name": "Archive Dantalion",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Orcarium"
+          "sourceField": "Orcarium",
+          "stats": [
+            "Maximum HP +50"
+          ]
         }
       ],
-      "wiki_order": 114
+      "region": "Western Freios",
+      "continent": "Freios",
+      "wiki_order": 859
     },
     "Oscar Road": {
       "illustrations": [
@@ -2461,22 +3693,36 @@ window.LT_FIELD_DATA = {
           "name": "Flying Wood Mimic",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Oscar Road"
+          "sourceField": "Oscar Road",
+          "stats": [
+            "Strength +5",
+            "Magic +5"
+          ]
         },
         {
           "name": "Messy Cooking Boss",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Oscar Road"
+          "sourceField": "Oscar Road",
+          "stats": [
+            "Strength +5",
+            "Magic +5"
+          ]
         },
         {
           "name": "Munchkin Trumpeter",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Oscar Road"
+          "sourceField": "Oscar Road",
+          "stats": [
+            "Strength +5",
+            "Magic +5"
+          ]
         }
       ],
-      "wiki_order": 123
+      "region": "Western Freios",
+      "continent": "Freios",
+      "wiki_order": 894
     },
     "Owl Castle": {
       "illustrations": [
@@ -2484,34 +3730,52 @@ window.LT_FIELD_DATA = {
           "name": "Blue Ninja",
           "group": "Lv. 101 ~ 120",
           "level": "Lv. 101 ~ 120",
-          "sourceField": "Owl Castle"
+          "sourceField": "Owl Castle",
+          "stats": [
+            "Stamina +3"
+          ]
         },
         {
           "name": "Purple Ninja",
           "group": "Lv. 101 ~ 120",
           "level": "Lv. 101 ~ 120",
-          "sourceField": "Owl Castle"
+          "sourceField": "Owl Castle",
+          "stats": [
+            "Strength +3"
+          ]
         },
         {
           "name": "Dark Ninja",
           "group": "Lv. 121 ~ 140",
           "level": "Lv. 121 ~ 140",
-          "sourceField": "Owl Castle"
+          "sourceField": "Owl Castle",
+          "stats": [
+            "Strength +3"
+          ]
         },
         {
           "name": "Red Ninja",
           "group": "Lv. 121 ~ 140",
           "level": "Lv. 121 ~ 140",
-          "sourceField": "Owl Castle"
+          "sourceField": "Owl Castle",
+          "stats": [
+            "Magic +3"
+          ]
         },
         {
           "name": "White Ninja",
           "group": "Lv. 121 ~ 140",
           "level": "Lv. 121 ~ 140",
-          "sourceField": "Owl Castle"
+          "sourceField": "Owl Castle",
+          "stats": [
+            "Strength +6",
+            "Physical Back Attack Damage +1"
+          ]
         }
       ],
-      "wiki_order": 39
+      "region": "Jiendia",
+      "continent": "Jiendia",
+      "wiki_order": 168
     },
     "Phantom Ship": {
       "illustrations": [
@@ -2519,16 +3783,24 @@ window.LT_FIELD_DATA = {
           "name": "Zombie Crew",
           "group": "Lv. 61 ~ 80",
           "level": "Lv. 61 ~ 80",
-          "sourceField": "Phantom Ship"
+          "sourceField": "Phantom Ship",
+          "stats": [
+            "Stamina +2"
+          ]
         },
         {
           "name": "Skull Crew",
           "group": "Lv. 61 ~ 80",
           "level": "Lv. 61 ~ 80",
-          "sourceField": "Phantom Ship"
+          "sourceField": "Phantom Ship",
+          "stats": [
+            "Stamina +2"
+          ]
         }
       ],
-      "wiki_order": 24
+      "region": "Jiendia",
+      "continent": "Jiendia",
+      "wiki_order": 92
     },
     "Phobos": {
       "illustrations": [
@@ -2536,57 +3808,89 @@ window.LT_FIELD_DATA = {
           "name": "Clueless Q-riring",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Phobos"
+          "sourceField": "Phobos",
+          "stats": [
+            "Magic +10"
+          ]
         },
         {
           "name": "Papa Bear",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Phobos"
+          "sourceField": "Phobos",
+          "stats": [
+            "Luck +10"
+          ]
         },
         {
           "name": "Research Stalker",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Phobos"
+          "sourceField": "Phobos",
+          "stats": [
+            "Strength +10"
+          ]
         },
         {
           "name": "Graceful Succubus",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Phobos"
+          "sourceField": "Phobos",
+          "stats": [
+            "Stamina +10"
+          ]
         }
       ],
-      "wiki_order": 107
+      "region": "Eastland",
+      "continent": "Eastland",
+      "wiki_order": 830
     },
-    "Pneumia": {
+    "Pneuma": {
       "illustrations": [
         {
           "name": "Green Atmos",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Pneumia"
+          "sourceField": "Pneuma",
+          "stats": [
+            "Strength +8",
+            "Maximum HP +10"
+          ]
         },
         {
           "name": "Polite Aeuria",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Pneumia"
+          "sourceField": "Pneuma",
+          "stats": [
+            "Magic +8",
+            "Maximum HP +10"
+          ]
         },
         {
           "name": "Doctor Theoria",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Pneumia"
+          "sourceField": "Pneuma",
+          "stats": [
+            "Stamina +8",
+            "Maximum HP +10"
+          ]
         },
         {
           "name": "Action Praxis",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Pneumia"
+          "sourceField": "Pneuma",
+          "stats": [
+            "Strength +5",
+            "Magic +5"
+          ]
         }
       ],
-      "wiki_order": 112
+      "region": "Freios",
+      "continent": "Freios",
+      "wiki_order": 851
     },
     "Pyramid": {
       "illustrations": [
@@ -2594,46 +3898,69 @@ window.LT_FIELD_DATA = {
           "name": "Priting",
           "group": "Lv. 41 ~ 60",
           "level": "Lv. 41 ~ 60",
-          "sourceField": "Pyramid"
+          "sourceField": "Pyramid",
+          "stats": [
+            "Magic +2"
+          ]
         },
         {
           "name": "Zombie",
           "group": "Lv. 41 ~ 60",
           "level": "Lv. 41 ~ 60",
-          "sourceField": "Pyramid"
+          "sourceField": "Pyramid",
+          "stats": [
+            "Stamina +2"
+          ]
         },
         {
           "name": "Mummy Zombie",
           "group": "Lv. 41 ~ 60",
           "level": "Lv. 41 ~ 60",
-          "sourceField": "Pyramid"
+          "sourceField": "Pyramid",
+          "stats": [
+            "Strength +2"
+          ]
         },
         {
           "name": "Skeleton",
           "group": "Lv. 41 ~ 60",
           "level": "Lv. 41 ~ 60",
-          "sourceField": "Pyramid"
+          "sourceField": "Pyramid",
+          "stats": [
+            "Magic +2"
+          ]
         },
         {
           "name": "Mummy Priring",
           "group": "Lv. 41 ~ 60",
           "level": "Lv. 41 ~ 60",
-          "sourceField": "Pyramid"
+          "sourceField": "Pyramid",
+          "stats": [
+            "Strength +2"
+          ]
         },
         {
           "name": "Bandersnatch",
           "group": "Lv. 61 ~ 80",
           "level": "Lv. 61 ~ 80",
-          "sourceField": "Pyramid"
+          "sourceField": "Pyramid",
+          "stats": [
+            "Magic +2"
+          ]
         },
         {
           "name": "Lamia",
           "group": "Lv. 61 ~ 80",
           "level": "Lv. 61 ~ 80",
-          "sourceField": "Pyramid"
+          "sourceField": "Pyramid",
+          "stats": [
+            "Luck +2"
+          ]
         }
       ],
-      "wiki_order": 19
+      "region": "Jiendia",
+      "continent": "Jiendia",
+      "wiki_order": 64
     },
     "Quartz Cave": {
       "illustrations": [
@@ -2641,64 +3968,96 @@ window.LT_FIELD_DATA = {
           "name": "Haunted Spirit",
           "group": "Lv. 201 ~ 220",
           "level": "Lv. 201 ~ 220",
-          "sourceField": "Quartz Cave"
+          "sourceField": "Quartz Cave",
+          "stats": [
+            "Luck +6"
+          ]
         },
         {
           "name": "Haunted Visage",
           "group": "Lv. 201 ~ 220",
           "level": "Lv. 201 ~ 220",
-          "sourceField": "Quartz Cave"
+          "sourceField": "Quartz Cave",
+          "stats": [
+            "Strength +6"
+          ]
         },
         {
           "name": "Sorcery Piece",
           "group": "Lv. 201 ~ 220",
           "level": "Lv. 201 ~ 220",
-          "sourceField": "Quartz Cave"
+          "sourceField": "Quartz Cave",
+          "stats": [
+            "Stamina +6"
+          ]
         },
         {
           "name": "Quartz Golem",
           "group": "Lv. 201 ~ 220",
           "level": "Lv. 201 ~ 220",
-          "sourceField": "Quartz Cave"
+          "sourceField": "Quartz Cave",
+          "stats": [
+            "Magic +6"
+          ]
         },
         {
           "name": "Emerald Golem",
           "group": "Lv. 201 ~ 220",
           "level": "Lv. 201 ~ 220",
-          "sourceField": "Quartz Cave"
+          "sourceField": "Quartz Cave",
+          "stats": [
+            "Luck +6"
+          ]
         },
         {
           "name": "Ruby Golem",
           "group": "Lv. 201 ~ 220",
           "level": "Lv. 201 ~ 220",
-          "sourceField": "Quartz Cave"
+          "sourceField": "Quartz Cave",
+          "stats": [
+            "Strength +6"
+          ]
         },
         {
           "name": "Mud Bubble",
           "group": "Lv. 201 ~ 220",
           "level": "Lv. 201 ~ 220",
-          "sourceField": "Quartz Cave"
+          "sourceField": "Quartz Cave",
+          "stats": [
+            "Strength +6"
+          ]
         },
         {
           "name": "Weightluno",
           "group": "Lv. 201 ~ 220",
           "level": "Lv. 201 ~ 220",
-          "sourceField": "Quartz Cave"
+          "sourceField": "Quartz Cave",
+          "stats": [
+            "Strength +6"
+          ]
         },
         {
           "name": "Weightlina",
           "group": "Lv. 201 ~ 220",
           "level": "Lv. 201 ~ 220",
-          "sourceField": "Quartz Cave"
+          "sourceField": "Quartz Cave",
+          "stats": [
+            "Stamina +6"
+          ]
         },
         {
           "name": "Weightless",
           "group": "Lv. 201 ~ 220",
           "level": "Lv. 201 ~ 220",
-          "sourceField": "Quartz Cave"
+          "sourceField": "Quartz Cave",
+          "stats": [
+            "Magic +6"
+          ]
         }
       ],
-      "wiki_order": 82
+      "region": "Freios",
+      "continent": "Freios",
+      "wiki_order": 440
     },
     "Red Crop Field": {
       "illustrations": [
@@ -2706,16 +4065,24 @@ window.LT_FIELD_DATA = {
           "name": "Black Beetle G",
           "group": "Lv. 21 ~ 40",
           "level": "Lv. 21 ~ 40",
-          "sourceField": "Red Crop Field"
+          "sourceField": "Red Crop Field",
+          "stats": [
+            "Magic +1"
+          ]
         },
         {
           "name": "Jack-O-Lantern",
           "group": "Lv. 21 ~ 40",
           "level": "Lv. 21 ~ 40",
-          "sourceField": "Red Crop Field"
+          "sourceField": "Red Crop Field",
+          "stats": [
+            "Strength+1"
+          ]
         }
       ],
-      "wiki_order": 12
+      "region": "Jiendia",
+      "continent": "Jiendia",
+      "wiki_order": 27
     },
     "Royal Dragon Palace": {
       "illustrations": [
@@ -2723,45 +4090,62 @@ window.LT_FIELD_DATA = {
           "name": "Yong Gyoung Militant",
           "group": "Lv. 201 ~ 220",
           "level": "Lv. 201 ~ 220",
-          "sourceField": "Royal Dragon Palace"
+          "sourceField": "Royal Dragon Palace",
+          "stats": [
+            "Strength +6"
+          ]
         },
         {
           "name": "Yong Gyoung Spearman",
           "group": "Lv. 201 ~ 220",
           "level": "Lv. 201 ~ 220",
-          "sourceField": "Royal Dragon Palace"
+          "sourceField": "Royal Dragon Palace",
+          "stats": [
+            "Stamina +6"
+          ]
         },
         {
           "name": "Yong Gyoung Officer",
           "group": "Lv. 201 ~ 220",
           "level": "Lv. 201 ~ 220",
-          "sourceField": "Royal Dragon Palace"
+          "sourceField": "Royal Dragon Palace",
+          "stats": [
+            "Magic +6"
+          ]
         },
         {
           "name": "Elite Spearman",
           "group": "Lv. 201 ~ 220",
           "level": "Lv. 201 ~ 220",
-          "sourceField": "Royal Dragon Palace"
+          "sourceField": "Royal Dragon Palace",
+          "stats": [
+            "Luck +6"
+          ]
         },
         {
           "name": "Performing Maiden",
           "group": "Lv. 201 ~ 220",
           "level": "Lv. 201 ~ 220",
-          "sourceField": "Royal Dragon Palace"
-        }
-      ],
-      "wiki_order": 85
-    },
-    "Royal Dragon Place 3": {
-      "illustrations": [
+          "sourceField": "Royal Dragon Palace",
+          "stats": [
+            "Basic Stats +2"
+          ]
+        },
         {
           "name": "Mutant Ghost Warrior",
-          "group": "",
+          "group": "Mutant Monster",
           "level": "",
-          "sourceField": "Royal Dragon Place 3"
+          "sourceField": "Royal Dragon Palace",
+          "stats": [
+            "Maximum HP +100",
+            "Defense +100",
+            "Elemental Resistance +100"
+          ]
         }
       ],
-      "wiki_order": 3
+      "region": "Jiendia",
+      "continent": "Jiendia",
+      "wiki_order": 469
     },
     "Salar Coast": {
       "illustrations": [
@@ -2769,22 +4153,33 @@ window.LT_FIELD_DATA = {
           "name": "Rabbit Dronimal",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Salar Coast"
+          "sourceField": "Salar Coast",
+          "stats": [
+            "Strength +10"
+          ]
         },
         {
           "name": "Cera-Alba No.1",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Salar Coast"
+          "sourceField": "Salar Coast",
+          "stats": [
+            "Magic +10"
+          ]
         },
         {
           "name": "Valiant Devil Knight",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Salar Coast"
+          "sourceField": "Salar Coast",
+          "stats": [
+            "Stamina +10"
+          ]
         }
       ],
-      "wiki_order": 125
+      "region": "Western Freios",
+      "continent": "Freios",
+      "wiki_order": 900
     },
     "Saurus Field": {
       "illustrations": [
@@ -2792,107 +4187,175 @@ window.LT_FIELD_DATA = {
           "name": "PurpleHusu",
           "group": "Lv. 81 ~ 100",
           "level": "Lv. 81 ~ 100",
-          "sourceField": "Saurus Field"
+          "sourceField": "Saurus Field",
+          "stats": [
+            "Stamina +2"
+          ]
         },
         {
           "name": "Saber Tiger",
           "group": "Lv. 81 ~ 100",
           "level": "Lv. 81 ~ 100",
-          "sourceField": "Saurus Field"
+          "sourceField": "Saurus Field",
+          "stats": [
+            "Strength +2"
+          ]
         },
         {
           "name": "King Saber Tiger",
           "group": "Lv. 81 ~ 100",
           "level": "Lv. 81 ~ 100",
-          "sourceField": "Saurus Field"
+          "sourceField": "Saurus Field",
+          "stats": [
+            "Magic +2"
+          ]
         },
         {
           "name": "Bronto",
           "group": "Lv. 81 ~ 100",
           "level": "Lv. 81 ~ 100",
-          "sourceField": "Saurus Field"
+          "sourceField": "Saurus Field",
+          "stats": [
+            "Strength +20",
+            "Magic +20"
+          ]
         },
         {
           "name": "Stego",
           "group": "Lv. 81 ~ 100",
           "level": "Lv. 81 ~ 100",
-          "sourceField": "Saurus Field"
+          "sourceField": "Saurus Field",
+          "stats": [
+            "Luck +2"
+          ]
         },
         {
           "name": "Strong Stego",
           "group": "Lv. 81 ~ 100",
           "level": "Lv. 81 ~ 100",
-          "sourceField": "Saurus Field"
+          "sourceField": "Saurus Field",
+          "stats": [
+            "Stamina +2"
+          ]
         },
         {
           "name": "Ptera",
           "group": "Lv. 81 ~ 100",
           "level": "Lv. 81 ~ 100",
-          "sourceField": "Saurus Field"
+          "sourceField": "Saurus Field",
+          "stats": [
+            "Stamina +2"
+          ]
         }
       ],
-      "wiki_order": 30
+      "region": "Jiendia",
+      "continent": "Jiendia",
+      "wiki_order": 114
     },
-    "Scrap Valey Entrance": {
+    "Scrap Valley Entrance /Exit (City of Iron)": {
       "illustrations": [
         {
           "name": "Cordless",
           "group": "Lv. 161 ~ 180",
           "level": "Lv. 161 ~ 180",
-          "sourceField": "Scrap Valey Entrance"
-        }
-      ],
-      "wiki_order": 60
-    },
-    "Scrap Valley Entrance": {
-      "illustrations": [
-        {
-          "name": "Cordless",
-          "group": "Lv. 161 ~ 180",
-          "level": "Lv. 161 ~ 180",
-          "sourceField": "Scrap Valley Entrance"
+          "sourceField": "Scrap Valley Entrance /Exit (City of Iron)",
+          "stats": [
+            "Magic +1"
+          ]
         },
         {
           "name": "Diode",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "Scrap Valley Entrance"
+          "sourceField": "Scrap Valley Entrance /Exit (City of Iron)",
+          "stats": [
+            "Strength +1"
+          ]
         },
         {
           "name": "MK5",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "Scrap Valley Entrance"
-        }
-      ],
-      "wiki_order": 42
-    },
-    "Scrap Valley Exit": {
-      "illustrations": [
+          "sourceField": "Scrap Valley Entrance /Exit (City of Iron)",
+          "stats": [
+            "Stamina +1"
+          ]
+        },
         {
           "name": "Linch",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "Scrap Valley Exit"
+          "sourceField": "Scrap Valley Entrance /Exit (City of Iron)",
+          "stats": [
+            "Strength +4"
+          ]
         },
         {
           "name": "Big Belly",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "Scrap Valley Exit"
+          "sourceField": "Scrap Valley Entrance /Exit (City of Iron)",
+          "stats": [
+            "Strength +4"
+          ]
         },
         {
           "name": "Orion",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "Scrap Valley Exit"
+          "sourceField": "Scrap Valley Entrance /Exit (City of Iron)",
+          "stats": [
+            "Strength +4"
+          ]
         }
       ],
-      "wiki_order": 70
+      "region": "Jiendia",
+      "continent": "Jiendia",
+      "wiki_order": 270
     },
     "Snowfield": {
-      "illustrations": [],
-      "wiki_order": 1000000000
+      "illustrations": [
+        {
+          "name": "White Beetle G",
+          "group": "Lv. 81 ~ 100",
+          "level": "Lv. 81 ~ 100",
+          "sourceField": "Snowfield",
+          "stats": [
+            "Magic +1"
+          ]
+        },
+        {
+          "name": "Shaggy",
+          "group": "Lv. 81 ~ 100",
+          "level": "Lv. 81 ~ 100",
+          "sourceField": "Snowfield",
+          "stats": [
+            "Luck +1"
+          ]
+        },
+        {
+          "name": "Ice Lady",
+          "group": "Lv. 101 ~ 120",
+          "level": "Lv. 101 ~ 120",
+          "sourceField": "Snowfield",
+          "stats": [
+            "Strength +1"
+          ]
+        },
+        {
+          "name": "Selki",
+          "group": "Lv. 101 ~ 120",
+          "level": "Lv. 101 ~ 120",
+          "sourceField": "Snowfield",
+          "stats": [
+            "Stamina +2",
+            "Elemental Resistance +10"
+          ]
+        }
+      ],
+      "region": "Jiendia",
+      "continent": "Jiendia",
+      "wiki_order": 108
     },
     "Solar Farm": {
       "illustrations": [
@@ -2900,39 +4363,33 @@ window.LT_FIELD_DATA = {
           "name": "Worsam",
           "group": "Lv. 141 ~ 160",
           "level": "Lv. 141 ~ 160",
-          "sourceField": "Solar Farm"
+          "sourceField": "Solar Farm",
+          "stats": [
+            "Magic +4"
+          ]
         },
         {
           "name": "Quodar",
           "group": "Lv. 141 ~ 160",
           "level": "Lv. 141 ~ 160",
-          "sourceField": "Solar Farm"
+          "sourceField": "Solar Farm",
+          "stats": [
+            "Magic +4"
+          ]
         },
         {
           "name": "Jormungandr",
           "group": "Lv. 141 ~ 160",
           "level": "Lv. 141 ~ 160",
-          "sourceField": "Solar Farm"
+          "sourceField": "Solar Farm",
+          "stats": [
+            "Luck +4"
+          ]
         }
       ],
-      "wiki_order": 54
-    },
-    "Soprano Snowfield": {
-      "illustrations": [
-        {
-          "name": "Ice Lady",
-          "group": "Lv. 101 ~ 120",
-          "level": "Lv. 101 ~ 120",
-          "sourceField": "Soprano Snowfield"
-        },
-        {
-          "name": "Selki",
-          "group": "Lv. 101 ~ 120",
-          "level": "Lv. 101 ~ 120",
-          "sourceField": "Soprano Snowfield"
-        }
-      ],
-      "wiki_order": 36
+      "region": "Jiendia",
+      "continent": "Jiendia",
+      "wiki_order": 245
     },
     "South El Anoir Plains": {
       "illustrations": [
@@ -2940,93 +4397,160 @@ window.LT_FIELD_DATA = {
           "name": "Little Lamb",
           "group": "Lv. 121 ~ 140",
           "level": "Lv. 121 ~ 140",
-          "sourceField": "South El Anoir Plains"
+          "sourceField": "South El Anoir Plains",
+          "stats": [
+            "Magic +3"
+          ]
         },
         {
           "name": "Black Lamb",
           "group": "Lv. 121 ~ 140",
           "level": "Lv. 121 ~ 140",
-          "sourceField": "South El Anoir Plains"
+          "sourceField": "South El Anoir Plains",
+          "stats": [
+            "Magic +3"
+          ]
         },
         {
           "name": "Obia",
           "group": "Lv. 121 ~ 140",
           "level": "Lv. 121 ~ 140",
-          "sourceField": "South El Anoir Plains"
+          "sourceField": "South El Anoir Plains",
+          "stats": [
+            "Stamina +3"
+          ]
         },
         {
           "name": "Tiny Soldier",
           "group": "Lv. 121 ~ 140",
           "level": "Lv. 121 ~ 140",
-          "sourceField": "South El Anoir Plains"
+          "sourceField": "South El Anoir Plains",
+          "stats": [
+            "Luck +3"
+          ]
         },
         {
           "name": "Tiny Knight",
           "group": "Lv. 121 ~ 140",
           "level": "Lv. 121 ~ 140",
-          "sourceField": "South El Anoir Plains"
+          "sourceField": "South El Anoir Plains",
+          "stats": [
+            "Magic +4"
+          ]
         },
         {
           "name": "Bean Archer",
           "group": "Lv. 121 ~ 140",
           "level": "Lv. 121 ~ 140",
-          "sourceField": "South El Anoir Plains"
+          "sourceField": "South El Anoir Plains",
+          "stats": [
+            "Magic +4"
+          ]
         },
         {
           "name": "Egg Warrior",
           "group": "Lv. 121 ~ 140",
           "level": "Lv. 121 ~ 140",
-          "sourceField": "South El Anoir Plains"
+          "sourceField": "South El Anoir Plains",
+          "stats": [
+            "Strength +4"
+          ]
         },
         {
           "name": "Egg Sorcerer",
           "group": "Lv. 121 ~ 140",
           "level": "Lv. 121 ~ 140",
-          "sourceField": "South El Anoir Plains"
+          "sourceField": "South El Anoir Plains",
+          "stats": [
+            "Luck +4"
+          ]
         },
         {
           "name": "Egg Gunner",
           "group": "Lv. 121 ~ 140",
           "level": "Lv. 121 ~ 140",
-          "sourceField": "South El Anoir Plains"
+          "sourceField": "South El Anoir Plains",
+          "stats": [
+            "Magic +4"
+          ]
         }
       ],
-      "wiki_order": 46
+      "region": "Freios",
+      "continent": "Freios",
+      "wiki_order": 184
     },
     "Spooky Village": {
       "illustrations": [
         {
-          "name": "Night Goblin",
-          "group": "Lv. 21 ~ 40",
-          "level": "Lv. 21 ~ 40",
-          "sourceField": "Spooky Village"
-        },
-        {
           "name": "Miss Gaga",
           "group": "Lv. 21 ~ 40",
           "level": "Lv. 21 ~ 40",
-          "sourceField": "Spooky Village"
+          "sourceField": "Spooky Village",
+          "stats": [
+            "Strength +2"
+          ]
         },
         {
-          "name": "Undertaker",
-          "group": "Lv. 61 ~ 80",
-          "level": "Lv. 61 ~ 80",
-          "sourceField": "Spooky Village"
+          "name": "Night Goblin",
+          "group": "Lv. 21 ~ 40",
+          "level": "Lv. 21 ~ 40",
+          "sourceField": "Spooky Village",
+          "stats": [
+            "Luck +1"
+          ]
         },
         {
           "name": "Wisp",
           "group": "Lv. 101 ~ 120",
           "level": "Lv. 101 ~ 120",
-          "sourceField": "Spooky Village"
+          "sourceField": "Spooky Village",
+          "stats": [
+            "Stamina +3",
+            "Luck +3"
+          ]
         },
         {
           "name": "Animated Jar",
           "group": "Lv. 101 ~ 120",
           "level": "Lv. 101 ~ 120",
-          "sourceField": "Spooky Village"
+          "sourceField": "Spooky Village",
+          "stats": [
+            "Strength +3",
+            "Stamina +3"
+          ]
+        },
+        {
+          "name": "Night Goblin",
+          "group": "Lv. 101 ~ 120",
+          "level": "Lv. 101 ~ 120",
+          "sourceField": "Spooky Village",
+          "stats": [
+            "Strength +3",
+            "Luck +3"
+          ]
+        },
+        {
+          "name": "Miss Gaga",
+          "group": "Lv. 101 ~ 120",
+          "level": "Lv. 101 ~ 120",
+          "sourceField": "Spooky Village",
+          "stats": [
+            "Strength +7"
+          ]
+        },
+        {
+          "name": "Undertaker",
+          "group": "Lv. 101 ~ 120",
+          "level": "Lv. 101 ~ 120",
+          "sourceField": "Spooky Village",
+          "stats": [
+            "Basic Stats +40"
+          ]
         }
       ],
-      "wiki_order": 15
+      "region": "Jiendia",
+      "continent": "Jiendia",
+      "wiki_order": 42
     },
     "Star Dwarf Warehouse": {
       "illustrations": [
@@ -3034,22 +4558,33 @@ window.LT_FIELD_DATA = {
           "name": "Star Dwarf Scholar",
           "group": "Lv. 161 ~ 180",
           "level": "Lv. 161 ~ 180",
-          "sourceField": "Star Dwarf Warehouse"
+          "sourceField": "Star Dwarf Warehouse",
+          "stats": [
+            "Strength +5"
+          ]
         },
         {
           "name": "Star Dwarf Janitor",
           "group": "Lv. 161 ~ 180",
           "level": "Lv. 161 ~ 180",
-          "sourceField": "Star Dwarf Warehouse"
+          "sourceField": "Star Dwarf Warehouse",
+          "stats": [
+            "Magic +5"
+          ]
         },
         {
           "name": "Star Dwarf Collector",
           "group": "Lv. 161 ~ 180",
           "level": "Lv. 161 ~ 180",
-          "sourceField": "Star Dwarf Warehouse"
+          "sourceField": "Star Dwarf Warehouse",
+          "stats": [
+            "Luck +5"
+          ]
         }
       ],
-      "wiki_order": 58
+      "region": "Freios",
+      "continent": "Freios",
+      "wiki_order": 265
     },
     "Stardust Plains": {
       "illustrations": [
@@ -3057,40 +4592,60 @@ window.LT_FIELD_DATA = {
           "name": "Starkeeper",
           "group": "Lv. 161 ~ 180",
           "level": "Lv. 161 ~ 180",
-          "sourceField": "Stardust Plains"
+          "sourceField": "Stardust Plains",
+          "stats": [
+            "Luck +5"
+          ]
         },
         {
           "name": "Moon Elf Forest Guardian",
           "group": "Lv. 161 ~ 180",
           "level": "Lv. 161 ~ 180",
-          "sourceField": "Stardust Plains"
+          "sourceField": "Stardust Plains",
+          "stats": [
+            "Strength +5"
+          ]
         },
         {
           "name": "Moon Elf Yard Guardian",
           "group": "Lv. 161 ~ 180",
           "level": "Lv. 161 ~ 180",
-          "sourceField": "Stardust Plains"
+          "sourceField": "Stardust Plains",
+          "stats": [
+            "Magic +5"
+          ]
         },
         {
           "name": "Star Dwarf Mine Worker",
           "group": "Lv. 161 ~ 180",
           "level": "Lv. 161 ~ 180",
-          "sourceField": "Stardust Plains"
+          "sourceField": "Stardust Plains",
+          "stats": [
+            "Luck +5"
+          ]
         },
         {
           "name": "Star Dwarf Worker",
           "group": "Lv. 161 ~ 180",
           "level": "Lv. 161 ~ 180",
-          "sourceField": "Stardust Plains"
+          "sourceField": "Stardust Plains",
+          "stats": [
+            "Magic +5"
+          ]
         },
         {
           "name": "Star Dwarf Wizard",
           "group": "Lv. 161 ~ 180",
           "level": "Lv. 161 ~ 180",
-          "sourceField": "Stardust Plains"
+          "sourceField": "Stardust Plains",
+          "stats": [
+            "Strength +5"
+          ]
         }
       ],
-      "wiki_order": 65
+      "region": "Freios",
+      "continent": "Freios",
+      "wiki_order": 291
     },
     "Storm Watcher Ruins": {
       "illustrations": [
@@ -3098,98 +4653,140 @@ window.LT_FIELD_DATA = {
           "name": "Assault Battle Bee",
           "group": "Lv. 201 ~ 220",
           "level": "Lv. 201 ~ 220",
-          "sourceField": "Storm Watcher Ruins"
+          "sourceField": "Storm Watcher Ruins",
+          "stats": [
+            "Stamina +6"
+          ]
         },
         {
           "name": "Queen Escort Bee",
           "group": "Lv. 201 ~ 220",
           "level": "Lv. 201 ~ 220",
-          "sourceField": "Storm Watcher Ruins"
+          "sourceField": "Storm Watcher Ruins",
+          "stats": [
+            "Magic +6"
+          ]
         },
         {
           "name": "Reserve Battle Bee",
           "group": "Lv. 201 ~ 220",
           "level": "Lv. 201 ~ 220",
-          "sourceField": "Storm Watcher Ruins"
+          "sourceField": "Storm Watcher Ruins",
+          "stats": [
+            "Luck +6"
+          ]
         },
         {
           "name": "Urethane",
           "group": "Lv. 201 ~ 220",
           "level": "Lv. 201 ~ 220",
-          "sourceField": "Storm Watcher Ruins"
+          "sourceField": "Storm Watcher Ruins",
+          "stats": [
+            "Strength +6"
+          ]
         },
         {
           "name": "Urethane Warrior",
           "group": "Lv. 201 ~ 220",
           "level": "Lv. 201 ~ 220",
-          "sourceField": "Storm Watcher Ruins"
+          "sourceField": "Storm Watcher Ruins",
+          "stats": [
+            "Stamina +6"
+          ]
         },
         {
           "name": "Urethane Rabbit",
           "group": "Lv. 201 ~ 220",
           "level": "Lv. 201 ~ 220",
-          "sourceField": "Storm Watcher Ruins"
+          "sourceField": "Storm Watcher Ruins",
+          "stats": [
+            "Magic +6"
+          ]
         },
         {
           "name": "Cold Joy Glirus",
           "group": "Lv. 201 ~ 220",
           "level": "Lv. 201 ~ 220",
-          "sourceField": "Storm Watcher Ruins"
+          "sourceField": "Storm Watcher Ruins",
+          "stats": [
+            "Magic +6"
+          ]
         },
         {
           "name": "Sad Glirus",
           "group": "Lv. 201 ~ 220",
           "level": "Lv. 201 ~ 220",
-          "sourceField": "Storm Watcher Ruins"
+          "sourceField": "Storm Watcher Ruins",
+          "stats": [
+            "Luck +6"
+          ]
         },
         {
           "name": "Angry Glirus",
           "group": "Lv. 201 ~ 220",
           "level": "Lv. 201 ~ 220",
-          "sourceField": "Storm Watcher Ruins"
-        }
-      ],
-      "wiki_order": 83
-    },
-    "Storm Watcher Ruins 3": {
-      "illustrations": [
+          "sourceField": "Storm Watcher Ruins",
+          "stats": [
+            "Strength +6"
+          ]
+        },
         {
           "name": "Mutant Living Sword",
-          "group": "",
+          "group": "Mutant Monster",
           "level": "",
-          "sourceField": "Storm Watcher Ruins 3"
+          "sourceField": "Storm Watcher Ruins",
+          "stats": [
+            "Maximum HP +300",
+            "Critical Damage +3"
+          ]
         }
       ],
-      "wiki_order": 2
+      "region": "Freios",
+      "continent": "Freios",
+      "wiki_order": 446
     },
-    "Sunsent Plains": {
+    "Sunset Plains": {
       "illustrations": [
         {
           "name": "Hungry Gnoll",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "Sunsent Plains"
+          "sourceField": "Sunset Plains",
+          "stats": [
+            "Strength +5"
+          ]
         },
         {
           "name": "Tough Gnoll",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "Sunsent Plains"
+          "sourceField": "Sunset Plains",
+          "stats": [
+            "Stamina +10"
+          ]
         },
         {
           "name": "Cyber Carbuncle",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "Sunsent Plains"
+          "sourceField": "Sunset Plains",
+          "stats": [
+            "Luck +10"
+          ]
         },
         {
           "name": "Kingless Knight",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "Sunsent Plains"
+          "sourceField": "Sunset Plains",
+          "stats": [
+            "Magic +10"
+          ]
         }
       ],
-      "wiki_order": 79
+      "region": "Freios",
+      "continent": "Freios",
+      "wiki_order": 398
     },
     "Temple Courtyard": {
       "illustrations": [
@@ -3197,28 +4794,44 @@ window.LT_FIELD_DATA = {
           "name": "Imp Scout",
           "group": "Lv. 221 ~ 240",
           "level": "Lv. 221 ~ 240",
-          "sourceField": "Temple Courtyard"
+          "sourceField": "Temple Courtyard",
+          "stats": [
+            "Strength +6",
+            "Magic +6"
+          ]
         },
         {
           "name": "Imp Tracker",
           "group": "Lv. 221 ~ 240",
           "level": "Lv. 221 ~ 240",
-          "sourceField": "Temple Courtyard"
+          "sourceField": "Temple Courtyard",
+          "stats": [
+            "Stamina +6",
+            "Luck +6"
+          ]
         },
         {
           "name": "Green Swamp Hunter",
           "group": "Lv. 221 ~ 240",
           "level": "Lv. 221 ~ 240",
-          "sourceField": "Temple Courtyard"
+          "sourceField": "Temple Courtyard",
+          "stats": [
+            "Basic Stats +4"
+          ]
         },
         {
           "name": "Green Swamp Raider",
           "group": "Lv. 221 ~ 240",
           "level": "Lv. 221 ~ 240",
-          "sourceField": "Temple Courtyard"
+          "sourceField": "Temple Courtyard",
+          "stats": [
+            "Basic Stats +4"
+          ]
         }
       ],
-      "wiki_order": 90
+      "region": "Freios",
+      "continent": "Freios",
+      "wiki_order": 581
     },
     "Temple Interior": {
       "illustrations": [
@@ -3226,34 +4839,54 @@ window.LT_FIELD_DATA = {
           "name": "Succubus Sorcerer",
           "group": "Lv. 221 ~ 240",
           "level": "Lv. 221 ~ 240",
-          "sourceField": "Temple Interior"
+          "sourceField": "Temple Interior",
+          "stats": [
+            "Dual Static Damage +5"
+          ]
         },
         {
           "name": "Succubus Magian",
           "group": "Lv. 221 ~ 240",
           "level": "Lv. 221 ~ 240",
-          "sourceField": "Temple Interior"
+          "sourceField": "Temple Interior",
+          "stats": [
+            "Dual Static Damage +5"
+          ]
         },
         {
           "name": "Butterfly Rider Scout",
           "group": "Lv. 221 ~ 240",
           "level": "Lv. 221 ~ 240",
-          "sourceField": "Temple Interior"
+          "sourceField": "Temple Interior",
+          "stats": [
+            "Maximum HP +30",
+            "Basic Stats +1"
+          ]
         },
         {
           "name": "Elite Satyr Spearman",
           "group": "Lv. 221 ~ 240",
           "level": "Lv. 221 ~ 240",
-          "sourceField": "Temple Interior"
+          "sourceField": "Temple Interior",
+          "stats": [
+            "Maximum HP +30",
+            "Basic Stats +1"
+          ]
         },
         {
           "name": "Elite Satyr Fighter",
           "group": "Lv. 221 ~ 240",
           "level": "Lv. 221 ~ 240",
-          "sourceField": "Temple Interior"
+          "sourceField": "Temple Interior",
+          "stats": [
+            "Weapon Dual Attack +1",
+            "Elemental Intensity +1"
+          ]
         }
       ],
-      "wiki_order": 91
+      "region": "Freios",
+      "continent": "Freios",
+      "wiki_order": 585
     },
     "Temple of Pluton": {
       "illustrations": [
@@ -3261,33 +4894,50 @@ window.LT_FIELD_DATA = {
           "name": "Boglee",
           "group": "Lv. 1 ~ 20",
           "level": "Lv. 1 ~ 20",
-          "sourceField": "Temple of Pluton"
+          "sourceField": "Temple of Pluton",
+          "stats": [
+            "Stamina +1"
+          ]
         },
         {
           "name": "Bogle",
           "group": "Lv. 1 ~ 20",
           "level": "Lv. 1 ~ 20",
-          "sourceField": "Temple of Pluton"
+          "sourceField": "Temple of Pluton",
+          "stats": [
+            "Luck +1"
+          ]
         },
         {
           "name": "Gelatin Cube",
           "group": "Lv. 1 ~ 20",
           "level": "Lv. 1 ~ 20",
-          "sourceField": "Temple of Pluton"
+          "sourceField": "Temple of Pluton",
+          "stats": [
+            "Magic +1"
+          ]
         },
         {
           "name": "Goblin",
           "group": "Lv. 1 ~ 20",
           "level": "Lv. 1 ~ 20",
-          "sourceField": "Temple of Pluton"
+          "sourceField": "Temple of Pluton",
+          "stats": [
+            "Luck +1"
+          ]
         },
         {
           "name": "King Goblin",
           "group": "Lv. 1 ~ 20",
           "level": "Lv. 1 ~ 20",
-          "sourceField": "Temple of Pluton"
+          "sourceField": "Temple of Pluton",
+          "stats": [
+            "Stamina +1"
+          ]
         }
       ],
+      "region": "Jiendia",
+      "continent": "Jiendia",
       "wiki_order": 7
     },
     "The Tallest Tree": {
@@ -3296,34 +4946,52 @@ window.LT_FIELD_DATA = {
           "name": "Mantis",
           "group": "Lv. 81 ~ 100",
           "level": "Lv. 81 ~ 100",
-          "sourceField": "The Tallest Tree"
+          "sourceField": "The Tallest Tree",
+          "stats": [
+            "Magic +2"
+          ]
         },
         {
           "name": "Spear Honey Bee",
           "group": "Lv. 81 ~ 100",
           "level": "Lv. 81 ~ 100",
-          "sourceField": "The Tallest Tree"
+          "sourceField": "The Tallest Tree",
+          "stats": [
+            "Magic +2"
+          ]
         },
         {
           "name": "Bow Honey Bee",
           "group": "Lv. 81 ~ 100",
           "level": "Lv. 81 ~ 100",
-          "sourceField": "The Tallest Tree"
+          "sourceField": "The Tallest Tree",
+          "stats": [
+            "Strength +2"
+          ]
         },
         {
           "name": "Warrior Bee",
           "group": "Lv. 81 ~ 100",
           "level": "Lv. 81 ~ 100",
-          "sourceField": "The Tallest Tree"
+          "sourceField": "The Tallest Tree",
+          "stats": [
+            "Luck +20",
+            "Stamina +20"
+          ]
         },
         {
           "name": "Queen Bee",
           "group": "Lv. 81 ~ 100",
           "level": "Lv. 81 ~ 100",
-          "sourceField": "The Tallest Tree"
+          "sourceField": "The Tallest Tree",
+          "stats": [
+            "Strength +2"
+          ]
         }
       ],
-      "wiki_order": 31
+      "region": "Jiendia",
+      "continent": "Jiendia",
+      "wiki_order": 121
     },
     "Tiger Temple": {
       "illustrations": [
@@ -3331,46 +4999,72 @@ window.LT_FIELD_DATA = {
           "name": "Red Max",
           "group": "Lv. 161 ~ 180",
           "level": "Lv. 161 ~ 180",
-          "sourceField": "Tiger Temple"
+          "sourceField": "Tiger Temple",
+          "stats": [
+            "Strength +8"
+          ]
         },
         {
           "name": "Blue Max",
           "group": "Lv. 161 ~ 180",
           "level": "Lv. 161 ~ 180",
-          "sourceField": "Tiger Temple"
+          "sourceField": "Tiger Temple",
+          "stats": [
+            "Stamina +8"
+          ]
         },
         {
           "name": "Elmira",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "Tiger Temple"
+          "sourceField": "Tiger Temple",
+          "stats": [
+            "Luck +8"
+          ]
         },
         {
           "name": "Elvira",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "Tiger Temple"
+          "sourceField": "Tiger Temple",
+          "stats": [
+            "Magic +8"
+          ]
         },
         {
           "name": "Tiger Master",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "Tiger Temple"
+          "sourceField": "Tiger Temple",
+          "stats": [
+            "Luck +8"
+          ]
         },
         {
           "name": "Tiger Destroyer",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "Tiger Temple"
+          "sourceField": "Tiger Temple",
+          "stats": [
+            "Strength +8",
+            "Stamina +8"
+          ]
         },
         {
           "name": "Hosun Lei-Lei",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "Tiger Temple"
+          "sourceField": "Tiger Temple",
+          "stats": [
+            "Stamina +24",
+            "Stamina +40",
+            "Physical Static Damage +5"
+          ]
         }
       ],
-      "wiki_order": 41
+      "region": "Jiendia",
+      "continent": "Jiendia",
+      "wiki_order": 275
     },
     "Toad Hill": {
       "illustrations": [
@@ -3378,28 +5072,42 @@ window.LT_FIELD_DATA = {
           "name": "Granny Root",
           "group": "Lv. 101 ~ 120",
           "level": "Lv. 101 ~ 120",
-          "sourceField": "Toad Hill"
+          "sourceField": "Toad Hill",
+          "stats": [
+            "Magic +3"
+          ]
         },
         {
           "name": "Mongdali",
           "group": "Lv. 101 ~ 120",
           "level": "Lv. 101 ~ 120",
-          "sourceField": "Toad Hill"
+          "sourceField": "Toad Hill",
+          "stats": [
+            "Strength +3"
+          ]
         },
         {
           "name": "Wild Street Cat",
           "group": "Lv. 101 ~ 120",
           "level": "Lv. 101 ~ 120",
-          "sourceField": "Toad Hill"
+          "sourceField": "Toad Hill",
+          "stats": [
+            "Luck +3"
+          ]
         },
         {
           "name": "Starfish",
           "group": "Lv. 101 ~ 120",
           "level": "Lv. 101 ~ 120",
-          "sourceField": "Toad Hill"
+          "sourceField": "Toad Hill",
+          "stats": [
+            "Stamina +3"
+          ]
         }
       ],
-      "wiki_order": 37
+      "region": "Jiendia",
+      "continent": "Jiendia",
+      "wiki_order": 162
     },
     "Toad Seashore": {
       "illustrations": [
@@ -3407,10 +5115,15 @@ window.LT_FIELD_DATA = {
           "name": "Karkinos",
           "group": "Lv. 101 ~ 120",
           "level": "Lv. 101 ~ 120",
-          "sourceField": "Toad Seashore"
+          "sourceField": "Toad Seashore",
+          "stats": [
+            "Strength +1"
+          ]
         }
       ],
-      "wiki_order": 35
+      "region": "Jiendia",
+      "continent": "Jiendia",
+      "wiki_order": 146
     },
     "Treasure Beach": {
       "illustrations": [
@@ -3418,34 +5131,55 @@ window.LT_FIELD_DATA = {
           "name": "Enraged Naga",
           "group": "Lv. 221 ~ 240",
           "level": "Lv. 221 ~ 240",
-          "sourceField": "Treasure Beach"
+          "sourceField": "Treasure Beach",
+          "stats": [
+            "Strength +6",
+            "Magic +6"
+          ]
         },
         {
           "name": "Green Dragon Turtle",
           "group": "Lv. 221 ~ 240",
           "level": "Lv. 221 ~ 240",
-          "sourceField": "Treasure Beach"
+          "sourceField": "Treasure Beach",
+          "stats": [
+            "Stamina +6",
+            "Luck +6"
+          ]
         },
         {
           "name": "Pink Dragon Turtle",
           "group": "Lv. 221 ~ 240",
           "level": "Lv. 221 ~ 240",
-          "sourceField": "Treasure Beach"
+          "sourceField": "Treasure Beach",
+          "stats": [
+            "Basic Stats +4"
+          ]
         },
         {
           "name": "Merman Soldier",
           "group": "Lv. 221 ~ 240",
           "level": "Lv. 221 ~ 240",
-          "sourceField": "Treasure Beach"
+          "sourceField": "Treasure Beach",
+          "stats": [
+            "Maximum HP +50",
+            "Strength +3"
+          ]
         },
         {
           "name": "Merman Spearman",
           "group": "Lv. 221 ~ 240",
           "level": "Lv. 221 ~ 240",
-          "sourceField": "Treasure Beach"
+          "sourceField": "Treasure Beach",
+          "stats": [
+            "Maximum HP +50",
+            "Magic +3"
+          ]
         }
       ],
-      "wiki_order": 94
+      "region": "Freios",
+      "continent": "Freios",
+      "wiki_order": 621
     },
     "Twilight Cornfield": {
       "illustrations": [
@@ -3453,34 +5187,51 @@ window.LT_FIELD_DATA = {
           "name": "Yong Gyoung Soldier",
           "group": "Lv. 201 ~ 220",
           "level": "Lv. 201 ~ 220",
-          "sourceField": "Twilight Cornfield"
+          "sourceField": "Twilight Cornfield",
+          "stats": [
+            "Strength +6"
+          ]
         },
         {
           "name": "Yong Gyoung Archer",
           "group": "Lv. 201 ~ 220",
           "level": "Lv. 201 ~ 220",
-          "sourceField": "Twilight Cornfield"
+          "sourceField": "Twilight Cornfield",
+          "stats": [
+            "Stamina +6"
+          ]
         },
         {
           "name": "Elite Soldier",
           "group": "Lv. 201 ~ 220",
           "level": "Lv. 201 ~ 220",
-          "sourceField": "Twilight Cornfield"
+          "sourceField": "Twilight Cornfield",
+          "stats": [
+            "Magic +6"
+          ]
         },
         {
           "name": "Elite Archer",
           "group": "Lv. 201 ~ 220",
           "level": "Lv. 201 ~ 220",
-          "sourceField": "Twilight Cornfield"
+          "sourceField": "Twilight Cornfield",
+          "stats": [
+            "Luck +6"
+          ]
         },
         {
           "name": "Beast Master",
           "group": "Lv. 201 ~ 220",
           "level": "Lv. 201 ~ 220",
-          "sourceField": "Twilight Cornfield"
+          "sourceField": "Twilight Cornfield",
+          "stats": [
+            "Basic Stats +6"
+          ]
         }
       ],
-      "wiki_order": 84
+      "region": "Jiendia",
+      "continent": "Jiendia",
+      "wiki_order": 464
     },
     "Undercity Construction": {
       "illustrations": [
@@ -3488,40 +5239,60 @@ window.LT_FIELD_DATA = {
           "name": "Graveyard Shaz",
           "group": "Lv. 241 ~ 260",
           "level": "Lv. 241 ~ 260",
-          "sourceField": "Undercity Construction"
+          "sourceField": "Undercity Construction",
+          "stats": [
+            "Magic +13"
+          ]
         },
         {
-          "name": "Gargoyle (Undercity Construction)",
+          "name": "Gargoyle",
           "group": "Lv. 241 ~ 260",
           "level": "Lv. 241 ~ 260",
-          "sourceField": "Undercity Construction"
+          "sourceField": "Undercity Construction",
+          "stats": [
+            "Luck +13"
+          ]
         },
         {
           "name": "Priring Masked Thief",
           "group": "Lv. 241 ~ 260",
           "level": "Lv. 241 ~ 260",
-          "sourceField": "Undercity Construction"
+          "sourceField": "Undercity Construction",
+          "stats": [
+            "Strength +13"
+          ]
         },
         {
           "name": "Tartaros Golem",
           "group": "Lv. 241 ~ 260",
           "level": "Lv. 241 ~ 260",
-          "sourceField": "Undercity Construction"
+          "sourceField": "Undercity Construction",
+          "stats": [
+            "Stamina +13"
+          ]
         },
         {
           "name": "Purple Puppet",
           "group": "Lv. 241 ~ 260",
           "level": "Lv. 241 ~ 260",
-          "sourceField": "Undercity Construction"
+          "sourceField": "Undercity Construction",
+          "stats": [
+            "Strength +13"
+          ]
         },
         {
           "name": "Mischievous Shynic Phantom",
           "group": "Lv. 241 ~ 260",
           "level": "Lv. 241 ~ 260",
-          "sourceField": "Undercity Construction"
+          "sourceField": "Undercity Construction",
+          "stats": [
+            "Elemental Resistance +20"
+          ]
         }
       ],
-      "wiki_order": 101
+      "region": "Eastland",
+      "continent": "Eastland",
+      "wiki_order": 801
     },
     "Underworld Canal": {
       "illustrations": [
@@ -3529,22 +5300,33 @@ window.LT_FIELD_DATA = {
           "name": "Zombie Privaring",
           "group": "Lv. 121 ~ 140",
           "level": "Lv. 121 ~ 140",
-          "sourceField": "Underworld Canal"
+          "sourceField": "Underworld Canal",
+          "stats": [
+            "Luck +1"
+          ]
         },
         {
           "name": "Underworld Bat",
           "group": "Lv. 121 ~ 140",
           "level": "Lv. 121 ~ 140",
-          "sourceField": "Underworld Canal"
+          "sourceField": "Underworld Canal",
+          "stats": [
+            "Stamina +1"
+          ]
         },
         {
           "name": "Demon Goblin",
           "group": "Lv. 121 ~ 140",
           "level": "Lv. 121 ~ 140",
-          "sourceField": "Underworld Canal"
+          "sourceField": "Underworld Canal",
+          "stats": [
+            "Luck +1"
+          ]
         }
       ],
-      "wiki_order": 44
+      "region": "Jiendia",
+      "continent": "Jiendia",
+      "wiki_order": 177
     },
     "Underworld Cave": {
       "illustrations": [
@@ -3552,43 +5334,34 @@ window.LT_FIELD_DATA = {
           "name": "Poison Beetle G",
           "group": "Lv. 1 ~ 20",
           "level": "Lv. 1 ~ 20",
-          "sourceField": "Underworld Cave"
+          "sourceField": "Underworld Cave",
+          "stats": [
+            "Strength +1"
+          ]
         },
         {
           "name": "Borocle",
           "group": "Lv. 1 ~ 20",
           "level": "Lv. 1 ~ 20",
-          "sourceField": "Underworld Cave"
+          "sourceField": "Underworld Cave",
+          "stats": [
+            "Stamina +10",
+            "Magic +10"
+          ]
         },
         {
           "name": "Bat",
           "group": "Lv. 21 ~ 40",
           "level": "Lv. 21 ~ 40",
-          "sourceField": "Underworld Cave"
+          "sourceField": "Underworld Cave",
+          "stats": [
+            "Strength +1"
+          ]
         }
       ],
-      "wiki_order": 8
-    },
-    "Vanaheimr": {
-      "illustrations": [],
-      "wiki_order": 1000000000
-    },
-    "Vanaheimr - Wailing Coast": {
-      "illustrations": [
-        {
-          "name": "Fragment of the Devil King",
-          "group": "Lv. 161 ~ 180",
-          "level": "Lv. 161 ~ 180",
-          "sourceField": "Vanaheimr - Wailing Coast"
-        },
-        {
-          "name": "Broken Soul",
-          "group": "Lv. 161 ~ 180",
-          "level": "Lv. 161 ~ 180",
-          "sourceField": "Vanaheimr - Wailing Coast"
-        }
-      ],
-      "wiki_order": 66
+      "region": "Jiendia",
+      "continent": "Jiendia",
+      "wiki_order": 11
     },
     "Vayuna Canyon": {
       "illustrations": [
@@ -3596,28 +5369,46 @@ window.LT_FIELD_DATA = {
           "name": "Sylphin of the East",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Vayuna Canyon"
+          "sourceField": "Vayuna Canyon",
+          "stats": [
+            "Strength +5",
+            "Magic +5"
+          ]
         },
         {
           "name": "Sylphin of the West",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Vayuna Canyon"
+          "sourceField": "Vayuna Canyon",
+          "stats": [
+            "Strength +5",
+            "Magic +5"
+          ]
         },
         {
           "name": "Red Berserker",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Vayuna Canyon"
+          "sourceField": "Vayuna Canyon",
+          "stats": [
+            "Strength +5",
+            "Magic +5"
+          ]
         },
         {
           "name": "Shocked Agoste",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Vayuna Canyon"
+          "sourceField": "Vayuna Canyon",
+          "stats": [
+            "Strength +5",
+            "Magic +5"
+          ]
         }
       ],
-      "wiki_order": 120
+      "region": "Western Freios",
+      "continent": "Freios",
+      "wiki_order": 883
     },
     "Velfa Library": {
       "illustrations": [
@@ -3625,34 +5416,51 @@ window.LT_FIELD_DATA = {
           "name": "Hermitage",
           "group": "Lv. 161 ~ 180",
           "level": "Lv. 161 ~ 180",
-          "sourceField": "Velfa Library"
+          "sourceField": "Velfa Library",
+          "stats": [
+            "Stamina +5"
+          ]
         },
         {
           "name": "Rideword",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "Velfa Library"
+          "sourceField": "Velfa Library",
+          "stats": [
+            "Luck +5"
+          ]
         },
         {
           "name": "Bookworm",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "Velfa Library"
+          "sourceField": "Velfa Library",
+          "stats": [
+            "Magic +5"
+          ]
         },
         {
           "name": "Story Fairy",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "Velfa Library"
+          "sourceField": "Velfa Library",
+          "stats": [
+            "Strength +5"
+          ]
         },
         {
           "name": "Flying Armor",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "Velfa Library"
+          "sourceField": "Velfa Library",
+          "stats": [
+            "Stamina +5"
+          ]
         }
       ],
-      "wiki_order": 64
+      "region": "Freios",
+      "continent": "Freios",
+      "wiki_order": 289
     },
     "Vigrid": {
       "illustrations": [
@@ -3660,28 +5468,71 @@ window.LT_FIELD_DATA = {
           "name": "Shining Phanto Sinmara",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Vigrid"
+          "sourceField": "Vigrid",
+          "stats": [
+            "Strength +4",
+            "Magic +5"
+          ]
         },
         {
           "name": "Indignant Gullinkambi",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Vigrid"
+          "sourceField": "Vigrid",
+          "stats": [
+            "Strength +5",
+            "Magic +4"
+          ]
         },
         {
           "name": "Hungry Heidrun",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Vigrid"
+          "sourceField": "Vigrid",
+          "stats": [
+            "Strength +4",
+            "Magic +5"
+          ]
         },
         {
           "name": "Veteran Ganglati",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Vigrid"
+          "sourceField": "Vigrid",
+          "stats": [
+            "Strength +5",
+            "Magic +4"
+          ]
         }
       ],
-      "wiki_order": 118
+      "region": "Western Freios",
+      "continent": "Freios",
+      "wiki_order": 875
+    },
+    "Wailing Coast": {
+      "illustrations": [
+        {
+          "name": "Fragment of the Devil King",
+          "group": "Lv. 161 ~ 180",
+          "level": "Lv. 161 ~ 180",
+          "sourceField": "Wailing Coast",
+          "stats": [
+            "Basic Stats +3"
+          ]
+        },
+        {
+          "name": "Broken Soul",
+          "group": "Lv. 161 ~ 180",
+          "level": "Lv. 161 ~ 180",
+          "sourceField": "Wailing Coast",
+          "stats": [
+            "Basic Stats +3"
+          ]
+        }
+      ],
+      "region": "Freios",
+      "continent": "Freios",
+      "wiki_order": 299
     },
     "Waterlily Forest": {
       "illustrations": [
@@ -3689,28 +5540,42 @@ window.LT_FIELD_DATA = {
           "name": "Secret Forest Summoner",
           "group": "Lv. 241 ~ 260",
           "level": "Lv. 241 ~ 260",
-          "sourceField": "Waterlily Forest"
+          "sourceField": "Waterlily Forest",
+          "stats": [
+            "Strength +12"
+          ]
         },
         {
           "name": "Screaming Face of Death",
           "group": "Lv. 241 ~ 260",
           "level": "Lv. 241 ~ 260",
-          "sourceField": "Waterlily Forest"
+          "sourceField": "Waterlily Forest",
+          "stats": [
+            "Magic +12"
+          ]
         },
         {
           "name": "Flame Hell Cowl",
           "group": "Lv. 241 ~ 260",
           "level": "Lv. 241 ~ 260",
-          "sourceField": "Waterlily Forest"
+          "sourceField": "Waterlily Forest",
+          "stats": [
+            "Stamina +12"
+          ]
         },
         {
           "name": "Dragon Lance Noblesse",
           "group": "Lv. 241 ~ 260",
           "level": "Lv. 241 ~ 260",
-          "sourceField": "Waterlily Forest"
+          "sourceField": "Waterlily Forest",
+          "stats": [
+            "Luck +12"
+          ]
         }
       ],
-      "wiki_order": 97
+      "region": "Eastland",
+      "continent": "Eastland",
+      "wiki_order": 721
     },
     "Webfoot Octopus Temple": {
       "illustrations": [
@@ -3718,69 +5583,95 @@ window.LT_FIELD_DATA = {
           "name": "Hamster Slime",
           "group": "Lv. 121 ~ 140",
           "level": "Lv. 121 ~ 140",
-          "sourceField": "Webfoot Octopus Temple"
+          "sourceField": "Webfoot Octopus Temple",
+          "stats": [
+            "Luck +4"
+          ]
         },
         {
           "name": "Conch Shell Octopus",
           "group": "Lv. 121 ~ 140",
           "level": "Lv. 121 ~ 140",
-          "sourceField": "Webfoot Octopus Temple"
+          "sourceField": "Webfoot Octopus Temple",
+          "stats": [
+            "Stamina +4"
+          ]
         },
         {
           "name": "Masked Octopus",
           "group": "Lv. 121 ~ 140",
           "level": "Lv. 121 ~ 140",
-          "sourceField": "Webfoot Octopus Temple"
+          "sourceField": "Webfoot Octopus Temple",
+          "stats": [
+            "Luck +4"
+          ]
         },
         {
           "name": "Footprint Cat",
           "group": "Lv. 121 ~ 140",
           "level": "Lv. 121 ~ 140",
-          "sourceField": "Webfoot Octopus Temple"
+          "sourceField": "Webfoot Octopus Temple",
+          "stats": []
         },
         {
           "name": "Sunny",
           "group": "Lv. 121 ~ 140",
           "level": "Lv. 121 ~ 140",
-          "sourceField": "Webfoot Octopus Temple"
+          "sourceField": "Webfoot Octopus Temple",
+          "stats": [
+            "Luck +4"
+          ]
         },
         {
           "name": "Gangster Cat",
           "group": "Lv. 121 ~ 140",
           "level": "Lv. 121 ~ 140",
-          "sourceField": "Webfoot Octopus Temple"
+          "sourceField": "Webfoot Octopus Temple",
+          "stats": [
+            "Stamina +4"
+          ]
         },
         {
           "name": "Pirate Cat",
           "group": "Lv. 121 ~ 140",
           "level": "Lv. 121 ~ 140",
-          "sourceField": "Webfoot Octopus Temple"
+          "sourceField": "Webfoot Octopus Temple",
+          "stats": [
+            "Stamina +4"
+          ]
         },
         {
           "name": "Octopus of Freedom",
           "group": "Lv. 141 ~ 160",
           "level": "Lv. 141 ~ 160",
-          "sourceField": "Webfoot Octopus Temple"
+          "sourceField": "Webfoot Octopus Temple",
+          "stats": [
+            "Luck +4"
+          ]
         },
         {
           "name": "Soldier Octopus",
           "group": "Lv. 141 ~ 160",
           "level": "Lv. 141 ~ 160",
-          "sourceField": "Webfoot Octopus Temple"
-        }
-      ],
-      "wiki_order": 48
-    },
-    "Webfoot Octopus Temple 3": {
-      "illustrations": [
+          "sourceField": "Webfoot Octopus Temple",
+          "stats": [
+            "Magic +4"
+          ]
+        },
         {
-          "name": "Mutant Webfoot",
-          "group": "",
+          "name": "Mutant Webfoot Octopus Soldier",
+          "group": "Mutant Monster",
           "level": "",
-          "sourceField": "Webfoot Octopus Temple 3"
+          "sourceField": "Webfoot Octopus Temple",
+          "stats": [
+            "Maximum HP +200",
+            "Critical Damage +1"
+          ]
         }
       ],
-      "wiki_order": 0
+      "region": "Jiendia",
+      "continent": "Jiendia",
+      "wiki_order": 200
     },
     "West El Anoir Plains": {
       "illustrations": [
@@ -3788,52 +5679,78 @@ window.LT_FIELD_DATA = {
           "name": "Kobold Squire",
           "group": "Lv. 121 ~ 140",
           "level": "Lv. 121 ~ 140",
-          "sourceField": "West El Anoir Plains"
+          "sourceField": "West El Anoir Plains",
+          "stats": [
+            "Magic +4"
+          ]
         },
         {
           "name": "Wild Kobold Squire",
           "group": "Lv. 121 ~ 140",
           "level": "Lv. 121 ~ 140",
-          "sourceField": "West El Anoir Plains"
+          "sourceField": "West El Anoir Plains",
+          "stats": [
+            "Luck +4"
+          ]
         },
         {
           "name": "Wild Kobold Guard",
           "group": "Lv. 121 ~ 140",
           "level": "Lv. 121 ~ 140",
-          "sourceField": "West El Anoir Plains"
+          "sourceField": "West El Anoir Plains",
+          "stats": [
+            "Strength +4"
+          ]
         },
         {
           "name": "Kobold Guard",
           "group": "Lv. 121 ~ 140",
           "level": "Lv. 121 ~ 140",
-          "sourceField": "West El Anoir Plains"
+          "sourceField": "West El Anoir Plains",
+          "stats": [
+            "Luck +4"
+          ]
         },
         {
           "name": "Kobold Training Leader",
           "group": "Lv. 121 ~ 140",
           "level": "Lv. 121 ~ 140",
-          "sourceField": "West El Anoir Plains"
+          "sourceField": "West El Anoir Plains",
+          "stats": [
+            "Luck +4"
+          ]
         },
         {
           "name": "Wild Kobold Training Leader",
           "group": "Lv. 121 ~ 140",
           "level": "Lv. 121 ~ 140",
-          "sourceField": "West El Anoir Plains"
+          "sourceField": "West El Anoir Plains",
+          "stats": [
+            "Strength +4"
+          ]
         },
         {
           "name": "Wild Kobold Musketeer",
           "group": "Lv. 121 ~ 140",
           "level": "Lv. 121 ~ 140",
-          "sourceField": "West El Anoir Plains"
+          "sourceField": "West El Anoir Plains",
+          "stats": [
+            "Stamina +4"
+          ]
         },
         {
           "name": "Kobold Gunner",
           "group": "Lv. 121 ~ 140",
           "level": "Lv. 121 ~ 140",
-          "sourceField": "West El Anoir Plains"
+          "sourceField": "West El Anoir Plains",
+          "stats": [
+            "Luck +4"
+          ]
         }
       ],
-      "wiki_order": 49
+      "region": "Freios",
+      "continent": "Freios",
+      "wiki_order": 203
     },
     "Whispering Hill": {
       "illustrations": [
@@ -3841,74 +5758,104 @@ window.LT_FIELD_DATA = {
           "name": "Ruby Strange Bird",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Whispering Hill"
+          "sourceField": "Whispering Hill",
+          "stats": [
+            "Dual Static Damage +16"
+          ]
         },
         {
           "name": "White Rock Troll",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Whispering Hill"
+          "sourceField": "Whispering Hill",
+          "stats": [
+            "Dual Static Damage +16"
+          ]
         },
         {
           "name": "Debesys Rock Spider",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Whispering Hill"
+          "sourceField": "Whispering Hill",
+          "stats": [
+            "Dual Static Damage +16"
+          ]
         }
       ],
-      "wiki_order": 126
+      "region": "Western Freios",
+      "continent": "Freios",
+      "wiki_order": 903
     },
-    "White Chapel": {
+    "White Chapel / White Chapel Alley": {
       "illustrations": [
         {
           "name": "Creeper",
           "group": "Lv. 161 ~ 180",
           "level": "Lv. 161 ~ 180",
-          "sourceField": "White Chapel"
+          "sourceField": "White Chapel / White Chapel Alley",
+          "stats": [
+            "Item Drop Rate+1",
+            "Physical Back Attack Damage +1"
+          ]
         },
         {
           "name": "Operster",
           "group": "Lv. 161 ~ 180",
           "level": "Lv. 161 ~ 180",
-          "sourceField": "White Chapel"
+          "sourceField": "White Chapel / White Chapel Alley",
+          "stats": [
+            "Strength +5"
+          ]
         },
         {
           "name": "Erazer",
           "group": "Lv. 161 ~ 180",
           "level": "Lv. 161 ~ 180",
-          "sourceField": "White Chapel"
-        }
-      ],
-      "wiki_order": 61
-    },
-    "White Chapel Alley": {
-      "illustrations": [
+          "sourceField": "White Chapel / White Chapel Alley",
+          "stats": [
+            "Stamina +5"
+          ]
+        },
         {
           "name": "Fallen Star",
           "group": "Lv. 161 ~ 180",
           "level": "Lv. 161 ~ 180",
-          "sourceField": "White Chapel Alley"
+          "sourceField": "White Chapel / White Chapel Alley",
+          "stats": [
+            "Strength +5"
+          ]
         },
         {
           "name": "Shadow Thief",
           "group": "Lv. 161 ~ 180",
           "level": "Lv. 161 ~ 180",
-          "sourceField": "White Chapel Alley"
+          "sourceField": "White Chapel / White Chapel Alley",
+          "stats": [
+            "Stamina +5"
+          ]
         },
         {
           "name": "Victoria",
           "group": "Lv. 161 ~ 180",
           "level": "Lv. 161 ~ 180",
-          "sourceField": "White Chapel Alley"
+          "sourceField": "White Chapel / White Chapel Alley",
+          "stats": [
+            "Magic +5"
+          ]
         },
         {
           "name": "Little Blade Girl",
           "group": "Lv. 161 ~ 180",
           "level": "Lv. 161 ~ 180",
-          "sourceField": "White Chapel Alley"
+          "sourceField": "White Chapel / White Chapel Alley",
+          "stats": [
+            "Luck +5"
+          ]
         }
       ],
-      "wiki_order": 62
+      "region": "Jiendia",
+      "continent": "Jiendia",
+      "wiki_order": 271
     },
     "White Cole Canyon": {
       "illustrations": [
@@ -3916,34 +5863,95 @@ window.LT_FIELD_DATA = {
           "name": "Grugger Charger",
           "group": "Lv. 221 ~ 240",
           "level": "Lv. 221 ~ 240",
-          "sourceField": "White Cole Canyon"
+          "sourceField": "White Cole Canyon",
+          "stats": [
+            "Strength +12"
+          ]
         },
         {
           "name": "Karka Assassin",
           "group": "Lv. 241 ~ 260",
           "level": "Lv. 241 ~ 260",
-          "sourceField": "White Cole Canyon"
+          "sourceField": "White Cole Canyon",
+          "stats": [
+            "Magic +12"
+          ]
         },
         {
           "name": "Snowy Mountain Liora",
           "group": "Lv. 241 ~ 260",
           "level": "Lv. 241 ~ 260",
-          "sourceField": "White Cole Canyon"
+          "sourceField": "White Cole Canyon",
+          "stats": [
+            "Stamina +12"
+          ]
         },
         {
           "name": "Wild Owlbear",
           "group": "Lv. 241 ~ 260",
           "level": "Lv. 241 ~ 260",
-          "sourceField": "White Cole Canyon"
+          "sourceField": "White Cole Canyon",
+          "stats": [
+            "Luck +12"
+          ]
         },
         {
           "name": "Destructive Ettin",
           "group": "Lv. 241 ~ 260",
           "level": "Lv. 241 ~ 260",
-          "sourceField": "White Cole Canyon"
+          "sourceField": "White Cole Canyon",
+          "stats": [
+            "Attack +1",
+            "Elemental Intensity +1"
+          ]
         }
       ],
-      "wiki_order": 95
+      "region": "Eastland",
+      "continent": "Eastland",
+      "wiki_order": 631
+    },
+    "Xenadia Aqua Garden": {
+      "illustrations": [
+        {
+          "name": "Lime Dragon",
+          "group": "Lv. 81 ~ 100",
+          "level": "Lv. 81 ~ 100",
+          "sourceField": "Xenadia Aqua Garden",
+          "stats": [
+            "Strength +2"
+          ]
+        },
+        {
+          "name": "Baby Earth Dragon",
+          "group": "Lv. 81 ~ 100",
+          "level": "Lv. 81 ~ 100",
+          "sourceField": "Xenadia Aqua Garden",
+          "stats": [
+            "Stamina +2"
+          ]
+        },
+        {
+          "name": "Baby Wind Dragon",
+          "group": "Lv. 81 ~ 100",
+          "level": "Lv. 81 ~ 100",
+          "sourceField": "Xenadia Aqua Garden",
+          "stats": [
+            "Magic +2"
+          ]
+        },
+        {
+          "name": "Baby Water Dragon",
+          "group": "Lv. 81 ~ 100",
+          "level": "Lv. 81 ~ 100",
+          "sourceField": "Xenadia Aqua Garden",
+          "stats": [
+            "Luck +2"
+          ]
+        }
+      ],
+      "region": "Jiendia",
+      "continent": "Jiendia",
+      "wiki_order": 110
     },
     "Xenadia Earth Garden Central Area": {
       "illustrations": [
@@ -3951,27 +5959,40 @@ window.LT_FIELD_DATA = {
           "name": "Ancient Arachne",
           "group": "Lv. 81 ~ 100",
           "level": "Lv. 81 ~ 100",
-          "sourceField": "Xenadia Earth Garden Central Area"
+          "sourceField": "Xenadia Earth Garden Central Area",
+          "stats": [
+            "Strength +3"
+          ]
         },
         {
           "name": "Treasure Room Guardian",
           "group": "Lv. 81 ~ 100",
           "level": "Lv. 81 ~ 100",
-          "sourceField": "Xenadia Earth Garden Central Area"
+          "sourceField": "Xenadia Earth Garden Central Area",
+          "stats": [
+            "Stamina +3"
+          ]
         }
       ],
-      "wiki_order": 33
+      "region": "Jiendia",
+      "continent": "Jiendia",
+      "wiki_order": 127
     },
-    "Xenadia: Earth Garden Ruins": {
+    "Xenadia Earth Garden Ruins": {
       "illustrations": [
         {
           "name": "Banshee",
           "group": "Lv. 101 ~ 120",
           "level": "Lv. 101 ~ 120",
-          "sourceField": "Xenadia: Earth Garden Ruins"
+          "sourceField": "Xenadia Earth Garden Ruins",
+          "stats": [
+            "Strength +5"
+          ]
         }
       ],
-      "wiki_order": 40
+      "region": "Jiendia",
+      "continent": "Jiendia",
+      "wiki_order": 171
     },
     "Zerenis Hill": {
       "illustrations": [
@@ -3979,28 +6000,42 @@ window.LT_FIELD_DATA = {
           "name": "Freshman Maestro",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Zerenis Hill"
+          "sourceField": "Zerenis Hill",
+          "stats": [
+            "Magic +13"
+          ]
         },
         {
           "name": "Sophomore Maestro",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Zerenis Hill"
+          "sourceField": "Zerenis Hill",
+          "stats": [
+            "Luck +13"
+          ]
         },
         {
           "name": "Arrogant Spirit of Intelligence",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Zerenis Hill"
+          "sourceField": "Zerenis Hill",
+          "stats": [
+            "Strength +13"
+          ]
         },
         {
           "name": "Freshman Magic Broomstick",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Zerenis Hill"
+          "sourceField": "Zerenis Hill",
+          "stats": [
+            "Stamina +13"
+          ]
         }
       ],
-      "wiki_order": 104
+      "region": "Freios",
+      "continent": "Freios",
+      "wiki_order": 818
     },
     "Zisk Plains": {
       "illustrations": [
@@ -4008,28 +6043,43 @@ window.LT_FIELD_DATA = {
           "name": "Runaway Aergia",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Zisk Plains"
+          "sourceField": "Zisk Plains",
+          "stats": [
+            "Stamina +5",
+            "Elemental Resistance +5"
+          ]
         },
         {
           "name": "Hunter Hakai",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Zisk Plains"
+          "sourceField": "Zisk Plains",
+          "stats": [
+            "Strength +13"
+          ]
         },
         {
           "name": "Zisk Plains Algaea",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Zisk Plains"
+          "sourceField": "Zisk Plains",
+          "stats": [
+            "Magic +13"
+          ]
         },
         {
           "name": "Carrier Ponos",
           "group": "Lv. 261 ~ 280",
           "level": "Lv. 261 ~ 280",
-          "sourceField": "Zisk Plains"
+          "sourceField": "Zisk Plains",
+          "stats": [
+            "Luck +13"
+          ]
         }
       ],
-      "wiki_order": 106
+      "region": "Eastland",
+      "continent": "Eastland",
+      "wiki_order": 826
     }
   }
 };

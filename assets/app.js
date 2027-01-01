@@ -800,7 +800,7 @@
       const scenarioList = (items) => items.length
         ? items.map((chapter) => `<span class="scenario-chip">${esc(chapter)}</span>`).join("")
         : `<span class="scenario-empty">—</span>`;
-      const scenarioHtml = `<section class="dungeon-scenario-section">
+      const scenarioHtml = scenario.main.length || scenario.sub.length ? `<section class="dungeon-scenario-section">
         <div class="dungeon-scenario-column">
           <strong class="dungeon-scenario-heading">Main Scenario</strong>
           <div class="dungeon-scenario-values">${scenarioList(scenario.main)}</div>
@@ -809,7 +809,7 @@
           <strong class="dungeon-scenario-heading">Sub Scenario</strong>
           <div class="dungeon-scenario-values">${scenarioList(scenario.sub)}</div>
         </div>
-      </section>`;
+      </section>` : "";
 
       const dungeonKey = normalize(dungeon.name);
       const hasDrops = hasAnyItems;

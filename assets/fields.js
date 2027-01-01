@@ -182,7 +182,33 @@
   const illustrationName=(entry)=>typeof entry==="string"?entry:String(entry?.name??"");
   const illustrationGroup=(entry)=>typeof entry==="object"?String(entry?.group??"").trim():"";
   const illustrationLevel=(entry)=>typeof entry==="object"?String(entry?.level??"").trim():"";
-  const illustrationStats=(entry)=>typeof entry==="object"?(Array.isArray(entry?.stats)?entry.stats:["stat_1","stat_2","stat_3","stat_4","stat_5"].map(k=>entry?.[k]) ).map(x=>String(x??"").trim()).filter(Boolean):[];
+  const normalizeIllustrationStats=(values)=>{
+    const result=values.map(value=>String(value??"").trim()).filter(Boolean);
+    const pairs=[
+      {left:/^Minimum Attack\\s+(.+)$/i,right:/^Maximum Attack\\s+(.+)$/i,label:"Dual Attack"},
+      {left:/^Weapon Minimum Attack\\s+(.+)$/i,right:/^Weapon Maximum Attack\\s+(.+)$/i,label:"Weapon Dual Attack"},
+      {left:/^Magic(?:al)? Back Attack Damage\\s+(.+)$/i,right:/^Physical Back Attack Damage\\s+(.+)$/i,label:"Dual Back Attack Damage"}
+    ];
+    for(const pair of pairs){
+      let index=0;
+      while(index<result.length){
+        const left=pair.left.exec(result[index]);
+        if(!left){index+=1;continue}
+        const rightIndex=result.findIndex((stat,statIndex)=>{
+          if(statIndex===index)return false;
+          const match=pair.right.exec(stat);
+          return match&&match[1]===left[1];
+        });
+        if(rightIndex<0){index+=1;continue}
+        const keepIndex=Math.min(index,rightIndex),removeIndex=Math.max(index,rightIndex);
+        result[keepIndex]=`${pair.label} ${left[1]}`;
+        result.splice(removeIndex,1);
+        index=keepIndex+1;
+      }
+    }
+    return result;
+  };
+  const illustrationStats=(entry)=>typeof entry==="object"?normalizeIllustrationStats(Array.isArray(entry?.stats)?entry.stats:["stat_1","stat_2","stat_3","stat_4","stat_5"].map(k=>entry?.[k])):[];
   const illustrationLevelNumber=(entry)=>{
     const raw=illustrationLevel(entry);
     const match=raw.match(/\d+(?:\.\d+)?/);

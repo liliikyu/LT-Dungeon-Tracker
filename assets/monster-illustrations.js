@@ -6637,11 +6637,6 @@ window.LT_MONSTER_ILLUSTRATIONS = {
           "Maximum HP +200"
         ]
       },
-      {
-        "name": "Surtr",
-        "group": "Boss Monster",
-        "level": ""
-      }
     ],
     "Moksha": [
       {

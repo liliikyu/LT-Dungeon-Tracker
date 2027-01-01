@@ -6629,7 +6629,7 @@ window.LT_MONSTER_ILLUSTRATIONS = {
         ]
       },
       {
-        "name": "Surti",
+        "name": "Surtr",
         "group": "Boss Monster",
         "level": "",
         "stats": [

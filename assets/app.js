@@ -29,6 +29,20 @@
   const ACH = window.LT_DUNGEON_ACHIEVEMENTS || { dungeons: {} };
   const SCENARIO = window.LT_SCENARIO_DATA || { dungeons: {} };
 
+  const VIEW_MODE_KEY = "lt-illustration-view-mode-v1";
+  const viewModeButtons = [...document.querySelectorAll("[data-view-mode]")];
+  function applyViewMode(mode) {
+    const selected = mode === "detailed" ? "detailed" : "simplified";
+    document.body.classList.toggle("simplified-view", selected === "simplified");
+    viewModeButtons.forEach((button) => button.setAttribute("aria-pressed", String(button.dataset.viewMode === selected)));
+  }
+  applyViewMode(localStorage.getItem(VIEW_MODE_KEY));
+  viewModeButtons.forEach((button) => button.addEventListener("click", () => {
+    const selected = button.dataset.viewMode === "detailed" ? "detailed" : "simplified";
+    localStorage.setItem(VIEW_MODE_KEY, selected);
+    applyViewMode(selected);
+  }));
+
 
   function loadAchievementCompletion() {
     try {

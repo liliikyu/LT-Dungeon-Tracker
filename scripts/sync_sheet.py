@@ -351,7 +351,12 @@ def build_data(
                 upgrade_targets = [clean_text(row.get(col)) for col in UPGRADE_COLUMNS if clean_text(row.get(col))]
                 badge5 = any(str(target).lower().endswith("_badge_5") for target in upgrade_targets)
 
-                display_name = with_type_suffix(item_name, category_from_item_type(item_type))
+                item_category = category_from_item_type(item_type)
+                # Title-required upgrade materials are now ETC items in-game,
+                # while other upgrade materials keep their Event category.
+                if title_material and item_category == "event":
+                    item_category = "etc"
+                display_name = with_type_suffix(item_name, item_category)
                 if not legacy_only or title_material or badge5 or item_name in {
                     "Odd Magical Ring", "Odd Magical Bracelet", "Bollywood Treasure Box",
                     "Black Rose Ornament", "Kyrie's Fang", "Windy Seed Jewel Fragment", "Windy Seed Jewel Frrament",

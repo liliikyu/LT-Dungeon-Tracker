@@ -287,7 +287,40 @@ def main():
   # Achievement matching uses field names even when a location has no illustrations.
   for location in ("Snowfield", "Vanaheimr"):
     fields.setdefault(location, {"illustrations": [], "wiki_order": 10**9})
-  data={'source':{k:v[1] for k,v in PAGES.items()},'updated':date.today().isoformat(),'fields':dict(sorted(fields.items()))}
+  # Preserve the sheet-enriched snapshot and append wiki-only names so scheduled
+  # syncs do not erase stat bonuses, regions, or the sheet's illustration ordering.
+  existing={}
+  if OUTPUT.exists():
+    text=OUTPUT.read_text(encoding='utf-8')
+    match=re.search(r'window\\.LT_FIELD_DATA\\s*=\\s*(\\{.*\\})\\s*;?\\s*
+if __name__=='__main__':main()
+,text,flags=re.S)
+    if match:
+      try:existing=json.loads(match.group(1))
+      except json.JSONDecodeError:existing={}
+  combined={}
+  current=existing.get('fields',{})
+  if isinstance(current,dict):
+    for name,value in current.items():
+      if isinstance(value,dict):
+        combined[name]={**value,'illustrations':list(value.get('illustrations',[]))}
+  def illustration_key(entry):
+    name=entry.get('name','') if isinstance(entry,dict) else entry
+    return re.sub(r'[^a-z0-9]+',' ',clean(str(name)).casefold()).strip()
+  for name,value in fields.items():
+    target=combined.setdefault(name,{**value,'illustrations':[]})
+    target.setdefault('illustrations',[])
+    seen={illustration_key(entry) for entry in target['illustrations'] if illustration_key(entry)}
+    for entry in value.get('illustrations',[]):
+      key=illustration_key(entry)
+      if key and key not in seen:
+        target['illustrations'].append(entry)
+        seen.add(key)
+    target['wiki_order']=min(target.get('wiki_order',10**9),value.get('wiki_order',10**9))
+    target['region']=target.get('region') or value.get('region','')
+    target['continent']=target.get('continent') or value.get('continent','')
+  fields=combined
+  data={'source':existing.get('source',{k:v[1] for k,v in PAGES.items()}),'updated':date.today().isoformat(),'fields':dict(sorted(fields.items()))}
   OUTPUT.write_text('window.LT_FIELD_DATA = '+json.dumps(data,ensure_ascii=False,indent=2)+';\n',encoding='utf-8')
   print(f"Synced {len(fields)} fields, {sum(len(v['illustrations']) for v in fields.values())} illustrations")
 if __name__=='__main__':main()

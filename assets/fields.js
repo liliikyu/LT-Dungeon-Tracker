@@ -37,7 +37,9 @@
   const normRegionName=(v)=>String(v??"").toLowerCase().replace(/&/g,"and").replace(/[’']/g,"'").replace(/[^a-z0-9]+/g," ").trim();
   const REGION_LOOKUP = new Map();
   Object.entries(REGION_FIELDS).forEach(([region,names])=>names.forEach(name=>REGION_LOOKUP.set(normRegionName(name),region)));
-  function regionFor(name){
+  function regionFor(name, spreadsheetRegion=""){
+    const region=String(spreadsheetRegion||"").trim();
+    if(REGION_ORDER.includes(region)) return region;
     const raw=normRegionName(name);
     if(REGION_LOOKUP.has(raw)) return REGION_LOOKUP.get(raw);
 
@@ -167,12 +169,13 @@
   const illustrationName=(entry)=>typeof entry==="string"?entry:String(entry?.name??"");
   const illustrationGroup=(entry)=>typeof entry==="object"?String(entry?.group??"").trim():"";
   const illustrationLevel=(entry)=>typeof entry==="object"?String(entry?.level??"").trim():"";
+  const illustrationStats=(entry)=>typeof entry==="object"?(Array.isArray(entry?.stats)?entry.stats:["stat_1","stat_2","stat_3","stat_4","stat_5"].map(k=>entry?.[k]) ).map(x=>String(x??"").trim()).filter(Boolean):[];
   const illustrationLevelNumber=(entry)=>{
     const raw=illustrationLevel(entry);
     const match=raw.match(/\d+(?:\.\d+)?/);
     return match?Number(match[0]):Number.POSITIVE_INFINITY;
   };
-  const illustrationLabel=(entry)=>{const n=illustrationName(entry),lvl=illustrationLevel(entry),grp=illustrationGroup(entry),tag=lvl||grp,mutant=/^Mutant\s+/i.test(n)?" (Mutant Monster)":"";return tag?`${n} (${tag})${mutant}`:`${n}${mutant}`;};
+  const illustrationLabel=(entry)=>{const n=illustrationName(entry),lvl=illustrationLevel(entry),grp=illustrationGroup(entry),tag=lvl||grp,mutant=/^Mutant\s+/i.test(n)&&grp!=="Mutant Monster"?" (Mutant Monster)":"";return tag?`${n} (${tag})${mutant}`:`${n}${mutant}`;};
   const sourceFieldOf=(entry,fallback)=>typeof entry==="object"&&String(entry?.sourceField||entry?._sourceField||"").trim()?String(entry.sourceField||entry._sourceField).trim():fallback;
   const normField=(v)=>String(v??"").toLowerCase().replace(/[’']/g,"'").replace(/[^a-z0-9]+/g," ").trim();
   const FIELD_ACH_ALIASES={
@@ -220,13 +223,17 @@
     name,
     illustrations:(value.illustrations||[]).map(x=>typeof x==="string"?{name:x,group:"",level:"",sourceField:name}:{name:illustrationName(x),group:illustrationGroup(x),level:illustrationLevel(x),sourceField:sourceFieldOf(x,name)}).filter(x=>illustrationName(x)),
     achievements:fieldAchievementsFor(name).map(a=>({...a,sourceField:name})),
+    region:String(value.region||"").trim(),
+    continent:String(value.continent||"").trim(),
     wikiOrder:Number.isFinite(Number(value.wiki_order))?Number(value.wiki_order):Number.POSITIVE_INFINITY
   }));
   const mergedFields=new Map();
   rawEntries.forEach(field=>{
     const name=canonicalFieldName(field.name);
     let target=mergedFields.get(name);
-    if(!target){target={name,illustrations:[],achievements:[],wikiOrder:field.wikiOrder};mergedFields.set(name,target);}
+    if(!target){target={name,illustrations:[],achievements:[],region:field.region,continent:field.continent,wikiOrder:field.wikiOrder};mergedFields.set(name,target);}
+    target.region=target.region||field.region;
+    target.continent=target.continent||field.continent;
     target.wikiOrder=Math.min(target.wikiOrder,field.wikiOrder);
     field.illustrations.forEach(entry=>{
       const k=normField(illustrationName(entry));
@@ -289,7 +296,10 @@
   function renderMonsterSection(field){
     const done=field.illustrations.filter(entry=>monsters[key(sourceFieldOf(entry,field.name),illustrationName(entry))]).length;
     if(!field.illustrations.length)return "";
-    const rows=field.illustrations.map(entry=>{const n=illustrationName(entry),label=illustrationLabel(entry),sf=sourceFieldOf(entry,field.name),k=key(sf,n),checked=!!monsters[k];return `<label class="monster-illustration-row${checked?" completed":""}"><input class="monster-check" type="checkbox" data-type="monsters" data-field="${esc(field.name)}" data-storage-field="${esc(sf)}" data-name="${esc(n)}" ${checked?"checked":""} aria-label="Mark ${esc(n)} illustration as completed"><span>${esc(label)}</span></label>`}).join("");
+    const rows=field.illustrations.map(entry=>{
+      const n=illustrationName(entry),label=illustrationLabel(entry),sf=sourceFieldOf(entry,field.name),k=key(sf,n),checked=!!monsters[k],stats=illustrationStats(entry),notes=String(entry?.notes||"").trim();
+      return `<label class="monster-illustration-row${checked?" completed":""}"><input class="monster-check" type="checkbox" data-type="monsters" data-field="${esc(field.name)}" data-storage-field="${esc(sf)}" data-name="${esc(n)}" ${checked?"checked":""} aria-label="Mark ${esc(n)} illustration as completed"><span class="monster-entry-copy"><span class="monster-entry-label">${esc(label)}</span>${stats.length?`<span class="monster-entry-stats"${notes?` title="${esc(notes)}"`:""}>${stats.map(esc).join(" · ")}</span>`:""}</span></label>`;
+    }).join("");
     return `<section class="monster-illustration-section"><div class="monster-illustration-head"><strong>Monster Illustration</strong><span class="monster-head-actions"><label class="monster-select-all" title="Select or clear all Monster Illustrations for ${esc(field.name)}"><input class="monster-select-all-check" type="checkbox" data-field="${esc(field.name)}" ${done===field.illustrations.length?"checked":""} aria-label="Select all Monster Illustrations for ${esc(field.name)}"><span>All</span></label><span class="monster-progress">Done ${done}/${field.illustrations.length}</span></span></div><div class="monster-illustration-list">${rows}</div></section>`;
   }
   function renderAchievementSection(field){
@@ -323,14 +333,14 @@
     const regions=selectedRegions();
     const completionStatus=$("field-completion-status")?.value||"all";
     const visible=entries.filter(f=>{
-      const region=regionFor(f.name);
+      const region=regionFor(f.name,f.region);
       if(!regions.has("all")&&!regions.has(region)) return false;
       if(completionStatus!=="all"){const s=stats(f),complete=s.total===0||s.done===s.total;if(completionStatus==="complete"&&!complete)return false;if(completionStatus==="incomplete"&&complete)return false;}
       return !q||[f.name,...f.illustrations.flatMap(x=>[illustrationName(x),illustrationGroup(x)]),...f.achievements.flatMap(a=>[a.name,a.objective,a.notes])].join(" ").toLowerCase().includes(q);
     });
     $("result-count").textContent=`${visible.length} field${visible.length===1?"":"s"}`;
     const grouped=new Map(REGION_ORDER.map(r=>[r,[]]));
-    visible.forEach(f=>grouped.get(regionFor(f.name)).push(f));
+    visible.forEach(f=>grouped.get(regionFor(f.name,f.region)).push(f));
     $("field-grid").innerHTML=REGION_ORDER.map(region=>{
       const fields=grouped.get(region)||[];
       if(!fields.length)return "";

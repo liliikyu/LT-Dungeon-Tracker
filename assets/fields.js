@@ -295,13 +295,13 @@
   const fieldMonsterStatDescriptor=(value)=>{
     const text=String(value??"").trim();
     if(!text)return null;
-    const parts=text.match(/^(.+?)\\s*\\+\\s*[\\d,.]+\\s*%?\\s*$/);
+    const parts=text.match(/^(.+?)\s*\+\s*[\d,.]+\s*%?\s*$/);
     const name=(parts?parts[1]:text).trim();
     return name?{name,key:normField(name)}:null;
   };
   const fieldMonsterStatDescriptors=(value)=>{
     const text=String(value??"").trim();
-    const parts=(text.match(/\\+/g)||[]).length>1?text.split(/,\\s*(?=[^,]*\\+\\s*[\\d,.]+)/):[text];
+    const parts=(text.match(/\+/g)||[]).length>1?text.split(/,\s*(?=[^,]*\+\s*[\d,.]+)/):[text];
     return parts.map(fieldMonsterStatDescriptor).filter(Boolean);
   };
   const fieldMonsterStatOptions=[...new Map(entries.flatMap(field=>field.illustrations.flatMap(entry=>illustrationStats(entry).flatMap(fieldMonsterStatDescriptors))).map(stat=>[stat.key,stat])).values()].sort((a,b)=>a.name.localeCompare(b.name));

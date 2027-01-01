@@ -493,13 +493,20 @@
     return name ? { name, key: normalize(name) } : null;
   }
 
+  function monsterIllustrationStatDescriptors(value) {
+    const text = String(value || "").trim();
+    const parts = (text.match(/\+/g) || []).length > 1 ? text.split(/,\s*(?=[^,]*\+\s*[\d,.]+)/) : [text];
+    return parts.map(monsterIllustrationStatDescriptor).filter(Boolean);
+  }
+
   function buildMonsterIllustrationStatOptions(records) {
     const choices = new Map();
     for (const dungeon of records) {
       for (const monster of monsterIllustrationsFor(dungeon.name)) {
         for (const rawStat of monsterEntryStats(monster)) {
-          const stat = monsterIllustrationStatDescriptor(rawStat);
-          if (stat && !choices.has(stat.key)) choices.set(stat.key, stat);
+          for (const stat of monsterIllustrationStatDescriptors(rawStat)) {
+            if (!choices.has(stat.key)) choices.set(stat.key, stat);
+          }
         }
       }
     }
@@ -520,10 +527,7 @@
 
   function dungeonMatchesMonsterIllustrationStats(dungeon, selected) {
     return selected.size === 0 || monsterIllustrationsFor(dungeon.name).some((monster) =>
-      monsterEntryStats(monster).some((rawStat) => {
-        const stat = monsterIllustrationStatDescriptor(rawStat);
-        return stat && selected.has(stat.key);
-      })
+      monsterEntryStats(monster).flatMap(monsterIllustrationStatDescriptors).some((stat) => selected.has(stat.key))
     );
   }
 

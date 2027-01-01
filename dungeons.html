@@ -7,7 +7,7 @@
   <link rel="icon" type="image/x-icon" href="favicon.ico?v=13.9.4.31">
   <link rel="shortcut icon" type="image/x-icon" href="favicon.ico?v=13.9.4.31">
   <title>Latale Fanmade Illustration Book</title>
-  <link rel="stylesheet" href="assets/styles.css?v=monster-stats-1">
+  <link rel="stylesheet" href="assets/styles.css?v=view-mode-1">
   <style>
     .dungeon-conquest-inline-head {
       grid-template-columns: max-content minmax(0, 1fr);
@@ -71,7 +71,7 @@
     }
   </style>
 </head>
-<body class="dungeon-tracker-page">
+<body class="dungeon-tracker-page simplified-view">
   <header class="topbar">
     <div class="shell topbar-inner">
       <a class="brand" href="dungeons.html" aria-label="Latale Fanmade Illustration Book home">
@@ -112,6 +112,12 @@
         <button id="clear-filters" class="small-button" type="button">Reset</button>
       </div>
 
+      <div class="view-mode-row">
+        <div class="view-mode-toggle" role="group" aria-label="Illustration display mode">
+          <button class="view-mode-button" type="button" data-view-mode="simplified" aria-pressed="true">Simplified</button>
+          <button class="view-mode-button" type="button" data-view-mode="detailed" aria-pressed="false">Detailed</button>
+        </div>
+      </div>
       <div class="range-row" id="range-filters">
         <label class="range-chip all-chip"><input type="checkbox" value="all" checked><span>All</span></label>
         <label class="range-chip"><input type="checkbox" value="lv-1-235"><span>Lv. 1 ~ 235</span></label>
@@ -249,7 +255,7 @@
         await loadScript(`assets/dungeon-unique-loot.js?ts=${stamp}`);
         await loadScript(`assets/dungeon-achievements.js?ts=${stamp}`);
         await loadScript(`assets/scenario-data.js?ts=${stamp}`);
-        await loadScript("assets/app.js?v=monster-stats-1");
+        await loadScript("assets/app.js?v=view-mode-1");
       })();
     })();
   </script>

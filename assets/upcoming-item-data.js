@@ -1,16 +1,1 @@
-window.LT_UPCOMING_ITEMS=[
-  {
-    itemId:"dng_127_brooch",
-    changeType:"replacement",
-    replacementItem:"Basilisa Brooch +30",
-    note:"New SLv. 15+ replacement from Ribbit Pond.",
-    updateId:"up_02"
-  },
-  {
-    itemId:"dng_126_charm",
-    changeType:"replacement",
-    replacementItem:"Tariel's Charm +30",
-    note:"New SLv. 15+ replacement from Doll Escape Operation.",
-    updateId:"up_02"
-  }
-];
+window.LT_UPCOMING_ITEMS=[{"itemId":"dng_127_brooch","changeType":"replacement","replacementItem":"Basilisa Brooch +30","newMaterialCost":10,"note":"Makes Tyrhenia Brooch outdated; new SLv. 15+ item from Ribbit Pond.","whenUpdate":"taste area"},{"itemId":"dng_126_charm","changeType":"replacement","replacementItem":"Tariel's Charm +30","newMaterialCost":10,"note":"Makes Dmitrij Charm outdated; new SLv. 15+ item from Doll Escape Operation.","whenUpdate":"taste area"}];

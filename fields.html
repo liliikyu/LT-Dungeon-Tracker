@@ -7,9 +7,9 @@
   <link rel="icon" type="image/x-icon" href="favicon.ico?v=13.9.4.31">
   <link rel="shortcut icon" type="image/x-icon" href="favicon.ico?v=13.9.4.31">
   <title>Latale Fanmade Illustration Book</title>
-  <link rel="stylesheet" href="assets/styles.css?v=field-monster-stats-1">
+  <link rel="stylesheet" href="assets/styles.css?v=view-mode-1">
 </head>
-<body class="field-tracker-page">
+<body class="field-tracker-page simplified-view">
   <header class="topbar">
     <div class="shell topbar-inner">
       <a class="brand" href="dungeons.html" aria-label="Latale Fanmade Illustration Book home">
@@ -41,6 +41,12 @@
         </select>
         <button id="expand-all-fields" class="small-button" type="button">Expand All</button>
         <button id="reset-field-filter" class="small-button" type="button">Reset</button>
+      </div>
+      <div class="view-mode-row">
+        <div class="view-mode-toggle" role="group" aria-label="Illustration display mode">
+          <button class="view-mode-button" type="button" data-view-mode="simplified" aria-pressed="true">Simplified</button>
+          <button class="view-mode-button" type="button" data-view-mode="detailed" aria-pressed="false">Detailed</button>
+        </div>
       </div>
       <div id="field-region-filters" class="range-row field-region-filter-row" aria-label="Filter fields by region">
         <label class="range-chip all-chip"><input type="checkbox" value="all" checked><span>All</span></label>
@@ -88,7 +94,7 @@
   <footer class="shell footer">Field Illustration Book data sourced from the Official La Tale Wiki · Build v13.9.4.69 · Progress is stored in this browser.</footer>
   <script src="assets/global-header.js?v=20261229-plus"></script>
   <script>
-    (()=>{const stamp=Date.now();const load=(src)=>new Promise(resolve=>{const s=document.createElement('script');s.src=src;s.onload=s.onerror=resolve;document.body.appendChild(s);});(async()=>{await load(`assets/field-data.js?ts=${stamp}`);await load(`assets/field-achievements.js?ts=${stamp}`);await load(`assets/dungeon-achievements.js?ts=${stamp}`);await load(`assets/exploration-supplement.js?ts=${stamp}`);await load(`assets/fields.js?v=field-monster-stats-2`);})();})();
+    (()=>{const stamp=Date.now();const load=(src)=>new Promise(resolve=>{const s=document.createElement('script');s.src=src;s.onload=s.onerror=resolve;document.body.appendChild(s);});(async()=>{await load(`assets/field-data.js?ts=${stamp}`);await load(`assets/field-achievements.js?ts=${stamp}`);await load(`assets/dungeon-achievements.js?ts=${stamp}`);await load(`assets/exploration-supplement.js?ts=${stamp}`);await load(`assets/fields.js?v=view-mode-1`);})();})();
   </script>
 </body>
 </html>

@@ -90,6 +90,11 @@ window.LT_MONSTER_ILLUSTRATIONS = {
           "Elemental Resistance +15",
           "Elemental Intensity +2"
         ]
+      },
+      {
+        "name": "Hyunmu",
+        "group": "Boss Monster",
+        "level": ""
       }
     ],
     "Dark Moon of the 16th": [
@@ -194,6 +199,11 @@ window.LT_MONSTER_ILLUSTRATIONS = {
           "Option Rate +25",
           "Luck +20"
         ]
+      },
+      {
+        "name": "Choen Palm",
+        "group": "Boss Monster",
+        "level": ""
       }
     ],
     "Frozen Labyrinth": [
@@ -305,6 +315,21 @@ window.LT_MONSTER_ILLUSTRATIONS = {
         "stats": [
           "Luck +3"
         ]
+      },
+      {
+        "name": "Tower Mountain Kong (Lv110)",
+        "group": "Lv. 101 ~ 120",
+        "level": "Lv. 101 ~ 120"
+      },
+      {
+        "name": "Tower Cerberus (190)",
+        "group": "Lv. 181 ~ 200",
+        "level": "Lv. 181 ~ 200"
+      },
+      {
+        "name": "Tower Siam (200)",
+        "group": "Lv. 181 ~ 200",
+        "level": "Lv. 181 ~ 200"
       }
     ],
     "Toad Forest": [
@@ -454,6 +479,11 @@ window.LT_MONSTER_ILLUSTRATIONS = {
           "Maximum SP +70",
           "Elemental Intensity +3"
         ]
+      },
+      {
+        "name": "Pheonix",
+        "group": "Boss Monster",
+        "level": ""
       }
     ],
     "Fairy Castle": [
@@ -678,6 +708,11 @@ window.LT_MONSTER_ILLUSTRATIONS = {
           "Luck +20",
           "Physical Critical Damage +1"
         ]
+      },
+      {
+        "name": "Theseus",
+        "group": "Boss Monster",
+        "level": ""
       }
     ],
     "Ymir Institute": [
@@ -934,6 +969,11 @@ window.LT_MONSTER_ILLUSTRATIONS = {
           "Minimum Damage +5",
           "Maximum Damage +3"
         ]
+      },
+      {
+        "name": "Verdrfolnir",
+        "group": "Lv. 181 ~ 200",
+        "level": "Lv. 181 ~ 200"
       }
     ],
     "Hidden Cave": [
@@ -993,6 +1033,11 @@ window.LT_MONSTER_ILLUSTRATIONS = {
           "Dual Minimum Damage +3",
           "Basic Stats +40"
         ]
+      },
+      {
+        "name": "Nepenthes",
+        "group": "Boss Monster",
+        "level": ""
       }
     ],
     "Aurora Garden": [
@@ -1340,6 +1385,46 @@ window.LT_MONSTER_ILLUSTRATIONS = {
           "Dual Critical Damage +1",
           "Dual Static Damage +20"
         ]
+      },
+      {
+        "name": "Gatling Squad",
+        "group": "Lv. 221 ~ 240",
+        "level": "Lv. 221 ~ 240"
+      },
+      {
+        "name": "Cannon Squad",
+        "group": "Lv. 221 ~ 240",
+        "level": "Lv. 221 ~ 240"
+      },
+      {
+        "name": "Shotgun Squad",
+        "group": "Lv. 221 ~ 240",
+        "level": "Lv. 221 ~ 240"
+      },
+      {
+        "name": "Pink Aki Golem",
+        "group": "Lv. 221 ~ 240",
+        "level": "Lv. 221 ~ 240"
+      },
+      {
+        "name": "Blue Aki Golem",
+        "group": "Lv. 221 ~ 240",
+        "level": "Lv. 221 ~ 240"
+      },
+      {
+        "name": "Thief Kitty Bot",
+        "group": "Lv. 221 ~ 240",
+        "level": "Lv. 221 ~ 240"
+      },
+      {
+        "name": "Knight Kitty Bot",
+        "group": "Lv. 221 ~ 240",
+        "level": "Lv. 221 ~ 240"
+      },
+      {
+        "name": "Akiragon",
+        "group": "Lv. 221 ~ 240",
+        "level": "Lv. 221 ~ 240"
       }
     ],
     "Twisted Genesis": [
@@ -1830,6 +1915,11 @@ window.LT_MONSTER_ILLUSTRATIONS = {
           "Basic Stats +40",
           "Dual Minimum Damage +5"
         ]
+      },
+      {
+        "name": "Elrian",
+        "group": "Boss Monster",
+        "level": ""
       }
     ],
     "TAID Choco Garden": [
@@ -2256,6 +2346,11 @@ window.LT_MONSTER_ILLUSTRATIONS = {
           "Attack +10",
           "Elemental Intensity +10"
         ]
+      },
+      {
+        "name": "Aslan",
+        "group": "Boss Monster",
+        "level": ""
       }
     ],
     "Treasure Cave": [
@@ -2790,6 +2885,11 @@ window.LT_MONSTER_ILLUSTRATIONS = {
           "Elemental Intensity +5",
           "Dual Static Damage +20"
         ]
+      },
+      {
+        "name": "Black Dragon",
+        "group": "Boss Monster",
+        "level": ""
       }
     ],
     "Floating Island": [
@@ -2970,6 +3070,11 @@ window.LT_MONSTER_ILLUSTRATIONS = {
           "Attack +10",
           "Elemental Intensity +10"
         ]
+      },
+      {
+        "name": "Battle Knight Atter",
+        "group": "Lv. 241 ~ 260",
+        "level": "Lv. 241 ~ 260"
       }
     ],
     "Euphony of Corals": [
@@ -3062,6 +3167,11 @@ window.LT_MONSTER_ILLUSTRATIONS = {
           "Basic Stats +30",
           "Maximum HP +300"
         ]
+      },
+      {
+        "name": "Levianthan Kraca",
+        "group": "Boss Monster",
+        "level": ""
       }
     ],
     "Twin Caves": [
@@ -3613,6 +3723,11 @@ window.LT_MONSTER_ILLUSTRATIONS = {
           "Elemental Intensity +5",
           "Dual Critical Damage +1"
         ]
+      },
+      {
+        "name": "Blue Spear Magian",
+        "group": "Lv. 1 ~ 1000",
+        "level": "Lv. 1 ~ 1000"
       }
     ],
     "Monster Tree Valley": [
@@ -3689,6 +3804,11 @@ window.LT_MONSTER_ILLUSTRATIONS = {
         "stats": [
           "Maximum Damage +5"
         ]
+      },
+      {
+        "name": "Lolipop Shukri",
+        "group": "Lv. 1 ~ 1000",
+        "level": "Lv. 1 ~ 1000"
       }
     ],
     "Divine Tree Rapier": [
@@ -3860,6 +3980,11 @@ window.LT_MONSTER_ILLUSTRATIONS = {
           "Elemental Intensity +3",
           "Maximum HP +100"
         ]
+      },
+      {
+        "name": "Obssessive Summonable Hunter",
+        "group": "Lv. 1 ~ 1000",
+        "level": "Lv. 1 ~ 1000"
       }
     ],
     "Zerenis Headquarters": [
@@ -3944,6 +4069,61 @@ window.LT_MONSTER_ILLUSTRATIONS = {
           "Elemental Intensity +5",
           "Dual Critical Damage +1"
         ]
+      },
+      {
+        "name": "Doctor Vampire",
+        "group": "Lv. 1001 ~ 2000",
+        "level": "Lv. 1001 ~ 2000"
+      },
+      {
+        "name": "Engineer Vampire",
+        "group": "Lv. 1001 ~ 2000",
+        "level": "Lv. 1001 ~ 2000"
+      },
+      {
+        "name": "Precious Succubus",
+        "group": "Lv. 1001 ~ 2000",
+        "level": "Lv. 1001 ~ 2000"
+      },
+      {
+        "name": "Timid Succubus",
+        "group": "Lv. 1001 ~ 2000",
+        "level": "Lv. 1001 ~ 2000"
+      },
+      {
+        "name": "Gardener Souly",
+        "group": "Lv. 1001 ~ 2000",
+        "level": "Lv. 1001 ~ 2000"
+      },
+      {
+        "name": "Remu Remu",
+        "group": "Lv. 1001 ~ 2000",
+        "level": "Lv. 1001 ~ 2000"
+      },
+      {
+        "name": "Epu Epu",
+        "group": "Lv. 1001 ~ 2000",
+        "level": "Lv. 1001 ~ 2000"
+      },
+      {
+        "name": "Nemu Nemu",
+        "group": "Lv. 1001 ~ 2000",
+        "level": "Lv. 1001 ~ 2000"
+      },
+      {
+        "name": "Calm Q-riring",
+        "group": "Lv. 1001 ~ 2000",
+        "level": "Lv. 1001 ~ 2000"
+      },
+      {
+        "name": "Famous Q-riring",
+        "group": "Lv. 1001 ~ 2000",
+        "level": "Lv. 1001 ~ 2000"
+      },
+      {
+        "name": "Einhorn",
+        "group": "Lv. 1001 ~ 2000",
+        "level": "Lv. 1001 ~ 2000"
       }
     ],
     "Fallout Shelter": [
@@ -4276,6 +4456,11 @@ window.LT_MONSTER_ILLUSTRATIONS = {
           "Elemental Intensity +3",
           "Dual Critical Damage +1"
         ]
+      },
+      {
+        "name": "Spike Algeae",
+        "group": "Lv. 1001 ~ 2000",
+        "level": "Lv. 1001 ~ 2000"
       }
     ],
     "Flame's Cradle": [
@@ -4515,6 +4700,16 @@ window.LT_MONSTER_ILLUSTRATIONS = {
           "Elemental Intensity +5",
           "Basic Stats +15"
         ]
+      },
+      {
+        "name": "Michealla",
+        "group": "Boss Monster",
+        "level": ""
+      },
+      {
+        "name": "Saint Steed",
+        "group": "Lv. 1001 ~ 2000",
+        "level": "Lv. 1001 ~ 2000"
       }
     ],
     "Promised Sancutary": [
@@ -4600,6 +4795,11 @@ window.LT_MONSTER_ILLUSTRATIONS = {
           "Dual Critical Damage +1",
           "Maximum HP +50"
         ]
+      },
+      {
+        "name": "Alloces Beserker",
+        "group": "Lv. 1001 ~ 2000",
+        "level": "Lv. 1001 ~ 2000"
       }
     ],
     "Icicle Prison": [
@@ -5002,6 +5202,11 @@ window.LT_MONSTER_ILLUSTRATIONS = {
           "Dual Critical Damage +1",
           "Maximum HP +50"
         ]
+      },
+      {
+        "name": "Nehemoth of Blessing",
+        "group": "Lv. 2001 ~ 3000",
+        "level": "Lv. 2001 ~ 3000"
       }
     ],
     "Purgatory Azreal": [
@@ -5139,6 +5344,21 @@ window.LT_MONSTER_ILLUSTRATIONS = {
           "Elemental Intensity +5",
           "Dual Critical Damage +1"
         ]
+      },
+      {
+        "name": "Burning Golacav",
+        "group": "Lv. 2001 ~ 3000",
+        "level": "Lv. 2001 ~ 3000"
+      },
+      {
+        "name": "Mashed Golacav",
+        "group": "Lv. 2001 ~ 3000",
+        "level": "Lv. 2001 ~ 3000"
+      },
+      {
+        "name": "Seductive Golacav",
+        "group": "Lv. 2001 ~ 3000",
+        "level": "Lv. 2001 ~ 3000"
       }
     ],
     "Chronos' Time": [
@@ -5293,6 +5513,11 @@ window.LT_MONSTER_ILLUSTRATIONS = {
           "Magic +15",
           "Maximum HP +50"
         ]
+      },
+      {
+        "name": "Happy Aueria",
+        "group": "Lv. 3001 ~ 4000",
+        "level": "Lv. 3001 ~ 4000"
       }
     ],
     "Chaotic Mirror": [
@@ -5542,6 +5767,11 @@ window.LT_MONSTER_ILLUSTRATIONS = {
           "Basic Stats +10",
           "Maximum HP +50"
         ]
+      },
+      {
+        "name": "Magic Golem Ricaria",
+        "group": "Boss Monster",
+        "level": ""
       }
     ],
     "Stump of Spirits": [
@@ -5625,6 +5855,11 @@ window.LT_MONSTER_ILLUSTRATIONS = {
           "Basic Stats +50",
           "Maximum HP +100"
         ]
+      },
+      {
+        "name": "Sei of Happiness",
+        "group": "Lv. 4001 ~ 5000",
+        "level": "Lv. 4001 ~ 5000"
       }
     ],
     "Euphony of the Vanished Star": [
@@ -5847,6 +6082,16 @@ window.LT_MONSTER_ILLUSTRATIONS = {
           "Elemental Intensity +5",
           "Basic Stats +50"
         ]
+      },
+      {
+        "name": "Grayjewel Masked Destective",
+        "group": "Lv. 4001 ~ 5000",
+        "level": "Lv. 4001 ~ 5000"
+      },
+      {
+        "name": "Q-Riring Masked Destective",
+        "group": "Lv. 4001 ~ 5000",
+        "level": "Lv. 4001 ~ 5000"
       }
     ],
     "Trial of the Dark Moon": [
@@ -5908,6 +6153,16 @@ window.LT_MONSTER_ILLUSTRATIONS = {
           "Critical Damage +1",
           "Maximum HP +50"
         ]
+      },
+      {
+        "name": "Nebo of Initiatioon",
+        "group": "Lv. 5001 ~ 6000",
+        "level": "Lv. 5001 ~ 6000"
+      },
+      {
+        "name": "Exhuasted Nantara",
+        "group": "Lv. 5001 ~ 6000",
+        "level": "Lv. 5001 ~ 6000"
       }
     ],
     "Trial of the Earth": [
@@ -6003,6 +6258,11 @@ window.LT_MONSTER_ILLUSTRATIONS = {
           "Critical Damage +1",
           "Maximum HP +50"
         ]
+      },
+      {
+        "name": "Weak Natara",
+        "group": "Lv. 5001 ~ 6000",
+        "level": "Lv. 5001 ~ 6000"
       }
     ],
     "Aegir Ruins": [
@@ -6079,6 +6339,11 @@ window.LT_MONSTER_ILLUSTRATIONS = {
           "Elemental Intensity +5",
           "Basic Stats +15"
         ]
+      },
+      {
+        "name": "Rafaela",
+        "group": "Boss Monster",
+        "level": ""
       }
     ],
     "Atlas Garden": [
@@ -6214,6 +6479,11 @@ window.LT_MONSTER_ILLUSTRATIONS = {
           "Maximum HP +100",
           "Dual Maximum Damage +2"
         ]
+      },
+      {
+        "name": "Silver Madlo",
+        "group": "Lv. 5001 ~ 6000",
+        "level": "Lv. 5001 ~ 6000"
       }
     ],
     "Niflheim Station": [
@@ -6366,6 +6636,11 @@ window.LT_MONSTER_ILLUSTRATIONS = {
           "Basic Stats +30",
           "Maximum HP +200"
         ]
+      },
+      {
+        "name": "Surtr",
+        "group": "Boss Monster",
+        "level": ""
       }
     ],
     "Moksha": [
@@ -6441,6 +6716,11 @@ window.LT_MONSTER_ILLUSTRATIONS = {
           "Dual Minimum Damage +10",
           "Maximum HP +300"
         ]
+      },
+      {
+        "name": "Lefica",
+        "group": "Boss Monster",
+        "level": ""
       }
     ],
     "Tears of Nornir": [
@@ -6591,6 +6871,11 @@ window.LT_MONSTER_ILLUSTRATIONS = {
           "Dual Minimum Damage +10",
           "Maximum HP +300"
         ]
+      },
+      {
+        "name": "Mornign Tracer",
+        "group": "Lv. 6001 ~ 7000",
+        "level": "Lv. 6001 ~ 7000"
       }
     ],
     "Mushroom Swamp": [
@@ -6951,6 +7236,11 @@ window.LT_MONSTER_ILLUSTRATIONS = {
           "Elemental Intensity +5",
           "Basic Stats +50"
         ]
+      },
+      {
+        "name": "Demiurge",
+        "group": "Boss Monster",
+        "level": ""
       }
     ],
     "Eroded Arcane Hall": [
@@ -7182,6 +7472,11 @@ window.LT_MONSTER_ILLUSTRATIONS = {
           "Dual Minimum Damage +10",
           "Maximum HP +300"
         ]
+      },
+      {
+        "name": "Munchkin Basoonist",
+        "group": "Lv. 8001 ~ 9000",
+        "level": "Lv. 8001 ~ 9000"
       }
     ],
     "Emeraldia": [
@@ -7571,6 +7866,26 @@ window.LT_MONSTER_ILLUSTRATIONS = {
           "Basic Stats +10",
           "Maximum HP +50"
         ]
+      },
+      {
+        "name": "Taciturn Oll-Ruwool",
+        "group": "Lv. 9001 ~ 9999",
+        "level": "Lv. 9001 ~ 9999"
+      },
+      {
+        "name": "Calm Oll-Ruwool",
+        "group": "Lv. 9001 ~ 9999",
+        "level": "Lv. 9001 ~ 9999"
+      },
+      {
+        "name": "Composed Oll-Ruwool",
+        "group": "Lv. 9001 ~ 9999",
+        "level": "Lv. 9001 ~ 9999"
+      },
+      {
+        "name": "Ruthless Oll-Ruwool",
+        "group": "Lv. 9001 ~ 9999",
+        "level": "Lv. 9001 ~ 9999"
       }
     ],
     "Wings of Icarus": [
@@ -7903,6 +8218,11 @@ window.LT_MONSTER_ILLUSTRATIONS = {
           "Maximum HP +20",
           "Dual Critical Damage +1"
         ]
+      },
+      {
+        "name": "Battle Velfa Plane",
+        "group": "SLv. 1 ~ 1000",
+        "level": "SLv. 1 ~ 1000"
       }
     ],
     "Nest of the Blind Bird": [
@@ -7938,6 +8258,26 @@ window.LT_MONSTER_ILLUSTRATIONS = {
           "Basic Stats +20",
           "Maximum HP +300"
         ]
+      },
+      {
+        "name": "Brown Rock Troll",
+        "group": "SLv. 1 ~ 1000",
+        "level": "SLv. 1 ~ 1000"
+      },
+      {
+        "name": "Black Roll Troll",
+        "group": "SLv. 1 ~ 1000",
+        "level": "SLv. 1 ~ 1000"
+      },
+      {
+        "name": "Debesys Jewel Troll",
+        "group": "SLv. 1 ~ 1000",
+        "level": "SLv. 1 ~ 1000"
+      },
+      {
+        "name": "Debesys Steel Spider",
+        "group": "SLv. 1 ~ 1000",
+        "level": "SLv. 1 ~ 1000"
       }
     ],
     "Rikimo Pelke": [
@@ -8138,6 +8478,11 @@ window.LT_MONSTER_ILLUSTRATIONS = {
           "Basic Stats +50",
           "Maximum HP +300"
         ]
+      },
+      {
+        "name": "Winter Cuikas",
+        "group": "SLv. 1 ~ 1000",
+        "level": "SLv. 1 ~ 1000"
       }
     ],
     "Camelot Ranch": [
@@ -8810,6 +9155,51 @@ window.LT_MONSTER_ILLUSTRATIONS = {
           "Dual Static Damage +20",
           "Basic Stats +40"
         ]
+      },
+      {
+        "name": "Doom Velkia Knight",
+        "group": "Lv. 261 ~ 280",
+        "level": "Lv. 261 ~ 280"
+      },
+      {
+        "name": "Void Velkia Knight",
+        "group": "Lv. 261 ~ 280",
+        "level": "Lv. 261 ~ 280"
+      },
+      {
+        "name": "Furious Velkia Knight",
+        "group": "Lv. 261 ~ 280",
+        "level": "Lv. 261 ~ 280"
+      },
+      {
+        "name": "Red Velkia Knight",
+        "group": "Lv. 261 ~ 280",
+        "level": "Lv. 261 ~ 280"
+      },
+      {
+        "name": "Blue Velkia Knight",
+        "group": "Lv. 261 ~ 280",
+        "level": "Lv. 261 ~ 280"
+      },
+      {
+        "name": "Corrupted Velkia Knight",
+        "group": "Lv. 261 ~ 280",
+        "level": "Lv. 261 ~ 280"
+      },
+      {
+        "name": "Green Watcher",
+        "group": "Lv. 261 ~ 280",
+        "level": "Lv. 261 ~ 280"
+      },
+      {
+        "name": "Red Watcher",
+        "group": "Lv. 261 ~ 280",
+        "level": "Lv. 261 ~ 280"
+      },
+      {
+        "name": "Blue Watcher",
+        "group": "Lv. 261 ~ 280",
+        "level": "Lv. 261 ~ 280"
       }
     ],
     "Zerenis Training Center": [
@@ -8822,6 +9212,227 @@ window.LT_MONSTER_ILLUSTRATIONS = {
           "Elemental Intensity +3",
           "Maximum HP +100"
         ]
+      },
+      {
+        "name": "Musical Spirit of Intelligence",
+        "group": "Lv. 261 ~ 280",
+        "level": "Lv. 261 ~ 280"
+      },
+      {
+        "name": "Sophomore Magic Broomstick",
+        "group": "Lv. 261 ~ 280",
+        "level": "Lv. 261 ~ 280"
+      },
+      {
+        "name": "Wind Wizard Portrait",
+        "group": "Lv. 261 ~ 280",
+        "level": "Lv. 261 ~ 280"
+      },
+      {
+        "name": "Eastland Knight Armor",
+        "group": "Lv. 261 ~ 280",
+        "level": "Lv. 261 ~ 280"
+      },
+      {
+        "name": "Star Wizard Cloak",
+        "group": "Lv. 261 ~ 280",
+        "level": "Lv. 261 ~ 280"
+      }
+    ],
+    "Webfoot Octopus Temple": [
+      {
+        "name": "UFO Octopus",
+        "group": "Boss Monster",
+        "level": ""
+      }
+    ],
+    "Hel's Door": [
+      {
+        "name": "Hel",
+        "group": "Boss Monster",
+        "level": ""
+      }
+    ],
+    "Chunsik Room": [
+      {
+        "name": "Chuntrio Sik",
+        "group": "Boss Monster",
+        "level": ""
+      }
+    ],
+    "Starry Cats Royal Rumble": [
+      {
+        "name": "MD",
+        "group": "Boss Monster",
+        "level": ""
+      }
+    ],
+    "Heart of Reminisence": [
+      {
+        "name": "Pasiphae",
+        "group": "Boss Monster",
+        "level": ""
+      }
+    ],
+    "Euphony of Vanishing Star": [
+      {
+        "name": "Merlin",
+        "group": "Boss Monster",
+        "level": ""
+      }
+    ],
+    "Trial of Iron": [
+      {
+        "name": "Tyrhenia",
+        "group": "Boss Monster",
+        "level": ""
+      },
+      {
+        "name": "Beautiful Egosword",
+        "group": "Lv. 9001 ~ 9999",
+        "level": "Lv. 9001 ~ 9999"
+      },
+      {
+        "name": "Cool Egosword",
+        "group": "Lv. 9001 ~ 9999",
+        "level": "Lv. 9001 ~ 9999"
+      },
+      {
+        "name": "Great Egosword",
+        "group": "Lv. 9001 ~ 9999",
+        "level": "Lv. 9001 ~ 9999"
+      },
+      {
+        "name": "Red Gomgasal",
+        "group": "Lv. 9001 ~ 9999",
+        "level": "Lv. 9001 ~ 9999"
+      },
+      {
+        "name": "Blue Gomgasal",
+        "group": "Lv. 9001 ~ 9999",
+        "level": "Lv. 9001 ~ 9999"
+      },
+      {
+        "name": "Yellow Gomgasal",
+        "group": "Lv. 9001 ~ 9999",
+        "level": "Lv. 9001 ~ 9999"
+      },
+      {
+        "name": "Proactive Tyren",
+        "group": "Lv. 9001 ~ 9999",
+        "level": "Lv. 9001 ~ 9999"
+      },
+      {
+        "name": "Passionate Tyren",
+        "group": "Lv. 9001 ~ 9999",
+        "level": "Lv. 9001 ~ 9999"
+      },
+      {
+        "name": "Dedicated Tyren",
+        "group": "Lv. 9001 ~ 9999",
+        "level": "Lv. 9001 ~ 9999"
+      }
+    ],
+    "Garden of the Priring": [
+      {
+        "name": "Mutant Jewelring",
+        "group": "Mutant Monster",
+        "level": ""
+      }
+    ],
+    "Moon of the 16th": [
+      {
+        "name": "Ninja Guardian",
+        "group": "Lv. 41 ~ 60",
+        "level": "Lv. 41 ~ 60"
+      },
+      {
+        "name": "Tengu",
+        "group": "Lv. 41 ~ 60",
+        "level": "Lv. 41 ~ 60"
+      }
+    ],
+    "Monster Tower 110F": [
+      {
+        "name": "Tower Calamity Jane (Lv.120)",
+        "group": "Lv. 101 ~ 120",
+        "level": "Lv. 101 ~ 120"
+      }
+    ],
+    "Jiendia Park - Volcano": [
+      {
+        "name": "Cikaikos",
+        "group": "Lv. 181 ~ 200",
+        "level": "Lv. 181 ~ 200"
+      }
+    ],
+    "Choco Garden": [
+      {
+        "name": "Grape Ice Cream",
+        "group": "Lv. 221 ~ 240",
+        "level": "Lv. 221 ~ 240"
+      },
+      {
+        "name": "Strawberry Ice Cream",
+        "group": "Lv. 221 ~ 240",
+        "level": "Lv. 221 ~ 240"
+      },
+      {
+        "name": "Vegetable Fish Bread",
+        "group": "Lv. 221 ~ 240",
+        "level": "Lv. 221 ~ 240"
+      },
+      {
+        "name": "Green Tea Fish Bread",
+        "group": "Lv. 221 ~ 240",
+        "level": "Lv. 221 ~ 240"
+      },
+      {
+        "name": "Ice Fish Bread",
+        "group": "Lv. 221 ~ 240",
+        "level": "Lv. 221 ~ 240"
+      },
+      {
+        "name": "White Chocolate Breadman",
+        "group": "Lv. 221 ~ 240",
+        "level": "Lv. 221 ~ 240"
+      },
+      {
+        "name": "Sticky Rice Donut Breadman",
+        "group": "Lv. 221 ~ 240",
+        "level": "Lv. 221 ~ 240"
+      }
+    ],
+    "Heart of Reminiscence": [
+      {
+        "name": "Oblivious Liocat",
+        "group": "Lv. 2001 ~ 3000",
+        "level": "Lv. 2001 ~ 3000"
+      },
+      {
+        "name": "Joyful Knossos Golem",
+        "group": "Lv. 2001 ~ 3000",
+        "level": "Lv. 2001 ~ 3000"
+      },
+      {
+        "name": "Raging Knossos Golem",
+        "group": "Lv. 2001 ~ 3000",
+        "level": "Lv. 2001 ~ 3000"
+      },
+      {
+        "name": "Dull Knossos Golem",
+        "group": "Lv. 2001 ~ 3000",
+        "level": "Lv. 2001 ~ 3000"
+      },
+      {
+        "name": "Mana Homun",
+        "group": "Lv. 2001 ~ 3000",
+        "level": "Lv. 2001 ~ 3000"
+      },
+      {
+        "name": "Nakun Lancer",
+        "group": "Lv. 2001 ~ 3000",
+        "level": "Lv. 2001 ~ 3000"
       }
     ]
   }

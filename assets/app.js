@@ -428,6 +428,11 @@
   const conquestFilterLabel = $("conquest-filter-label");
   const conquestFilterClear = $("conquest-filter-clear");
   const conquestFilterGroups = $("conquest-filter-groups");
+  const monsterStatFilterToggle = $("monster-stat-filter-toggle");
+  const monsterStatFilterPopover = $("monster-stat-filter-popover");
+  const monsterStatFilterLabel = $("monster-stat-filter-label");
+  const monsterStatFilterClear = $("monster-stat-filter-clear");
+  const monsterStatFilterGroups = $("monster-stat-filter-groups");
 
   function conquestStatDescriptor(reward) {
     const text = String(reward || "").trim();
@@ -478,6 +483,61 @@
     if (!conquestFilterPopover || !conquestFilterToggle) return;
     conquestFilterPopover.classList.toggle("hidden", !open);
     conquestFilterToggle.setAttribute("aria-expanded", String(open));
+  }
+
+  function monsterIllustrationStatDescriptor(value) {
+    const text = String(value || "").trim();
+    if (!text) return null;
+    const parts = text.match(/^(.+?)\s*\+\s*[\d,.]+\s*%?\s*$/);
+    const name = (parts ? parts[1] : text).trim();
+    return name ? { name, key: normalize(name) } : null;
+  }
+
+  function buildMonsterIllustrationStatOptions(records) {
+    const choices = new Map();
+    for (const dungeon of records) {
+      for (const monster of monsterIllustrationsFor(dungeon.name)) {
+        for (const rawStat of monsterEntryStats(monster)) {
+          const stat = monsterIllustrationStatDescriptor(rawStat);
+          if (stat && !choices.has(stat.key)) choices.set(stat.key, stat);
+        }
+      }
+    }
+    return [...choices.values()].sort((a, b) => a.name.localeCompare(b.name));
+  }
+
+  const monsterIllustrationStatOptions = buildMonsterIllustrationStatOptions(dungeons);
+  if (monsterStatFilterGroups) {
+    monsterStatFilterGroups.innerHTML = monsterIllustrationStatOptions.map((stat) =>
+      '<label><input type="checkbox" value="' + esc(stat.key) + '"><span class="monster-stat-label">' + esc(stat.name) + '</span></label>'
+    ).join("") || '<p class="loot-filter-help">No Monster Illustration stats are available yet.</p>';
+  }
+  const monsterStatBoxes = [...document.querySelectorAll('#monster-stat-filter-groups input[type="checkbox"]')];
+
+  function selectedMonsterIllustrationStats() {
+    return new Set(monsterStatBoxes.filter((box) => box.checked).map((box) => box.value));
+  }
+
+  function dungeonMatchesMonsterIllustrationStats(dungeon, selected) {
+    return selected.size === 0 || monsterIllustrationsFor(dungeon.name).some((monster) =>
+      monsterEntryStats(monster).some((rawStat) => {
+        const stat = monsterIllustrationStatDescriptor(rawStat);
+        return stat && selected.has(stat.key);
+      })
+    );
+  }
+
+  function updateMonsterStatFilterLabel() {
+    if (!monsterStatFilterLabel) return;
+    const count = selectedMonsterIllustrationStats().size;
+    monsterStatFilterLabel.textContent = count ? 'Monster Illustration Stats (' + count + ')' : 'Monster Illustration Stats';
+    monsterStatFilterToggle?.classList.toggle("active", count > 0);
+  }
+
+  function setMonsterStatPopoverOpen(open) {
+    if (!monsterStatFilterPopover || !monsterStatFilterToggle) return;
+    monsterStatFilterPopover.classList.toggle("hidden", !open);
+    monsterStatFilterToggle.setAttribute("aria-expanded", String(open));
   }
 
   function selectedRanges() {
@@ -539,11 +599,13 @@
     const ranges = selectedRanges();
     const selectedLoot = selectedLootCategories();
     const selectedConquest = selectedConquestStats();
+    const selectedMonsterStats = selectedMonsterIllustrationStats();
     const completionStatus = $("completion-status")?.value || "all";
     const visible = dungeons.filter((dungeon) => {
       const category = categoryFor(dungeon.level);
       if (!ranges.has("all") && !ranges.has(category)) return false;
       if (!dungeonMatchesConquestStats(dungeon, selectedConquest)) return false;
+      if (!dungeonMatchesMonsterIllustrationStats(dungeon, selectedMonsterStats)) return false;
 
       if (completionStatus !== "all") {
         const overall = dungeonOverallState(dungeon);
@@ -816,6 +878,21 @@
     render();
   });
 
+  monsterStatFilterToggle?.addEventListener("click", () => {
+    setLootPopoverOpen(false);
+    setConquestPopoverOpen(false);
+    setMonsterStatPopoverOpen(monsterStatFilterToggle.getAttribute("aria-expanded") !== "true");
+  });
+  monsterStatBoxes.forEach((box) => box.addEventListener("change", () => {
+    updateMonsterStatFilterLabel();
+    render();
+  }));
+  monsterStatFilterClear?.addEventListener("click", () => {
+    monsterStatBoxes.forEach((box) => { box.checked = false; });
+    updateMonsterStatFilterLabel();
+    render();
+  });
+
   lootCategoryBoxes.forEach((box) => box.addEventListener("change", () => {
     updateLootFilterLabel();
     render();
@@ -832,6 +909,8 @@
         !event.target.closest("#loot-filter-toggle, #loot-filter-popover")) setLootPopoverOpen(false);
     if (conquestFilterPopover && !conquestFilterPopover.classList.contains("hidden") &&
         !event.target.closest("#conquest-filter-wrap")) setConquestPopoverOpen(false);
+    if (monsterStatFilterPopover && !monsterStatFilterPopover.classList.contains("hidden") &&
+        !event.target.closest("#monster-stat-filter-wrap")) setMonsterStatPopoverOpen(false);
   });
 
   document.addEventListener("keydown", (event) => {
@@ -843,6 +922,10 @@
     if (conquestFilterToggle?.getAttribute("aria-expanded") === "true") {
       setConquestPopoverOpen(false);
       conquestFilterToggle.focus();
+    }
+    if (monsterStatFilterToggle?.getAttribute("aria-expanded") === "true") {
+      setMonsterStatPopoverOpen(false);
+      monsterStatFilterToggle.focus();
     }
   });
 
@@ -858,6 +941,9 @@
     conquestStatBoxes.forEach((box) => { box.checked = false; });
     updateConquestFilterLabel();
     setConquestPopoverOpen(false);
+    monsterStatBoxes.forEach((box) => { box.checked = false; });
+    updateMonsterStatFilterLabel();
+    setMonsterStatPopoverOpen(false);
     expandedState.clear();
     render();
   });

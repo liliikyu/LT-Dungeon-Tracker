@@ -45,7 +45,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Jiendia",
       "continent": "Jiendia",
-      "wiki_order": 131
+      "wiki_order": 34
     },
     "Adrica": {
       "illustrations": [
@@ -88,7 +88,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Eastland",
       "continent": "Eastland",
-      "wiki_order": 814
+      "wiki_order": 103
     },
     "Aie Island": {
       "illustrations": [
@@ -131,7 +131,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Western Freios",
       "continent": "Freios",
-      "wiki_order": 855
+      "wiki_order": 113
     },
     "Aircraft Crash Site": {
       "illustrations": [
@@ -202,7 +202,20 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Freios",
       "continent": "Freios",
-      "wiki_order": 363
+      "wiki_order": 76
+    },
+    "Aircraft Crash Site 3": {
+      "illustrations": [
+        {
+          "name": "Mutant Mechapring",
+          "group": "",
+          "level": "",
+          "sourceField": "Aircraft Crash Site 3"
+        }
+      ],
+      "wiki_order": 1,
+      "region": "",
+      "continent": ""
     },
     "Aki City": {
       "illustrations": [
@@ -336,7 +349,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Freios",
       "continent": "Freios",
-      "wiki_order": 597
+      "wiki_order": 92
     },
     "Amalrune Desert": {
       "illustrations": [
@@ -379,7 +392,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Eastland",
       "continent": "Eastland",
-      "wiki_order": 783
+      "wiki_order": 100
     },
     "Ancient Forest": {
       "illustrations": [
@@ -439,7 +452,38 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Jiendia",
       "continent": "Jiendia",
-      "wiki_order": 84
+      "wiki_order": 22
+    },
+    "Aqua Garden": {
+      "illustrations": [
+        {
+          "name": "Lime Dragon",
+          "group": "Lv. 81 ~ 100",
+          "level": "Lv. 81 ~ 100",
+          "sourceField": "Aqua Garden"
+        },
+        {
+          "name": "Baby Earth Dragon",
+          "group": "Lv. 81 ~ 100",
+          "level": "Lv. 81 ~ 100",
+          "sourceField": "Aqua Garden"
+        },
+        {
+          "name": "Baby Wind Dragon",
+          "group": "Lv. 81 ~ 100",
+          "level": "Lv. 81 ~ 100",
+          "sourceField": "Aqua Garden"
+        },
+        {
+          "name": "Baby Water Dragon",
+          "group": "Lv. 81 ~ 100",
+          "level": "Lv. 81 ~ 100",
+          "sourceField": "Aqua Garden"
+        }
+      ],
+      "wiki_order": 29,
+      "region": "",
+      "continent": ""
     },
     "Aquarium": {
       "illustrations": [
@@ -482,7 +526,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Jiendia",
       "continent": "Jiendia",
-      "wiki_order": 192
+      "wiki_order": 47
     },
     "Arcadia": {
       "illustrations": [
@@ -552,7 +596,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Jiendia",
       "continent": "Jiendia",
-      "wiki_order": 28
+      "wiki_order": 13
     },
     "Aurora Forest": {
       "illustrations": [
@@ -616,7 +660,20 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Freios",
       "continent": "Freios",
-      "wiki_order": 484
+      "wiki_order": 87
+    },
+    "Aurora Forest 3": {
+      "illustrations": [
+        {
+          "name": "Mutant Specter",
+          "group": "",
+          "level": "",
+          "sourceField": "Aurora Forest 3"
+        }
+      ],
+      "wiki_order": 4,
+      "region": "",
+      "continent": ""
     },
     "Avalon": {
       "illustrations": [
@@ -660,7 +717,26 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Eastland",
       "continent": "Eastland",
-      "wiki_order": 847
+      "wiki_order": 111
+    },
+    "Base Snowfield": {
+      "illustrations": [
+        {
+          "name": "White Beetle G",
+          "group": "Lv. 81 ~ 100",
+          "level": "Lv. 81 ~ 100",
+          "sourceField": "Base Snowfield"
+        },
+        {
+          "name": "Shaggy",
+          "group": "Lv. 81 ~ 100",
+          "level": "Lv. 81 ~ 100",
+          "sourceField": "Base Snowfield"
+        }
+      ],
+      "wiki_order": 28,
+      "region": "",
+      "continent": ""
     },
     "Behemoth's Stomach": {
       "illustrations": [
@@ -730,7 +806,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Jiendia",
       "continent": "Jiendia",
-      "wiki_order": 77
+      "wiki_order": 21
     },
     "Bifrost": {
       "illustrations": [
@@ -773,7 +849,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Jiendia",
       "continent": "Jiendia",
-      "wiki_order": 236
+      "wiki_order": 52
     },
     "Bongolle Train": {
       "illustrations": [
@@ -815,7 +891,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Jiendia",
       "continent": "Jiendia",
-      "wiki_order": 180
+      "wiki_order": 45
     },
     "Burning City": {
       "illustrations": [
@@ -867,7 +943,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Eastland",
       "continent": "Eastland",
-      "wiki_order": 762
+      "wiki_order": 99
     },
     "Cherry Lake": {
       "illustrations": [
@@ -919,7 +995,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Jiendia",
       "continent": "Jiendia",
-      "wiki_order": 37
+      "wiki_order": 14
     },
     "Chunsik Castle": {
       "illustrations": [
@@ -962,7 +1038,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Jiendia",
       "continent": "Jiendia",
-      "wiki_order": 351
+      "wiki_order": 74
     },
     "Chunsik Land": {
       "illustrations": [
@@ -1005,7 +1081,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Jiendia",
       "continent": "Jiendia",
-      "wiki_order": 325
+      "wiki_order": 72
     },
     "Chunsik Tunnel": {
       "illustrations": [
@@ -1039,7 +1115,20 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Jiendia",
       "continent": "Jiendia",
-      "wiki_order": 318
+      "wiki_order": 71
+    },
+    "Collapsed Tower": {
+      "illustrations": [
+        {
+          "name": "Melted Container",
+          "group": "Lv. 181 ~ 200",
+          "level": "Lv. 181 ~ 200",
+          "sourceField": "Collapsed Tower"
+        }
+      ],
+      "wiki_order": 78,
+      "region": "",
+      "continent": ""
     },
     "Collapsed Tower (Vanaheimr)": {
       "illustrations": [
@@ -1116,7 +1205,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Jiendia",
       "continent": "Jiendia",
-      "wiki_order": 309
+      "wiki_order": 69
     },
     "Coral City": {
       "illustrations": [
@@ -1159,7 +1248,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Jiendia",
       "continent": "Jiendia",
-      "wiki_order": 742
+      "wiki_order": 98
     },
     "Coral Forest": {
       "illustrations": [
@@ -1238,7 +1327,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Freios",
       "continent": "Freios",
-      "wiki_order": 332
+      "wiki_order": 73
     },
     "Crystal Moon Forest": {
       "illustrations": [
@@ -1285,7 +1374,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Western Freios",
       "continent": "Freios",
-      "wiki_order": 863
+      "wiki_order": 115
     },
     "D-Labo": {
       "illustrations": [
@@ -1319,7 +1408,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Jiendia",
       "continent": "Jiendia",
-      "wiki_order": 259
+      "wiki_order": 56
     },
     "Dark Forest": {
       "illustrations": [
@@ -1362,7 +1451,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Jiendia",
       "continent": "Jiendia",
-      "wiki_order": 50
+      "wiki_order": 17
     },
     "Dark Moon Castle": {
       "illustrations": [
@@ -1451,7 +1540,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Jiendia",
       "continent": "Jiendia",
-      "wiki_order": 45
+      "wiki_order": 16
     },
     "Deborah Snowfield": {
       "illustrations": [
@@ -1503,7 +1592,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Eastland",
       "continent": "Eastland",
-      "wiki_order": 838
+      "wiki_order": 109
     },
     "Desert Area": {
       "illustrations": [
@@ -1564,7 +1653,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Jiendia",
       "continent": "Jiendia",
-      "wiki_order": 56
+      "wiki_order": 18
     },
     "Devil's Mountain": {
       "illustrations": [
@@ -1605,11 +1694,17 @@ window.LT_FIELD_DATA = {
           "stats": [
             "Basic Stats +6"
           ]
+        },
+        {
+          "name": "Ice Walker",
+          "group": "Lv. 201 ~ 220",
+          "level": "Lv. 201 ~ 220",
+          "sourceField": "Devil's Mountain"
         }
       ],
       "region": "Freios",
       "continent": "Freios",
-      "wiki_order": 509
+      "wiki_order": 89
     },
     "Doll Street": {
       "illustrations": [
@@ -1652,7 +1747,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Jiendia",
       "continent": "Jiendia",
-      "wiki_order": 692
+      "wiki_order": 96
     },
     "East El Anoir Plains": {
       "illustrations": [
@@ -1741,7 +1836,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Freios",
       "continent": "Freios",
-      "wiki_order": 247
+      "wiki_order": 55
     },
     "Egg Castle": {
       "illustrations": [
@@ -1798,11 +1893,17 @@ window.LT_FIELD_DATA = {
           "stats": [
             "Luck +3"
           ]
+        },
+        {
+          "name": "Giant Guliver",
+          "group": "Lv. 141 ~ 160",
+          "level": "Lv. 141 ~ 160",
+          "sourceField": "Egg Castle"
         }
       ],
       "region": "Jiendia",
       "continent": "Jiendia",
-      "wiki_order": 227
+      "wiki_order": 51
     },
     "Eidos The Sanctuary": {
       "illustrations": [
@@ -1841,7 +1942,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Freios",
       "continent": "Freios",
-      "wiki_order": 834
+      "wiki_order": 108
     },
     "El Anoir Mountains": {
       "illustrations": [
@@ -1957,7 +2058,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Freios",
       "continent": "Freios",
-      "wiki_order": 262
+      "wiki_order": 57
     },
     "Elysia": {
       "illustrations": [
@@ -2004,7 +2105,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Western Freios",
       "continent": "Freios",
-      "wiki_order": 867
+      "wiki_order": 116
     },
     "Empyrean": {
       "illustrations": [
@@ -2065,7 +2166,38 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Jiendia",
       "continent": "Jiendia",
-      "wiki_order": 165
+      "wiki_order": 38
+    },
+    "Factory": {
+      "illustrations": [
+        {
+          "name": "Qurot",
+          "group": "Lv. 181 ~ 200",
+          "level": "Lv. 181 ~ 200",
+          "sourceField": "Factory"
+        },
+        {
+          "name": "Pedestrian",
+          "group": "Lv. 181 ~ 200",
+          "level": "Lv. 181 ~ 200",
+          "sourceField": "Factory"
+        },
+        {
+          "name": "Pants",
+          "group": "Lv. 181 ~ 200",
+          "level": "Lv. 181 ~ 200",
+          "sourceField": "Factory"
+        },
+        {
+          "name": "Mermech",
+          "group": "Lv. 181 ~ 200",
+          "level": "Lv. 181 ~ 200",
+          "sourceField": "Factory"
+        }
+      ],
+      "wiki_order": 68,
+      "region": "",
+      "continent": ""
     },
     "Factory (City of Iron)": {
       "illustrations": [
@@ -2134,7 +2266,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Jiendia",
       "continent": "Jiendia",
-      "wiki_order": 12
+      "wiki_order": 9
     },
     "Floating City": {
       "illustrations": [
@@ -2186,7 +2318,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Freios",
       "continent": "Freios",
-      "wiki_order": 301
+      "wiki_order": 67
     },
     "Flower Valley": {
       "illustrations": [
@@ -2247,7 +2379,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Jiendia",
       "continent": "Jiendia",
-      "wiki_order": 267
+      "wiki_order": 59
     },
     "Foe Mansion": {
       "illustrations": [
@@ -2281,7 +2413,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Jiendia",
       "continent": "Jiendia",
-      "wiki_order": 72
+      "wiki_order": 20
     },
     "Forest Area": {
       "illustrations": [
@@ -2367,7 +2499,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Freios",
       "continent": "Freios",
-      "wiki_order": 379
+      "wiki_order": 77
     },
     "Glaston Admin Area": {
       "illustrations": [
@@ -2404,7 +2536,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Western Freios",
       "continent": "Freios",
-      "wiki_order": 891
+      "wiki_order": 122
     },
     "Hangar": {
       "illustrations": [
@@ -2438,7 +2570,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Jiendia",
       "continent": "Jiendia",
-      "wiki_order": 242
+      "wiki_order": 53
     },
     "Invernell Ruins": {
       "illustrations": [
@@ -2485,7 +2617,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Western Freios",
       "continent": "Freios",
-      "wiki_order": 879
+      "wiki_order": 119
     },
     "Jade Forest": {
       "illustrations": [
@@ -2564,7 +2696,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Freios",
       "continent": "Freios",
-      "wiki_order": 437
+      "wiki_order": 81
     },
     "Jude Capital": {
       "illustrations": [
@@ -2616,7 +2748,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Eastland",
       "continent": "Eastland",
-      "wiki_order": 616
+      "wiki_order": 93
     },
     "Jungle Area": {
       "illustrations": [
@@ -2699,7 +2831,32 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Jiendia",
       "continent": "Jiendia",
-      "wiki_order": 93
+      "wiki_order": 25
+    },
+    "Jungle Area Ktuka Ruins": {
+      "illustrations": [
+        {
+          "name": "Ubuntoo Sui",
+          "group": "Lv. 61 ~ 80",
+          "level": "Lv. 61 ~ 80",
+          "sourceField": "Jungle Area Ktuka Ruins"
+        },
+        {
+          "name": "Ubuntoo Chii",
+          "group": "Lv. 61 ~ 80",
+          "level": "Lv. 61 ~ 80",
+          "sourceField": "Jungle Area Ktuka Ruins"
+        },
+        {
+          "name": "Ubuntoo Huu",
+          "group": "Lv. 61 ~ 80",
+          "level": "Lv. 61 ~ 80",
+          "sourceField": "Jungle Area Ktuka Ruins"
+        }
+      ],
+      "wiki_order": 26,
+      "region": "",
+      "continent": ""
     },
     "Knossos Field": {
       "illustrations": [
@@ -2742,7 +2899,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Freios",
       "continent": "Freios",
-      "wiki_order": 843
+      "wiki_order": 110
     },
     "Ktuka Ruins": {
       "illustrations": [
@@ -2794,7 +2951,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Jiendia",
       "continent": "Jiendia",
-      "wiki_order": 101
+      "wiki_order": 27
     },
     "Ktuka Underworld": {
       "illustrations": [
@@ -2828,7 +2985,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Jiendia",
       "continent": "Jiendia",
-      "wiki_order": 126
+      "wiki_order": 32
     },
     "LaChouette Slums": {
       "illustrations": [
@@ -2872,7 +3029,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Western Freios",
       "continent": "Freios",
-      "wiki_order": 887
+      "wiki_order": 121
     },
     "Laran Road": {
       "illustrations": [
@@ -2919,7 +3076,50 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Western Freios",
       "continent": "Freios",
-      "wiki_order": 871
+      "wiki_order": 117
+    },
+    "Liliput": {
+      "illustrations": [
+        {
+          "name": "Liliput Airforce",
+          "group": "Lv. 141 ~ 160",
+          "level": "Lv. 141 ~ 160",
+          "sourceField": "Liliput"
+        },
+        {
+          "name": "Liliput Navy",
+          "group": "Lv. 141 ~ 160",
+          "level": "Lv. 141 ~ 160",
+          "sourceField": "Liliput"
+        },
+        {
+          "name": "Neo Liliput Navy",
+          "group": "Lv. 141 ~ 160",
+          "level": "Lv. 141 ~ 160",
+          "sourceField": "Liliput"
+        },
+        {
+          "name": "Circus Division",
+          "group": "Lv. 141 ~ 160",
+          "level": "Lv. 141 ~ 160",
+          "sourceField": "Liliput"
+        },
+        {
+          "name": "Neo Circus Division",
+          "group": "Lv. 141 ~ 160",
+          "level": "Lv. 141 ~ 160",
+          "sourceField": "Liliput"
+        },
+        {
+          "name": "Liliput Artillery",
+          "group": "Lv. 141 ~ 160",
+          "level": "Lv. 141 ~ 160",
+          "sourceField": "Liliput"
+        }
+      ],
+      "wiki_order": 50,
+      "region": "",
+      "continent": ""
     },
     "Liliput Field": {
       "illustrations": [
@@ -3014,7 +3214,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Western Freios",
       "continent": "Freios",
-      "wiki_order": 897
+      "wiki_order": 124
     },
     "Marin Island": {
       "illustrations": [
@@ -3075,7 +3275,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Freios",
       "continent": "Freios",
-      "wiki_order": 497
+      "wiki_order": 88
     },
     "Mistwood": {
       "illustrations": [
@@ -3133,11 +3333,59 @@ window.LT_FIELD_DATA = {
           "stats": [
             "Strength +2"
           ]
+        },
+        {
+          "name": "Tower Mountain Kong (Lv. 110)",
+          "group": "Lv. 101 ~ 120",
+          "level": "Lv. 101 ~ 120",
+          "sourceField": "Monster Tower"
+        },
+        {
+          "name": "Tower Calamity Jane (Lv. 120)",
+          "group": "Lv. 101 ~ 120",
+          "level": "Lv. 101 ~ 120",
+          "sourceField": "Monster Tower"
+        },
+        {
+          "name": "Tower Lavi Kong (Lv. 130)",
+          "group": "Lv. 121 ~ 140",
+          "level": "Lv. 121 ~ 140",
+          "sourceField": "Monster Tower"
+        },
+        {
+          "name": "Tower PPPPriring (Lv. 140)",
+          "group": "Lv. 121 ~ 140",
+          "level": "Lv. 121 ~ 140",
+          "sourceField": "Monster Tower"
+        },
+        {
+          "name": "Tower Mermech (Lv. 150)",
+          "group": "Lv. 141 ~ 160",
+          "level": "Lv. 141 ~ 160",
+          "sourceField": "Monster Tower"
+        },
+        {
+          "name": "Tower Rabana (Lv. 160)",
+          "group": "Lv. 141 ~ 160",
+          "level": "Lv. 141 ~ 160",
+          "sourceField": "Monster Tower"
+        },
+        {
+          "name": "Tower Cerberus (Lv. 190)",
+          "group": "Lv. 181 ~ 200",
+          "level": "Lv. 181 ~ 200",
+          "sourceField": "Monster Tower"
+        },
+        {
+          "name": "Tower Siam (Lv. 200)",
+          "group": "Lv. 181 ~ 200",
+          "level": "Lv. 181 ~ 200",
+          "sourceField": "Monster Tower"
         }
       ],
       "region": "Jiendia",
       "continent": "Jiendia",
-      "wiki_order": 281
+      "wiki_order": 63
     },
     "Monster Tree Hill": {
       "illustrations": [
@@ -3180,7 +3428,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Freios",
       "continent": "Freios",
-      "wiki_order": 810
+      "wiki_order": 102
     },
     "Moros": {
       "illustrations": [
@@ -3223,7 +3471,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Eastland",
       "continent": "Eastland",
-      "wiki_order": 822
+      "wiki_order": 105
     },
     "Mossy Temple": {
       "illustrations": [
@@ -3316,11 +3564,29 @@ window.LT_FIELD_DATA = {
           "stats": [
             "Maximum HP +50"
           ]
+        },
+        {
+          "name": "Grey Footprint Intensity Cat",
+          "group": "Lv. 181 ~ 200",
+          "level": "Lv. 181 ~ 200",
+          "sourceField": "Mossy Temple"
+        },
+        {
+          "name": "Ruined Octopus of Greedom",
+          "group": "Lv. 181 ~ 200",
+          "level": "Lv. 181 ~ 200",
+          "sourceField": "Mossy Temple"
+        },
+        {
+          "name": "Mossy Octopus of Greedom",
+          "group": "Lv. 181 ~ 200",
+          "level": "Lv. 181 ~ 200",
+          "sourceField": "Mossy Temple"
         }
       ],
       "region": "Jiendia",
       "continent": "Jiendia",
-      "wiki_order": 402
+      "wiki_order": 80
     },
     "Mountain Area": {
       "illustrations": [
@@ -3381,7 +3647,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Jiendia",
       "continent": "Jiendia",
-      "wiki_order": 19
+      "wiki_order": 10
     },
     "Mountain Cave": {
       "illustrations": [
@@ -3398,7 +3664,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Jiendia",
       "continent": "Jiendia",
-      "wiki_order": 26
+      "wiki_order": 11
     },
     "Mushroom Forest": {
       "illustrations": [
@@ -3459,7 +3725,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Freios",
       "continent": "Freios",
-      "wiki_order": 474
+      "wiki_order": 86
     },
     "Nightmare Village": {
       "illustrations": [
@@ -3529,7 +3795,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Jiendia",
       "continent": "Jiendia",
-      "wiki_order": 173
+      "wiki_order": 43
     },
     "North El Anoir Plains": {
       "illustrations": [
@@ -3608,7 +3874,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Freios",
       "continent": "Freios",
-      "wiki_order": 355
+      "wiki_order": 75
     },
     "Orca Beach": {
       "illustrations": [
@@ -3642,7 +3908,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Jiendia",
       "continent": "Jiendia",
-      "wiki_order": 89
+      "wiki_order": 23
     },
     "Orcarium": {
       "illustrations": [
@@ -3685,7 +3951,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Western Freios",
       "continent": "Freios",
-      "wiki_order": 859
+      "wiki_order": 114
     },
     "Oscar Road": {
       "illustrations": [
@@ -3722,7 +3988,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Western Freios",
       "continent": "Freios",
-      "wiki_order": 894
+      "wiki_order": 123
     },
     "Owl Castle": {
       "illustrations": [
@@ -3775,7 +4041,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Jiendia",
       "continent": "Jiendia",
-      "wiki_order": 168
+      "wiki_order": 39
     },
     "Phantom Ship": {
       "illustrations": [
@@ -3800,7 +4066,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Jiendia",
       "continent": "Jiendia",
-      "wiki_order": 92
+      "wiki_order": 24
     },
     "Phobos": {
       "illustrations": [
@@ -3843,7 +4109,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Eastland",
       "continent": "Eastland",
-      "wiki_order": 830
+      "wiki_order": 107
     },
     "Pneuma": {
       "illustrations": [
@@ -3891,6 +4157,37 @@ window.LT_FIELD_DATA = {
       "region": "Freios",
       "continent": "Freios",
       "wiki_order": 851
+    },
+    "Pneumia": {
+      "illustrations": [
+        {
+          "name": "Green Atmos",
+          "group": "Lv. 261 ~ 280",
+          "level": "Lv. 261 ~ 280",
+          "sourceField": "Pneumia"
+        },
+        {
+          "name": "Polite Aeuria",
+          "group": "Lv. 261 ~ 280",
+          "level": "Lv. 261 ~ 280",
+          "sourceField": "Pneumia"
+        },
+        {
+          "name": "Doctor Theoria",
+          "group": "Lv. 261 ~ 280",
+          "level": "Lv. 261 ~ 280",
+          "sourceField": "Pneumia"
+        },
+        {
+          "name": "Action Praxis",
+          "group": "Lv. 261 ~ 280",
+          "level": "Lv. 261 ~ 280",
+          "sourceField": "Pneumia"
+        }
+      ],
+      "wiki_order": 112,
+      "region": "",
+      "continent": ""
     },
     "Pyramid": {
       "illustrations": [
@@ -3960,7 +4257,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Jiendia",
       "continent": "Jiendia",
-      "wiki_order": 64
+      "wiki_order": 19
     },
     "Quartz Cave": {
       "illustrations": [
@@ -4057,7 +4354,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Freios",
       "continent": "Freios",
-      "wiki_order": 440
+      "wiki_order": 82
     },
     "Red Crop Field": {
       "illustrations": [
@@ -4082,7 +4379,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Jiendia",
       "continent": "Jiendia",
-      "wiki_order": 27
+      "wiki_order": 12
     },
     "Royal Dragon Palace": {
       "illustrations": [
@@ -4145,7 +4442,20 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Jiendia",
       "continent": "Jiendia",
-      "wiki_order": 469
+      "wiki_order": 85
+    },
+    "Royal Dragon Place 3": {
+      "illustrations": [
+        {
+          "name": "Mutant Ghost Warrior",
+          "group": "",
+          "level": "",
+          "sourceField": "Royal Dragon Place 3"
+        }
+      ],
+      "wiki_order": 3,
+      "region": "",
+      "continent": ""
     },
     "Salar Coast": {
       "illustrations": [
@@ -4179,7 +4489,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Western Freios",
       "continent": "Freios",
-      "wiki_order": 900
+      "wiki_order": 125
     },
     "Saurus Field": {
       "illustrations": [
@@ -4250,7 +4560,45 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Jiendia",
       "continent": "Jiendia",
-      "wiki_order": 114
+      "wiki_order": 30
+    },
+    "Scrap Valey Entrance": {
+      "illustrations": [
+        {
+          "name": "Cordless",
+          "group": "Lv. 161 ~ 180",
+          "level": "Lv. 161 ~ 180",
+          "sourceField": "Scrap Valey Entrance"
+        }
+      ],
+      "wiki_order": 60,
+      "region": "",
+      "continent": ""
+    },
+    "Scrap Valley Entrance": {
+      "illustrations": [
+        {
+          "name": "Cordless",
+          "group": "Lv. 161 ~ 180",
+          "level": "Lv. 161 ~ 180",
+          "sourceField": "Scrap Valley Entrance"
+        },
+        {
+          "name": "Diode",
+          "group": "Lv. 181 ~ 200",
+          "level": "Lv. 181 ~ 200",
+          "sourceField": "Scrap Valley Entrance"
+        },
+        {
+          "name": "MK5",
+          "group": "Lv. 181 ~ 200",
+          "level": "Lv. 181 ~ 200",
+          "sourceField": "Scrap Valley Entrance"
+        }
+      ],
+      "wiki_order": 42,
+      "region": "",
+      "continent": ""
     },
     "Scrap Valley Entrance /Exit (City of Iron)": {
       "illustrations": [
@@ -4312,6 +4660,31 @@ window.LT_FIELD_DATA = {
       "region": "Jiendia",
       "continent": "Jiendia",
       "wiki_order": 270
+    },
+    "Scrap Valley Exit": {
+      "illustrations": [
+        {
+          "name": "Linch",
+          "group": "Lv. 181 ~ 200",
+          "level": "Lv. 181 ~ 200",
+          "sourceField": "Scrap Valley Exit"
+        },
+        {
+          "name": "Big Belly",
+          "group": "Lv. 181 ~ 200",
+          "level": "Lv. 181 ~ 200",
+          "sourceField": "Scrap Valley Exit"
+        },
+        {
+          "name": "Orion",
+          "group": "Lv. 181 ~ 200",
+          "level": "Lv. 181 ~ 200",
+          "sourceField": "Scrap Valley Exit"
+        }
+      ],
+      "wiki_order": 70,
+      "region": "",
+      "continent": ""
     },
     "Snowfield": {
       "illustrations": [
@@ -4389,7 +4762,26 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Jiendia",
       "continent": "Jiendia",
-      "wiki_order": 245
+      "wiki_order": 54
+    },
+    "Soprano Snowfield": {
+      "illustrations": [
+        {
+          "name": "Ice Lady",
+          "group": "Lv. 101 ~ 120",
+          "level": "Lv. 101 ~ 120",
+          "sourceField": "Soprano Snowfield"
+        },
+        {
+          "name": "Selki",
+          "group": "Lv. 101 ~ 120",
+          "level": "Lv. 101 ~ 120",
+          "sourceField": "Soprano Snowfield"
+        }
+      ],
+      "wiki_order": 36,
+      "region": "",
+      "continent": ""
     },
     "South El Anoir Plains": {
       "illustrations": [
@@ -4477,7 +4869,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Freios",
       "continent": "Freios",
-      "wiki_order": 184
+      "wiki_order": 46
     },
     "Spooky Village": {
       "illustrations": [
@@ -4550,7 +4942,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Jiendia",
       "continent": "Jiendia",
-      "wiki_order": 42
+      "wiki_order": 15
     },
     "Star Dwarf Warehouse": {
       "illustrations": [
@@ -4584,7 +4976,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Freios",
       "continent": "Freios",
-      "wiki_order": 265
+      "wiki_order": 58
     },
     "Stardust Plains": {
       "illustrations": [
@@ -4645,7 +5037,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Freios",
       "continent": "Freios",
-      "wiki_order": 291
+      "wiki_order": 65
     },
     "Storm Watcher Ruins": {
       "illustrations": [
@@ -4743,7 +5135,51 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Freios",
       "continent": "Freios",
-      "wiki_order": 446
+      "wiki_order": 83
+    },
+    "Storm Watcher Ruins 3": {
+      "illustrations": [
+        {
+          "name": "Mutant Living Sword",
+          "group": "",
+          "level": "",
+          "sourceField": "Storm Watcher Ruins 3"
+        }
+      ],
+      "wiki_order": 2,
+      "region": "",
+      "continent": ""
+    },
+    "Sunsent Plains": {
+      "illustrations": [
+        {
+          "name": "Hungry Gnoll",
+          "group": "Lv. 181 ~ 200",
+          "level": "Lv. 181 ~ 200",
+          "sourceField": "Sunsent Plains"
+        },
+        {
+          "name": "Tough Gnoll",
+          "group": "Lv. 181 ~ 200",
+          "level": "Lv. 181 ~ 200",
+          "sourceField": "Sunsent Plains"
+        },
+        {
+          "name": "Cyber Carbuncle",
+          "group": "Lv. 181 ~ 200",
+          "level": "Lv. 181 ~ 200",
+          "sourceField": "Sunsent Plains"
+        },
+        {
+          "name": "Kingless Knight",
+          "group": "Lv. 181 ~ 200",
+          "level": "Lv. 181 ~ 200",
+          "sourceField": "Sunsent Plains"
+        }
+      ],
+      "wiki_order": 79,
+      "region": "",
+      "continent": ""
     },
     "Sunset Plains": {
       "illustrations": [
@@ -4831,7 +5267,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Freios",
       "continent": "Freios",
-      "wiki_order": 581
+      "wiki_order": 90
     },
     "Temple Interior": {
       "illustrations": [
@@ -4886,7 +5322,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Freios",
       "continent": "Freios",
-      "wiki_order": 585
+      "wiki_order": 91
     },
     "Temple of Pluton": {
       "illustrations": [
@@ -4991,7 +5427,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Jiendia",
       "continent": "Jiendia",
-      "wiki_order": 121
+      "wiki_order": 31
     },
     "Tiger Temple": {
       "illustrations": [
@@ -5064,7 +5500,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Jiendia",
       "continent": "Jiendia",
-      "wiki_order": 275
+      "wiki_order": 41
     },
     "Toad Hill": {
       "illustrations": [
@@ -5107,7 +5543,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Jiendia",
       "continent": "Jiendia",
-      "wiki_order": 162
+      "wiki_order": 37
     },
     "Toad Seashore": {
       "illustrations": [
@@ -5123,7 +5559,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Jiendia",
       "continent": "Jiendia",
-      "wiki_order": 146
+      "wiki_order": 35
     },
     "Treasure Beach": {
       "illustrations": [
@@ -5179,7 +5615,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Freios",
       "continent": "Freios",
-      "wiki_order": 621
+      "wiki_order": 94
     },
     "Twilight Cornfield": {
       "illustrations": [
@@ -5231,7 +5667,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Jiendia",
       "continent": "Jiendia",
-      "wiki_order": 464
+      "wiki_order": 84
     },
     "Undercity Construction": {
       "illustrations": [
@@ -5288,11 +5724,17 @@ window.LT_FIELD_DATA = {
           "stats": [
             "Elemental Resistance +20"
           ]
+        },
+        {
+          "name": "Gargoyle (Undercity Construction)",
+          "group": "Lv. 241 ~ 260",
+          "level": "Lv. 241 ~ 260",
+          "sourceField": "Undercity Construction"
         }
       ],
       "region": "Eastland",
       "continent": "Eastland",
-      "wiki_order": 801
+      "wiki_order": 101
     },
     "Underworld Canal": {
       "illustrations": [
@@ -5326,7 +5768,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Jiendia",
       "continent": "Jiendia",
-      "wiki_order": 177
+      "wiki_order": 44
     },
     "Underworld Cave": {
       "illustrations": [
@@ -5361,7 +5803,32 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Jiendia",
       "continent": "Jiendia",
-      "wiki_order": 11
+      "wiki_order": 8
+    },
+    "Vanaheimr": {
+      "illustrations": [],
+      "wiki_order": 1000000000,
+      "region": "",
+      "continent": ""
+    },
+    "Vanaheimr - Wailing Coast": {
+      "illustrations": [
+        {
+          "name": "Fragment of the Devil King",
+          "group": "Lv. 161 ~ 180",
+          "level": "Lv. 161 ~ 180",
+          "sourceField": "Vanaheimr - Wailing Coast"
+        },
+        {
+          "name": "Broken Soul",
+          "group": "Lv. 161 ~ 180",
+          "level": "Lv. 161 ~ 180",
+          "sourceField": "Vanaheimr - Wailing Coast"
+        }
+      ],
+      "wiki_order": 66,
+      "region": "",
+      "continent": ""
     },
     "Vayuna Canyon": {
       "illustrations": [
@@ -5408,7 +5875,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Western Freios",
       "continent": "Freios",
-      "wiki_order": 883
+      "wiki_order": 120
     },
     "Velfa Library": {
       "illustrations": [
@@ -5460,7 +5927,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Freios",
       "continent": "Freios",
-      "wiki_order": 289
+      "wiki_order": 64
     },
     "Vigrid": {
       "illustrations": [
@@ -5507,7 +5974,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Western Freios",
       "continent": "Freios",
-      "wiki_order": 875
+      "wiki_order": 118
     },
     "Wailing Coast": {
       "illustrations": [
@@ -5575,7 +6042,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Eastland",
       "continent": "Eastland",
-      "wiki_order": 721
+      "wiki_order": 97
     },
     "Webfoot Octopus Temple": {
       "illustrations": [
@@ -5671,7 +6138,20 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Jiendia",
       "continent": "Jiendia",
-      "wiki_order": 200
+      "wiki_order": 48
+    },
+    "Webfoot Octopus Temple 3": {
+      "illustrations": [
+        {
+          "name": "Mutant Webfoot",
+          "group": "",
+          "level": "",
+          "sourceField": "Webfoot Octopus Temple 3"
+        }
+      ],
+      "wiki_order": 0,
+      "region": "",
+      "continent": ""
     },
     "West El Anoir Plains": {
       "illustrations": [
@@ -5750,7 +6230,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Freios",
       "continent": "Freios",
-      "wiki_order": 203
+      "wiki_order": 49
     },
     "Whispering Hill": {
       "illustrations": [
@@ -5784,7 +6264,32 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Western Freios",
       "continent": "Freios",
-      "wiki_order": 903
+      "wiki_order": 126
+    },
+    "White Chapel": {
+      "illustrations": [
+        {
+          "name": "Creeper",
+          "group": "Lv. 161 ~ 180",
+          "level": "Lv. 161 ~ 180",
+          "sourceField": "White Chapel"
+        },
+        {
+          "name": "Operster",
+          "group": "Lv. 161 ~ 180",
+          "level": "Lv. 161 ~ 180",
+          "sourceField": "White Chapel"
+        },
+        {
+          "name": "Erazer",
+          "group": "Lv. 161 ~ 180",
+          "level": "Lv. 161 ~ 180",
+          "sourceField": "White Chapel"
+        }
+      ],
+      "wiki_order": 61,
+      "region": "",
+      "continent": ""
     },
     "White Chapel / White Chapel Alley": {
       "illustrations": [
@@ -5857,6 +6362,37 @@ window.LT_FIELD_DATA = {
       "continent": "Jiendia",
       "wiki_order": 271
     },
+    "White Chapel Alley": {
+      "illustrations": [
+        {
+          "name": "Fallen Star",
+          "group": "Lv. 161 ~ 180",
+          "level": "Lv. 161 ~ 180",
+          "sourceField": "White Chapel Alley"
+        },
+        {
+          "name": "Shadow Thief",
+          "group": "Lv. 161 ~ 180",
+          "level": "Lv. 161 ~ 180",
+          "sourceField": "White Chapel Alley"
+        },
+        {
+          "name": "Victoria",
+          "group": "Lv. 161 ~ 180",
+          "level": "Lv. 161 ~ 180",
+          "sourceField": "White Chapel Alley"
+        },
+        {
+          "name": "Little Blade Girl",
+          "group": "Lv. 161 ~ 180",
+          "level": "Lv. 161 ~ 180",
+          "sourceField": "White Chapel Alley"
+        }
+      ],
+      "wiki_order": 62,
+      "region": "",
+      "continent": ""
+    },
     "White Cole Canyon": {
       "illustrations": [
         {
@@ -5908,7 +6444,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Eastland",
       "continent": "Eastland",
-      "wiki_order": 631
+      "wiki_order": 95
     },
     "Xenadia Aqua Garden": {
       "illustrations": [
@@ -5976,7 +6512,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Jiendia",
       "continent": "Jiendia",
-      "wiki_order": 127
+      "wiki_order": 33
     },
     "Xenadia Earth Garden Ruins": {
       "illustrations": [
@@ -5993,6 +6529,19 @@ window.LT_FIELD_DATA = {
       "region": "Jiendia",
       "continent": "Jiendia",
       "wiki_order": 171
+    },
+    "Xenadia: Earth Garden Ruins": {
+      "illustrations": [
+        {
+          "name": "Banshee",
+          "group": "Lv. 101 ~ 120",
+          "level": "Lv. 101 ~ 120",
+          "sourceField": "Xenadia: Earth Garden Ruins"
+        }
+      ],
+      "wiki_order": 40,
+      "region": "",
+      "continent": ""
     },
     "Zerenis Hill": {
       "illustrations": [
@@ -6035,7 +6584,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Freios",
       "continent": "Freios",
-      "wiki_order": 818
+      "wiki_order": 104
     },
     "Zisk Plains": {
       "illustrations": [
@@ -6079,7 +6628,7 @@ window.LT_FIELD_DATA = {
       ],
       "region": "Eastland",
       "continent": "Eastland",
-      "wiki_order": 826
+      "wiki_order": 106
     }
   }
 };

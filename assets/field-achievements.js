@@ -1,6 +1,6 @@
 window.LT_FIELD_ACHIEVEMENTS = {
   "source": "https://latale.wiki.gg/wiki/Achievement",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "fields": {
     "Adrica": [
       {
@@ -358,6 +358,15 @@ window.LT_FIELD_ACHIEVEMENTS = {
         "category": "Explore",
         "objective": "Phobos",
         "notes": "Phobos 1 (4342,1375) · Dungeon List - *Lv. 1001 + - Flame's Cradle",
+        "points": 30
+      }
+    ],
+    "Pneuma": [
+      {
+        "name": "Pneuma",
+        "category": "Explore",
+        "objective": "Pneuma",
+        "notes": "Pneuma 2 (2448,168) · Quest - *Lv.1~ - Pneuma",
         "points": 30
       }
     ],

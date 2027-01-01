@@ -279,7 +279,7 @@
       target={name,illustrations:[],achievements:[],wikiOrder:Number.POSITIVE_INFINITY};
       mergedFields.set(name,target);
     }
-    target.achievements.push({...a,sourceField:name});
+    target.achievements.push({...a,sourceField:String(a.sourceField||a._sourceField||a.field||name).trim()});
     coveredExploreNames.add(normField(a.name));
   });
   const FIELD_LEVEL_FALLBACK={

@@ -47,7 +47,7 @@
       "Moros","Phobos","Jude Capital","Amarune Desert","Adrica","Under City Construction"
     ]
   };
-  const REGION_ORDER = ["Jiendia","Freios","Western Freios","Eastland","Exploration locations","Other / Unmapped"];
+  const REGION_ORDER = ["Jiendia","Freios","Western Freios","Eastland","Other / Unmapped"];
   const normRegionName=(v)=>String(v??"").toLowerCase().replace(/&/g,"and").replace(/[’']/g,"'").replace(/[^a-z0-9]+/g," ").trim();
   const REGION_LOOKUP = new Map();
   Object.entries(REGION_FIELDS).forEach(([region,names])=>names.forEach(name=>REGION_LOOKUP.set(normRegionName(name),region)));
@@ -165,7 +165,6 @@
     if(REGION_LOOKUP.has(spellingFixed)) return REGION_LOOKUP.get(spellingFixed);
     if(explicitAliases[spellingFixed]) return explicitAliases[spellingFixed];
 
-    if(EXPLORATION_SUPPLEMENT.some(a=>normRegionName(a.field)===raw)) return "Exploration locations";
     return "Other / Unmapped";
   }
   const load=(key)=>{try{const x=JSON.parse(localStorage.getItem(key)||"{}");return x&&typeof x==="object"?x:{}}catch{return {}}};

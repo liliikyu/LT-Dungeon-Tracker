@@ -7,7 +7,7 @@
   <link rel="icon" type="image/x-icon" href="favicon.ico?v=13.9.4.31">
   <link rel="shortcut icon" type="image/x-icon" href="favicon.ico?v=13.9.4.31">
   <title>Latale Fanmade Illustration Book</title>
-  <link rel="stylesheet" href="assets/styles.css?v=view-mode-3">
+  <link rel="stylesheet" href="assets/styles.css?v=view-mode-4">
   <style>
     .dungeon-conquest-inline-head {
       grid-template-columns: max-content minmax(0, 1fr);
@@ -53,7 +53,8 @@
       flex-wrap: wrap;
       gap: 8px;
     }
-    .dungeon-tracker-page .conquest-filter-wrap { position: static; }
+    .dungeon-tracker-page .conquest-filter-wrap,
+    .dungeon-tracker-page .monster-stat-filter-wrap { position: static; }
     .conquest-filter-groups {
       grid-template-columns: repeat(3, minmax(0, 1fr));
       max-height: min(52vh, 450px);
@@ -170,6 +171,16 @@
             <p class="loot-filter-help">Select multiple stats to show dungeons with any matching reward (OR).</p>
           </div>
         </div>
+        <div class="loot-filter-wrap monster-stat-filter-wrap" id="monster-stat-filter-wrap">
+          <button id="monster-stat-filter-toggle" class="loot-filter-toggle" type="button" aria-expanded="false" aria-controls="monster-stat-filter-popover">
+            <span id="monster-stat-filter-label">Monster Illustration Stats</span><span class="loot-filter-chevron" aria-hidden="true">▾</span>
+          </button>
+          <div id="monster-stat-filter-popover" class="loot-filter-popover hidden" role="dialog" aria-label="Monster Illustration stat filters">
+            <div class="loot-filter-popover-head"><strong>Monster Illustration Stats</strong><button id="monster-stat-filter-clear" class="loot-filter-clear" type="button">Clear</button></div>
+            <div id="monster-stat-filter-groups" class="loot-filter-groups monster-stat-filter-groups"></div>
+            <p class="loot-filter-help">Select multiple stats to show dungeons with any matching Monster Illustration stat (OR).</p>
+          </div>
+        </div>
       </div>
 
       <div class="legend" aria-label="Item labels">
@@ -257,7 +268,7 @@
         await loadScript(`assets/dungeon-unique-loot.js?ts=${stamp}`);
         await loadScript(`assets/dungeon-achievements.js?ts=${stamp}`);
         await loadScript(`assets/scenario-data.js?ts=${stamp}`);
-        await loadScript("assets/app.js?v=view-mode-2");
+        await loadScript("assets/app.js?v=view-mode-3");
       })();
     })();
   </script>

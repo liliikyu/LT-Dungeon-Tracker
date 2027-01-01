@@ -24,15 +24,6 @@ window.LT_EXPLORATION_SUPPLEMENT = [
     "targetDungeonId": "dng_19"
   },
   {
-    "field": "Selki Spa",
-    "name": "Ice Lady's Retirement",
-    "objective": "Enter Selki Spa / Enter Garden of Daydream",
-    "category": "Explore",
-    "notes": "Must enter Guild Boss and Spa crop rooms",
-    "points": 45,
-    "source": "https://latale.wiki.gg/wiki/Achievement"
-  },
-  {
     "field": "Valhalla",
     "name": "Jiendia Under My Skin",
     "objective": "Enter Shuttle Launch Site",

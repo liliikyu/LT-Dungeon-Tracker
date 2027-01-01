@@ -221,7 +221,7 @@
   }
   const rawEntries=Object.entries(DATA.fields||{}).map(([name,value])=>({
     name,
-    illustrations:(value.illustrations||[]).map(x=>typeof x==="string"?{name:x,group:"",level:"",sourceField:name}:{name:illustrationName(x),group:illustrationGroup(x),level:illustrationLevel(x),sourceField:sourceFieldOf(x,name)}).filter(x=>illustrationName(x)),
+    illustrations:(value.illustrations||[]).map(x=>typeof x==="string"?{name:x,group:"",level:"",sourceField:name}:{...x,name:illustrationName(x),group:illustrationGroup(x),level:illustrationLevel(x),sourceField:sourceFieldOf(x,name)}).filter(x=>illustrationName(x)),
     achievements:fieldAchievementsFor(name).map(a=>({...a,sourceField:name})),
     region:String(value.region||"").trim(),
     continent:String(value.continent||"").trim(),

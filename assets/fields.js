@@ -7,6 +7,20 @@
   const esc = (v) => String(v ?? "").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
   const THEME_KEY="lt-theme", WELCOME_SESSION_KEY="lt-welcome-seen-v1";
   const MONSTER_KEY="lt-field-monster-illustration-completion-v1" , ACH_KEY="lt-field-achievement-completion-v1";
+
+  const VIEW_MODE_KEY = "lt-illustration-view-mode-v1";
+  const viewModeButtons = [...document.querySelectorAll("[data-view-mode]")];
+  function applyViewMode(mode) {
+    const selected = mode === "detailed" ? "detailed" : "simplified";
+    document.body.classList.toggle("simplified-view", selected === "simplified");
+    viewModeButtons.forEach((button) => button.setAttribute("aria-pressed", String(button.dataset.viewMode === selected)));
+  }
+  applyViewMode(localStorage.getItem(VIEW_MODE_KEY));
+  viewModeButtons.forEach((button) => button.addEventListener("click", () => {
+    const selected = button.dataset.viewMode === "detailed" ? "detailed" : "simplified";
+    localStorage.setItem(VIEW_MODE_KEY, selected);
+    applyViewMode(selected);
+  }));
   const REGION_FIELDS = {
     "Jiendia": [
       "Forest Area","Ancient Forest","Temple of Pluton","Field Area","Underground Cave","Mountain Area","Arcadia",

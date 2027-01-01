@@ -292,11 +292,12 @@ def main():
   existing={}
   if OUTPUT.exists():
     text=OUTPUT.read_text(encoding='utf-8')
-    match=re.search(r'window\\.LT_FIELD_DATA\\s*=\\s*(\\{.*\\})\\s*;?\\s*
-if __name__=='__main__':main()
-,text,flags=re.S)
-    if match:
-      try:existing=json.loads(match.group(1))
+    prefix='window.LT_FIELD_DATA = '
+    start=text.find(prefix)
+    if start>=0:
+      payload=text[start+len(prefix):].strip()
+      if payload.endswith(';'):payload=payload[:-1]
+      try:existing=json.loads(payload)
       except json.JSONDecodeError:existing={}
   combined={}
   current=existing.get('fields',{})
@@ -321,6 +322,6 @@ if __name__=='__main__':main()
     target['continent']=target.get('continent') or value.get('continent','')
   fields=combined
   data={'source':existing.get('source',{k:v[1] for k,v in PAGES.items()}),'updated':date.today().isoformat(),'fields':dict(sorted(fields.items()))}
-  OUTPUT.write_text('window.LT_FIELD_DATA = '+json.dumps(data,ensure_ascii=False,indent=2)+';\n',encoding='utf-8')
+  OUTPUT.write_text('window.LT_FIELD_DATA = '+json.dumps(data,ensure_ascii=False,indent=2)+';'+chr(10),encoding='utf-8')
   print(f"Synced {len(fields)} fields, {sum(len(v['illustrations']) for v in fields.values())} illustrations")
 if __name__=='__main__':main()

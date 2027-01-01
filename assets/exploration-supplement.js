@@ -1,22 +1,27 @@
-// Additional exploration locations and instructions. Kept separate from wiki sync snapshots.
 window.LT_EXPLORATION_SUPPLEMENT = [
   {
-    "field": "Dragon's Lair",
+    "field": "Dragon Lair",
     "name": "Beginning the Scenario",
     "objective": "Enter Dragon's Lair",
     "category": "Explore",
     "notes": "Dungeon: Dragon's Lair 1 (428,1247) · Dungeon List - Lv.1~150",
     "points": 10,
-    "source": "https://latale.wiki.gg/wiki/Achievement"
+    "source": "https://latale.wiki.gg/wiki/Achievement",
+    "sourceField": "Dragon's Lair",
+    "legacyFieldName": "Dragon's Lair",
+    "targetDungeonId": "dng_1"
   },
   {
-    "field": "Hel's Door",
+    "field": "Hell's Door",
     "name": "Hel's Door",
     "objective": "Enter Hel's Door",
     "category": "Explore",
     "notes": "Dungeon: Hel's Door (420,887) · Dungeon List - Lv.151~199",
     "points": 25,
-    "source": "https://latale.wiki.gg/wiki/Achievement"
+    "source": "https://latale.wiki.gg/wiki/Achievement",
+    "sourceField": "Hel's Door",
+    "legacyFieldName": "Hel's Door",
+    "targetDungeonId": "dng_19"
   },
   {
     "field": "Selki Spa",
@@ -28,13 +33,16 @@ window.LT_EXPLORATION_SUPPLEMENT = [
     "source": "https://latale.wiki.gg/wiki/Achievement"
   },
   {
-    "field": "Shuttle Launch Site",
+    "field": "Valhalla",
     "name": "Jiendia Under My Skin",
     "objective": "Enter Shuttle Launch Site",
     "category": "Explore",
     "notes": "Shuttle Launch Site (727,623) · Dungeon List - Lv.1~150 - Valhalla, then enter Shuttle Launch Site",
     "points": 20,
-    "source": "https://latale.wiki.gg/wiki/Achievement"
+    "source": "https://latale.wiki.gg/wiki/Achievement",
+    "sourceField": "Shuttle Launch Site",
+    "legacyFieldName": "Shuttle Launch Site",
+    "targetDungeonId": "dng_17"
   },
   {
     "field": "City of Lilliput",
@@ -136,31 +144,38 @@ window.LT_EXPLORATION_SUPPLEMENT = [
     "source": "https://latale.wiki.gg/wiki/Achievement"
   },
   {
-    "field": "Glaston Central Plaza",
+    "field": "Glaston Admin Area",
     "name": "Glaston Central Plaza",
     "objective": "Glaston Central Plaza",
     "category": "Explore",
     "notes": "Northern Plaza (3217,927) · Town List - Freios [Western] - Glaston Central Plaza - Jump on tree besides Postman",
     "points": 30,
-    "source": "https://latale.wiki.gg/wiki/Achievement"
+    "source": "https://latale.wiki.gg/wiki/Achievement",
+    "sourceField": "Glaston Central Plaza",
+    "targetFieldId": "field_113"
   },
   {
-    "field": "Nidaros",
+    "field": "Salar Coast",
     "name": "Nidaros",
     "objective": "Nidros",
     "category": "Explore",
     "notes": "Enter Nidaros Village from Salar Coast 3. Climb the clock tower near the save stone, then jump toward the house at the far right. Trigger area near X 5067, Y 393.",
     "points": 30,
-    "source": "https://latale.wiki.gg/wiki/Achievement"
+    "source": "https://latale.wiki.gg/wiki/Achievement",
+    "sourceField": "Nidaros",
+    "targetFieldId": "field_116"
   },
   {
-    "field": "Debesys",
+    "field": "Rikimo Pelke",
     "name": "Debesys",
     "objective": "Debesys",
     "category": "Explore",
     "notes": "Enter the left portal in Rikimo Pelke to reach Debesys. Climb the house behind NPC Lashelis, then double-jump from the highest point of the roof. Trigger area near X 2067, Y 0.",
     "points": 30,
-    "source": "https://latale.wiki.gg/wiki/Achievement"
+    "source": "https://latale.wiki.gg/wiki/Achievement",
+    "sourceField": "Debesys",
+    "legacyFieldName": "Debesys",
+    "targetDungeonId": "dng_135"
   },
   {
     "field": "Mistwood",
@@ -178,6 +193,8 @@ window.LT_EXPLORATION_SUPPLEMENT = [
     "category": "Explore",
     "notes": "From Whispering Hill 2, enter Aether Road. Reach Aether Road 3 and move around X 3200, Y 220 to trigger the achievement.",
     "points": 30,
-    "source": "https://latale.info/75"
+    "source": "https://latale.info/75",
+    "sourceField": "Aether Road",
+    "targetFieldId": "field_119"
   }
 ];

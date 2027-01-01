@@ -416,16 +416,41 @@ def self_test() -> None:
     assert [entry["name"] for entry in parsed.get("Forgotten Garden", [])] == ["A", "B", "C"], parsed
 
 
+def merge_wiki_illustrations(parsed: dict[str, list[dict]], existing: dict) -> dict[str, list[dict]]:
+    """Keep tracker-enriched entries and append new official wiki illustrations."""
+    current = existing.get("dungeons", {})
+    merged: dict[str, list[dict]] = {}
+    if isinstance(current, dict):
+        for dungeon, entries in current.items():
+            if isinstance(entries, list):
+                merged[dungeon] = list(entries)
+
+    def key(entry) -> str:
+        name = entry.get("name", "") if isinstance(entry, dict) else entry
+        return re.sub(r"[^a-z0-9]+", " ", clean_text(str(name)).casefold()).strip()
+
+    for dungeon, entries in parsed.items():
+        bucket = merged.setdefault(dungeon, [])
+        seen = {key(entry) for entry in bucket if key(entry)}
+        for entry in entries:
+            entry_key = key(entry)
+            if entry_key and entry_key not in seen:
+                bucket.append(entry)
+                seen.add(entry_key)
+    return merged
+
+
 def main():
     self_test()
-    dungeons = parse_dungeons(fetch_html())
+    parsed = parse_dungeons(fetch_html())
     existing = read_existing()
+    dungeons = merge_wiki_illustrations(parsed, existing)
     if existing.get("dungeons") == dungeons:
         print(f"Monster Illustration list unchanged ({sum(map(len, dungeons.values()))} entries).")
         return
 
     data = {
-        "source": SOURCE,
+        "source": existing.get("source", SOURCE),
         "updated": date.today().isoformat(),
         "dungeons": dungeons,
     }

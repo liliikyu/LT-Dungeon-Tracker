@@ -4502,3 +4502,20 @@ html[data-theme="light"] .flag.legend-questing{
   #upgrade-tab-content .battle-stacked-material,
   #upgrade-tab-content .evolution-phase-material{grid-template-columns:66px minmax(0,1fr) auto}
 }
+
+
+.monster-stat-filter-groups {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  max-height: min(52vh, 450px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding-right: 4px;
+  gap: 0 12px;
+}
+.monster-stat-filter-groups .monster-stat-label { overflow-wrap: anywhere; }
+@media (max-width: 680px) {
+  .monster-stat-filter-groups { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 440px) {
+  .monster-stat-filter-groups { grid-template-columns: 1fr; }
+}

@@ -190,6 +190,8 @@ button,input{font:inherit}
 .flag.codex{border-color:#365487;background:var(--codex-bg);color:var(--codex)}
 .flag.title{border-color:#664488;background:var(--title-bg);color:var(--title)}
 .flag.badge5{border-color:#38694a;background:var(--badge5-bg);color:var(--badge5)}
+.flag.upcoming-change{border-color:#c77a29;background:#3c2816;color:#ffb45f}
+html[data-theme="light"] .flag.upcoming-change{border-color:#d69a55;background:#fff0df;color:#a95800}
 .column-empty{padding:8px 7px;color:#465367;font-size:11px;text-align:center}
 .no-items{padding:10px;color:var(--muted);font-size:12px}
 .card-note{padding:5px 8px;border-top:1px solid var(--line-soft);color:#718096;font-size:11px;background:#0f151f}

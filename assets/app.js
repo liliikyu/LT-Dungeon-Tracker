@@ -583,6 +583,10 @@
     return new Set(rangeBoxes.filter((box) => box.checked).map((box) => box.value));
   }
 
+  function hasDungeonConquest(dungeon) {
+    return Array.isArray(dungeon?.conquestRewards) && dungeon.conquestRewards.length > 0;
+  }
+
   function dungeonOverallState(dungeon) {
     const illustrations = monsterIllustrationsFor(dungeon.name);
     const titles = titleRecordsForDungeon(dungeon.name);
@@ -591,8 +595,8 @@
     const monsterDone = illustrations.filter((monster) => monsterCompletionState[monsterCompletionKey(dungeon.name, monster)] === true).length;
     const titleDone = titles.filter((title) => titleProgressState?.[title.id]?.complete === true).length;
     const achievementDone = achievements.filter((achievement) => achievementIsComplete(dungeon.name, achievement)).length;
-    const conquestTotal = 1;
-    const conquestDone = conquestCompletionState[conquestCompletionKey(dungeon.name)] === true ? 1 : 0;
+    const conquestTotal = hasDungeonConquest(dungeon) ? 1 : 0;
+    const conquestDone = conquestTotal && conquestCompletionState[conquestCompletionKey(dungeon.name)] === true ? 1 : 0;
     const total = illustrations.length + titles.length + achievements.length + conquestTotal;
     const done = monsterDone + titleDone + achievementDone + conquestDone;
     return { total, done, complete: total === 0 || done === total };
@@ -813,8 +817,9 @@
       const titleRecords = titleRecordsForDungeon(dungeon.name);
       const titleProgressState = loadTitleProgress();
       const completedTitles = titleRecords.filter((title) => titleProgressState?.[title.id]?.complete === true).length;
-      const conquestComplete = conquestCompletionState[conquestCompletionKey(dungeon.name)] === true;
-      const conquestTotal = 1;
+      const hasConquest = hasDungeonConquest(dungeon);
+      const conquestComplete = hasConquest && conquestCompletionState[conquestCompletionKey(dungeon.name)] === true;
+      const conquestTotal = hasConquest ? 1 : 0;
       const overallTotal = illustrations.length + titleRecords.length + achievements.length + conquestTotal;
       const overallDone = monsterDone + completedTitles + achievementDone + (conquestComplete ? 1 : 0);
       const overallPct = overallTotal ? Math.round((overallDone / overallTotal) * 100) : 100;
@@ -841,7 +846,7 @@
             <div class="dungeon-name">${esc(dungeon.name)}</div>
             ${meta ? `<span class="dungeon-meta-inline">${meta}</span>` : ""}
           </div>
-          <div class="dungeon-card-submeta"><span class="dungeon-conquest-card-status">Dungeon Conquest ${conquestComplete ? "✅" : "❌"}</span> · ${illustrations.length} ${illustrations.length > 1 ? "illustrations" : "illustration"} · ${achievements.length} ${achievements.length > 1 ? "achievements" : "achievement"} · ${titleCount} ${titleCount > 1 ? "titles" : "title"}</div>
+          <div class="dungeon-card-submeta">${hasConquest ? `<span class="dungeon-conquest-card-status">Dungeon Conquest ${conquestComplete ? "✅" : "❌"}</span> · ` : ""}${illustrations.length} ${illustrations.length > 1 ? "illustrations" : "illustration"} · ${achievements.length} ${achievements.length > 1 ? "achievements" : "achievement"} · ${titleCount} ${titleCount > 1 ? "titles" : "title"}</div>
         </div>
         <span class="dungeon-head-right">
           <span class="level-badge">${esc(displayLevel(dungeon.level))}</span>
@@ -853,7 +858,7 @@
       const rewardHtml = rewards.length
         ? rewards.map(esc).join(" · ")
         : '<span class="dungeon-conquest-reward-note">No conquest reward recorded.</span>';
-      const conquestSectionHtml = `<section class="unique-loot-section dungeon-conquest-inline">
+      const conquestSectionHtml = hasConquest ? `<section class="unique-loot-section dungeon-conquest-inline">
         <div class="unique-loot-head dungeon-conquest-inline-head">
           <label class="dungeon-conquest-check-row" data-conquest-key="${esc(conquestCompletionKey(dungeon.name))}">
             <input class="dungeon-conquest-check" type="checkbox" ${conquestComplete ? "checked" : ""} aria-label="Mark ${esc(dungeon.name)} Dungeon Conquest as completed">
@@ -861,7 +866,7 @@
           </label>
           <span class="unique-loot-items dungeon-conquest-rewards" aria-label="Dungeon Conquest stat rewards">${rewardHtml}</span>
         </div>
-      </section>`;
+      </section>` : "";
 
       const cardContentHtml = `
         ${overallHtml}
@@ -1021,10 +1026,11 @@
     const titleDone = titles.filter((title) => titleProgressState?.[title.id]?.complete === true).length;
     const achievements = achievementsFor(dungeon.name);
     const achievementDone = achievements.filter((achievement) => achievementIsComplete(dungeon.name, achievement)).length;
-    const conquestDone = conquestCompletionState[conquestCompletionKey(dungeon.name)] === true ? 1 : 0;
+    const hasConquest = hasDungeonConquest(dungeon);
+    const conquestDone = hasConquest && conquestCompletionState[conquestCompletionKey(dungeon.name)] === true ? 1 : 0;
     const conquestStatus = card.querySelector(".dungeon-conquest-card-status");
     if (conquestStatus) conquestStatus.textContent = `Dungeon Conquest ${conquestDone ? "✅" : "❌"}`;
-    const total = illustrations.length + titles.length + achievements.length + 1;
+    const total = illustrations.length + titles.length + achievements.length + (hasConquest ? 1 : 0);
     const done = monsterDone + titleDone + achievementDone + conquestDone;
     const pct = total ? Math.round((done / total) * 100) : 100;
     const row = card.querySelector("[data-overall-progress]");

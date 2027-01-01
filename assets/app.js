@@ -92,8 +92,16 @@
     const name = monsterEntryName(monster);
     const level = monsterEntryLevel(monster);
     const group = monsterEntryGroup(monster);
-    const tag = level || ((group === "Boss Monster" || group === "Mutant Monster") ? group : "");
+    const tag = level || ((group === "Boss Monster" || group === "Mutant Monster" || group === "SLv Boss Monster") ? group : "");
     return tag ? `${name} (${tag})` : name;
+  }
+
+  function monsterEntryStats(monster) {
+    if (!monster || typeof monster === "string") return [];
+    if (Array.isArray(monster.stats)) return monster.stats.map((stat) => String(stat || "").trim()).filter(Boolean);
+    return ["stat_1", "stat_2", "stat_3", "stat_4", "stat_5"]
+      .map((key) => String(monster[key] || "").trim())
+      .filter(Boolean);
   }
 
   function monsterCompletionKey(dungeonName, monsterName) {
@@ -574,9 +582,14 @@
         const label = monsterEntryLabel(monster);
         const key = monsterCompletionKey(dungeon.name, monster);
         const checked = monsterCompletionState[key] === true;
+        const stats = monsterEntryStats(monster);
+        const notes = typeof monster === "string" ? "" : String(monster?.notes || "").trim();
         return `<label class="monster-illustration-row${checked ? " completed" : ""}" data-monster-key="${esc(key)}">
           <input class="monster-check" type="checkbox" ${checked ? "checked" : ""} aria-label="Mark ${esc(name)} illustration as completed">
-          <span>${esc(label)}</span>
+          <span class="monster-entry-copy">
+            <span class="monster-entry-label">${esc(label)}</span>
+            ${stats.length ? `<span class="monster-entry-stats"${notes ? ` title="${esc(notes)}"` : ""}>${stats.map(esc).join(" · ")}</span>` : ""}
+          </span>
         </label>`;
       }).join("");
       const monsterSectionHtml = illustrations.length ? `<section class="monster-illustration-section">

@@ -28,6 +28,7 @@
   const UL = window.LT_DUNGEON_UNIQUE_LOOT || { dungeons: {} };
   const ACH = window.LT_DUNGEON_ACHIEVEMENTS || { dungeons: {} };
   const SCENARIO = window.LT_SCENARIO_DATA || { dungeons: {} };
+  const UPCOMING_ITEMS_BY_NAME = new Map((window.LT_UPCOMING_ITEMS || []).filter((item) => item?.itemName).map((item) => [normalize(item.itemName), item]));
 
   const VIEW_MODE_KEY = "lt-illustration-view-mode-v1";
   const viewModeButtons = [...document.querySelectorAll("[data-view-mode]")];
@@ -370,13 +371,14 @@
     const key = normalize(name.replace(/\s*\(event\)\s*$/i, ""));
     let item = items.find((entry) => normalize(entry.name.replace(/\s*\(event\)\s*$/i, "")) === key);
     if (!item) {
-      item = { name, titleMaterial: false, badge5Material: false, awakeningQuesting: false, legendQuesting: false };
+      item = { name, titleMaterial: false, badge5Material: false, awakeningQuesting: false, legendQuesting: false, upcomingChange: null };
       items.push(item);
     }
     item.titleMaterial = item.titleMaterial || Boolean(flags.titleMaterial);
     item.badge5Material = item.badge5Material || Boolean(flags.badge5Material);
     item.awakeningQuesting = item.awakeningQuesting || Boolean(flags.awakeningQuesting);
     item.legendQuesting = item.legendQuesting || Boolean(flags.legendQuesting);
+    item.upcomingChange = item.upcomingChange || UPCOMING_ITEMS_BY_NAME.get(normalize(cleanItemName(name))) || null;
   }
 
   function buildDungeonList() {
@@ -696,7 +698,8 @@
         item.titleMaterial ? '<span class="flag title" title="Used for a title">Title</span>' : "",
         item.badge5Material ? '<span class="flag badge5" title="Material used for Badge 5">Badge 5</span>' : "",
         item.awakeningQuesting ? '<span class="flag questing-tag awakening-questing" title="Awakening Questing">AQ</span>' : "",
-        item.legendQuesting ? '<span class="flag questing-tag legend-questing" title="Legend Questing">LQ</span>' : ""
+        item.legendQuesting ? '<span class="flag questing-tag legend-questing" title="Legend Questing">LQ</span>' : "",
+        item.upcomingChange ? '<span class="flag upcoming-change" title="Expected to be replaced in an upcoming update">Upcoming</span>' : ""
       ].join("");
 
       const renderGroup = (key, label) => {

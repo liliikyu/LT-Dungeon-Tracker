@@ -63,6 +63,29 @@
     localStorage.setItem(ACHIEVEMENT_COMPLETION_KEY, JSON.stringify(achievementCompletionState));
   }
 
+  const FIELD_ACHIEVEMENT_COMPLETION_KEY = "lt-field-achievement-completion-v1";
+  function loadFieldAchievementCompletion() {
+    try {
+      const raw = JSON.parse(localStorage.getItem(FIELD_ACHIEVEMENT_COMPLETION_KEY) || "{}");
+      return raw && typeof raw === "object" ? raw : {};
+    } catch {
+      return {};
+    }
+  }
+  const fieldAchievementCompletionState = loadFieldAchievementCompletion();
+
+  function achievementIsComplete(dungeonName, achievement) {
+    const key = achievementCompletionKey(dungeonName, achievement);
+    if (achievementCompletionState[key] === true) return true;
+    const legacyField = String(achievement?.legacyFieldName || "").trim();
+    if (!legacyField) return false;
+    const legacyKey = `${legacyField}::${achievement?.name || ""}::${achievement?.objective || ""}`;
+    if (fieldAchievementCompletionState[legacyKey] !== true) return false;
+    achievementCompletionState[key] = true;
+    saveAchievementCompletion();
+    return true;
+  }
+
   function loadTitleProgress() {
     try {
       const raw = JSON.parse(localStorage.getItem(TITLE_PROGRESS_KEY) || "{}");
@@ -469,7 +492,7 @@
     const achievements = achievementsFor(dungeon.name);
     const monsterDone = illustrations.filter((monster) => monsterCompletionState[monsterCompletionKey(dungeon.name, monster)] === true).length;
     const titleDone = titles.filter((title) => titleProgressState?.[title.id]?.complete === true).length;
-    const achievementDone = achievements.filter((achievement) => achievementCompletionState[achievementCompletionKey(dungeon.name, achievement)] === true).length;
+    const achievementDone = achievements.filter((achievement) => achievementIsComplete(dungeon.name, achievement)).length;
     const conquestTotal = 1;
     const conquestDone = conquestCompletionState[conquestCompletionKey(dungeon.name)] === true ? 1 : 0;
     const total = illustrations.length + titles.length + achievements.length + conquestTotal;
@@ -626,7 +649,7 @@
       </section>` : "";
 
       const achievements = achievementsFor(dungeon.name);
-      const achievementDone = achievements.filter((achievement) => achievementCompletionState[achievementCompletionKey(dungeon.name, achievement)] === true).length;
+      const achievementDone = achievements.filter((achievement) => achievementIsComplete(dungeon.name, achievement)).length;
       const achievementSectionHtml = achievements.length ? `<section class="dungeon-achievement-section">
         <div class="dungeon-achievement-head">
           <div class="dungeon-achievement-title"><span class="dungeon-achievement-heading">Achievement</span><span class="achievement-count">${achievements.length}</span></div>
@@ -634,7 +657,7 @@
         </div>
         <div class="dungeon-achievement-list">${achievements.map((achievement) => {
           const key = achievementCompletionKey(dungeon.name, achievement);
-          const checked = achievementCompletionState[key] === true;
+          const checked = achievementIsComplete(dungeon.name, achievement);
           return `<label class="dungeon-achievement-row${checked ? " completed" : ""}" data-achievement-key="${esc(key)}">
             <input class="achievement-check" type="checkbox" ${checked ? "checked" : ""} aria-label="Mark ${esc(achievement.name)} achievement as completed">
             <span class="dungeon-achievement-copy">
@@ -873,7 +896,7 @@
     const titles = titleRecordsForDungeon(dungeon.name);
     const titleDone = titles.filter((title) => titleProgressState?.[title.id]?.complete === true).length;
     const achievements = achievementsFor(dungeon.name);
-    const achievementDone = achievements.filter((achievement) => achievementCompletionState[achievementCompletionKey(dungeon.name, achievement)] === true).length;
+    const achievementDone = achievements.filter((achievement) => achievementIsComplete(dungeon.name, achievement)).length;
     const conquestDone = conquestCompletionState[conquestCompletionKey(dungeon.name)] === true ? 1 : 0;
     const conquestStatus = card.querySelector(".dungeon-conquest-card-status");
     if (conquestStatus) conquestStatus.textContent = `Dungeon Conquest ${conquestDone ? "✅" : "❌"}`;
@@ -949,7 +972,7 @@
       const dungeon = dungeons.find((entry) => normalize(entry.name) === dungeonKey);
       if (dungeon) {
         const achievements = achievementsFor(dungeon.name);
-        const done = achievements.filter((achievement) => achievementCompletionState[achievementCompletionKey(dungeon.name, achievement)] === true).length;
+        const done = achievements.filter((achievement) => achievementIsComplete(dungeon.name, achievement)).length;
         const progress = card.querySelector(".dungeon-achievement-progress");
         if (progress) progress.textContent = `Done ${done}/${achievements.length}`;
         updateDungeonOverall(card, dungeon);

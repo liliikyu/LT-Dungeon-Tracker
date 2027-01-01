@@ -54,40 +54,48 @@ window.LT_EXPLORATION_SUPPLEMENT = [
     "source": "https://latale.wiki.gg/wiki/Achievement"
   },
   {
-    "field": "Bridge of Merhen",
+    "field": "Snowfield",
     "name": "Beautiful Snow",
     "objective": "Enter Bridge of Merhen",
     "category": "Explore",
     "notes": "Bridge of Merhen (1759,799) · Quest - Lv.120~140 - City of Atlantis, then take portal to Snowfield",
     "points": 20,
-    "source": "https://latale.wiki.gg/wiki/Achievement"
+    "source": "https://latale.wiki.gg/wiki/Achievement",
+    "sourceField": "Bridge of Merhen",
+    "targetFieldId": "field_029"
   },
   {
-    "field": "City of Elias",
+    "field": "Field Area",
     "name": "Blind Spot",
     "objective": "Go to the Elias Tool Shop",
     "category": "Explore",
     "notes": "City of Elias (773,1253) · Quest - Lv.1~20 - City of Elias",
     "points": 40,
-    "source": "https://latale.wiki.gg/wiki/Achievement"
+    "source": "https://latale.wiki.gg/wiki/Achievement",
+    "sourceField": "City of Elias",
+    "targetFieldId": "field_004"
   },
   {
-    "field": "City of Atlantis",
+    "field": "Orca Beach",
     "name": "Wright Brothers",
     "objective": "Ride Nai's Apparatus",
     "category": "Explore",
     "notes": "Nai's Apparatus (400,479) · Quest - Lv.120~140 - City of Atlantis, then talk to Nai on the left and choose to warp to Toad Town",
     "points": 40,
-    "source": "https://latale.wiki.gg/wiki/Achievement"
+    "source": "https://latale.wiki.gg/wiki/Achievement",
+    "sourceField": "City of Atlantis",
+    "targetFieldId": "field_016"
   },
   {
-    "field": "Druid Ridge",
+    "field": "Mushroom Forest",
     "name": "New Discovery",
     "objective": "Discover the Druid Ridge",
     "category": "Explore",
     "notes": "Druid Ridge (306,1455) · Quest - Lv.200~220 - Druid Ridge",
     "points": 30,
-    "source": "https://latale.wiki.gg/wiki/Achievement"
+    "source": "https://latale.wiki.gg/wiki/Achievement",
+    "sourceField": "Druid Ridge",
+    "targetFieldId": "field_081"
   },
   {
     "field": "Jude Capital",
@@ -99,13 +107,15 @@ window.LT_EXPLORATION_SUPPLEMENT = [
     "source": "https://latale.wiki.gg/wiki/Achievement"
   },
   {
-    "field": "Lumen",
+    "field": "White Cole Canyon",
     "name": "The City of Hope?!",
     "objective": "Enter Lumen",
     "category": "Explore",
     "notes": "Lumen (1378,1495) · Quest - Lv.220~235 - Lumen",
     "points": 30,
-    "source": "https://latale.wiki.gg/wiki/Achievement"
+    "source": "https://latale.wiki.gg/wiki/Achievement",
+    "sourceField": "Lumen",
+    "targetFieldId": "field_089"
   },
   {
     "field": "Old Belos",
@@ -117,13 +127,15 @@ window.LT_EXPLORATION_SUPPLEMENT = [
     "source": "https://latale.wiki.gg/wiki/Achievement"
   },
   {
-    "field": "Tartaros",
+    "field": "Undercity Construction",
     "name": "Underworld City",
     "objective": "Enter Tartaros",
     "category": "Explore",
     "notes": "Tartaros (2730,1455) · Quest - *Lv.1~ - Tartaros",
     "points": 30,
-    "source": "https://latale.wiki.gg/wiki/Achievement"
+    "source": "https://latale.wiki.gg/wiki/Achievement",
+    "sourceField": "Tartaros",
+    "targetFieldId": "field_087"
   },
   {
     "field": "Knossos",

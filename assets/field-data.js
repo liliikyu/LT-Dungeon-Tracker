@@ -5315,7 +5315,7 @@ window.LT_FIELD_DATA = {
           "level": "Lv. 221 ~ 240",
           "sourceField": "Temple Interior",
           "stats": [
-            "Weapon Dual Attack +1",
+            "Dual Damage +1",
             "Elemental Intensity +1"
           ]
         }

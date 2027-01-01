@@ -136,8 +136,8 @@
   function normalizeMonsterIllustrationStats(values) {
     const result = values.map((value) => String(value || "").trim()).filter(Boolean);
     const pairs = [
-      { left: /^Minimum Attack\s+(.+)$/i, right: /^Maximum Attack\s+(.+)$/i, label: "Dual Attack" },
-      { left: /^Weapon Minimum Attack\s+(.+)$/i, right: /^Weapon Maximum Attack\s+(.+)$/i, label: "Dual Attack" },
+      { left: /^Minimum Attack\s+(.+)$/i, right: /^Maximum Attack\s+(.+)$/i, label: "Dual Damage" },
+      { left: /^Weapon Minimum Attack\s+(.+)$/i, right: /^Weapon Maximum Attack\s+(.+)$/i, label: "Dual Damage" },
       { left: /^Magic(?:al)? Back Attack Damage\s+(.+)$/i, right: /^Physical Back Attack Damage\s+(.+)$/i, label: "Dual Back Attack Damage" },
     ];
     for (const pair of pairs) {

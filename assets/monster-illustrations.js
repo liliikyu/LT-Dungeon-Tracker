@@ -8601,7 +8601,7 @@ window.LT_MONSTER_ILLUSTRATIONS = {
         "group": "SLv. 1 ~ 1000",
         "level": "SLv. 1 ~ 1000",
         "stats": [
-          "Dual Attack +1",
+          "Dual Damage +1",
           "Elemental Intensity +1"
         ]
       },
@@ -8838,7 +8838,7 @@ window.LT_MONSTER_ILLUSTRATIONS = {
         "group": "SLv. 1 ~ 1000",
         "level": "SLv. 1 ~ 1000",
         "stats": [
-          "Dual Attack +1",
+          "Dual Damage +1",
           "Elemental Intensity +1"
         ]
       },

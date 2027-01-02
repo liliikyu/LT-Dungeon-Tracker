@@ -2950,33 +2950,6 @@ window.LT_FIELD_DATA = {
           "stats": [
             "Magic +2"
           ]
-        },
-        {
-          "name": "Fairy Coa",
-          "group": "Lv. 181 ~ 200",
-          "level": "Lv. 181 ~ 200",
-          "sourceField": "Flower Valley",
-          "stats": [
-            "Magic +3"
-          ]
-        },
-        {
-          "name": "Fairy Oberon and Titania",
-          "group": "Lv. 181 ~ 200",
-          "level": "Lv. 181 ~ 200",
-          "sourceField": "Flower Valley",
-          "stats": [
-            "Strength +3"
-          ]
-        },
-        {
-          "name": "Fairy Mountain Kong",
-          "group": "Lv. 181 ~ 200",
-          "level": "Lv. 181 ~ 200",
-          "sourceField": "Flower Valley",
-          "stats": [
-            "Magic +3"
-          ]
         }
       ],
       "region": "Jiendia",

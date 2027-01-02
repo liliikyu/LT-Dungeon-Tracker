@@ -4521,3 +4521,9 @@ html[data-theme="light"] .flag.legend-questing{
 @media (max-width: 440px) {
   .monster-stat-filter-groups { grid-template-columns: 1fr; }
 }
+
+/* Fields: illustration level and stat filters share one responsive row. */
+.field-monster-stat-filter-row { position:relative; z-index:80; flex-wrap:wrap; gap:8px; }
+.field-monster-stat-filter-row .loot-filter-wrap { position:static; }
+.field-monster-stat-filter-row .loot-filter-popover { left:0; max-width:100%; box-sizing:border-box; }
+.field-monster-level-popover { width:min(450px,calc(100vw - 28px)); }

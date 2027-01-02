@@ -393,6 +393,31 @@
     return changed;
   }
   if(migrateFieldProgress(entries,monsters,achievements)){try{save()}catch{}}
+  // Build level groups directly from the displayed illustration records.
+  function fieldMonsterLevelGroup(entry){
+    for(const value of [illustrationGroup(entry),illustrationLevel(entry)]){
+      const match=value.match(/^(?:(SLv|Lv)\.?\s*)?(\d+)\s*[~–—-]\s*(\d+)$/i);
+      if(match){
+        const prefix=match[1]?.toLowerCase()==="slv"?"SLv.":"Lv.";
+        const from=Number(match[2]),to=Number(match[3]);
+        return {key:`${prefix} ${from} - ${to}`,label:`${prefix} ${from} - ${to}`,from,to,tier:prefix==="SLv."?1:0};
+      }
+    }
+    if(/^mutant monster$/i.test(illustrationGroup(entry)))return {key:"Mutant Monster",label:"Mutant Monster",from:0,to:0,tier:2};
+    return null;
+  }
+  const fieldMonsterLevelOptions=[...new Map(entries.flatMap(f=>f.illustrations.map(fieldMonsterLevelGroup).filter(Boolean)).map(level=>[level.key,level])).values()].sort((a,b)=>a.tier-b.tier||a.from-b.from||a.to-b.to);
+  const fieldMonsterLevelFilterToggle=$("field-monster-level-filter-toggle");
+  const fieldMonsterLevelFilterPopover=$("field-monster-level-filter-popover");
+  const fieldMonsterLevelFilterLabel=$("field-monster-level-filter-label");
+  const fieldMonsterLevelFilterClear=$("field-monster-level-filter-clear");
+  const fieldMonsterLevelFilterGroups=$("field-monster-level-filter-groups");
+  if(fieldMonsterLevelFilterGroups)fieldMonsterLevelFilterGroups.innerHTML=fieldMonsterLevelOptions.map(level=>`<label><input type="checkbox" value="${esc(level.key)}"><span class="monster-stat-label">${esc(level.label)}</span></label>`).join("")||'<p class="loot-filter-help">No illustration level groups are available yet.</p>';
+  const fieldMonsterLevelBoxes=[...document.querySelectorAll("#field-monster-level-filter-groups input[type=checkbox]")];
+  function selectedFieldMonsterLevels(){return new Set(fieldMonsterLevelBoxes.filter(box=>box.checked).map(box=>box.value))}
+  function updateFieldMonsterLevelFilterLabel(){if(!fieldMonsterLevelFilterLabel)return;const count=selectedFieldMonsterLevels().size;fieldMonsterLevelFilterLabel.textContent=count?`Monster Illustration Level (${count})`:"Monster Illustration Level";fieldMonsterLevelFilterToggle?.classList.toggle("active",count>0)}
+  function setFieldMonsterLevelPopoverOpen(open){if(!fieldMonsterLevelFilterPopover||!fieldMonsterLevelFilterToggle)return;fieldMonsterLevelFilterPopover.classList.toggle("hidden",!open);fieldMonsterLevelFilterToggle.setAttribute("aria-expanded",String(open))}
+  updateFieldMonsterLevelFilterLabel();
   const fieldMonsterStatDescriptor=(value)=>{
     const text=String(value??"").trim();
     if(!text)return null;
@@ -414,7 +439,12 @@
   if(fieldMonsterStatFilterGroups)fieldMonsterStatFilterGroups.innerHTML=fieldMonsterStatOptions.map(stat=>`<label><input type="checkbox" value="${esc(stat.key)}"><span class="monster-stat-label">${esc(stat.name)}</span></label>`).join("")||'<p class="loot-filter-help">No Monster Illustration stats are available yet.</p>';
   const fieldMonsterStatBoxes=[...document.querySelectorAll("#field-monster-stat-filter-groups input[type=checkbox]")];
   function selectedFieldMonsterStats(){return new Set(fieldMonsterStatBoxes.filter(box=>box.checked).map(box=>box.value))}
-  function fieldMatchesMonsterStats(field,selected){return selected.size===0||field.illustrations.some(entry=>illustrationStats(entry).flatMap(fieldMonsterStatDescriptors).some(stat=>selected.has(stat.key)))}
+  function fieldMatchesMonsterFilters(field,levels,selected){
+    if(!levels.size&&!selected.size)return true;
+    return field.illustrations.some(entry=>
+      (!levels.size||levels.has(fieldMonsterLevelGroup(entry)?.key))&&
+      (!selected.size||illustrationStats(entry).flatMap(fieldMonsterStatDescriptors).some(stat=>selected.has(stat.key))));
+  }
   function updateFieldMonsterStatFilterLabel(){if(!fieldMonsterStatFilterLabel)return;const count=selectedFieldMonsterStats().size;fieldMonsterStatFilterLabel.textContent=count?`Monster Illustration Stats (${count})`:"Monster Illustration Stats";fieldMonsterStatFilterToggle?.classList.toggle("active",count>0)}
   function setFieldMonsterStatPopoverOpen(open){if(!fieldMonsterStatFilterPopover||!fieldMonsterStatFilterToggle)return;fieldMonsterStatFilterPopover.classList.toggle("hidden",!open);fieldMonsterStatFilterToggle.setAttribute("aria-expanded",String(open))}
   updateFieldMonsterStatFilterLabel();
@@ -471,11 +501,12 @@
     const q=$("field-search").value.toLowerCase().trim();
     const regions=selectedRegions();
     const completionStatus=$("field-completion-status")?.value||"all";
+    const selectedMonsterLevels=selectedFieldMonsterLevels();
     const selectedMonsterStats=selectedFieldMonsterStats();
     const visible=entries.filter(f=>{
       const region=regionFor(f.name,f.region);
       if(!regions.has("all")&&!regions.has(region)) return false;
-      if(!fieldMatchesMonsterStats(f,selectedMonsterStats)) return false;
+      if(!fieldMatchesMonsterFilters(f,selectedMonsterLevels,selectedMonsterStats)) return false;
       if(completionStatus!=="all"){const s=stats(f),complete=s.total===0||s.done===s.total;if(completionStatus==="complete"&&!complete)return false;if(completionStatus==="incomplete"&&complete)return false;}
       return !q||[f.name,...(f.aliases||[]),...f.illustrations.flatMap(x=>[illustrationName(x),illustrationGroup(x)]),...f.achievements.flatMap(a=>[a.name,a.objective,a.notes])].join(" ").toLowerCase().includes(q);
     });
@@ -511,14 +542,19 @@
     if(!regionBoxes.some(item=>item.checked)&&allRegionBox) allRegionBox.checked=true;
     render();
   }));
-  fieldMonsterStatFilterToggle?.addEventListener("click",()=>setFieldMonsterStatPopoverOpen(fieldMonsterStatFilterToggle.getAttribute("aria-expanded")!=="true"));
+  fieldMonsterLevelFilterToggle?.addEventListener("click",()=>{const open=fieldMonsterLevelFilterToggle.getAttribute("aria-expanded")!=="true";setFieldMonsterStatPopoverOpen(false);setFieldMonsterLevelPopoverOpen(open)});
+  fieldMonsterLevelBoxes.forEach(box=>box.addEventListener("change",()=>{updateFieldMonsterLevelFilterLabel();render()}));
+  fieldMonsterLevelFilterClear?.addEventListener("click",()=>{fieldMonsterLevelBoxes.forEach(box=>{box.checked=false});updateFieldMonsterLevelFilterLabel();render()});
+  document.addEventListener("click",event=>{if(fieldMonsterLevelFilterPopover&&!fieldMonsterLevelFilterPopover.classList.contains("hidden")&&!event.target.closest("#field-monster-level-filter-wrap"))setFieldMonsterLevelPopoverOpen(false)});
+  document.addEventListener("keydown",event=>{if(event.key==="Escape"&&fieldMonsterLevelFilterToggle?.getAttribute("aria-expanded")==="true"){setFieldMonsterLevelPopoverOpen(false);fieldMonsterLevelFilterToggle.focus()}});
+  fieldMonsterStatFilterToggle?.addEventListener("click",()=>{const open=fieldMonsterStatFilterToggle.getAttribute("aria-expanded")!=="true";setFieldMonsterLevelPopoverOpen(false);setFieldMonsterStatPopoverOpen(open)});
   fieldMonsterStatBoxes.forEach(box=>box.addEventListener("change",()=>{updateFieldMonsterStatFilterLabel();render()}));
   fieldMonsterStatFilterClear?.addEventListener("click",()=>{fieldMonsterStatBoxes.forEach(box=>{box.checked=false});updateFieldMonsterStatFilterLabel();render()});
   document.addEventListener("click",event=>{if(fieldMonsterStatFilterPopover&&!fieldMonsterStatFilterPopover.classList.contains("hidden")&&!event.target.closest("#field-monster-stat-filter-wrap"))setFieldMonsterStatPopoverOpen(false)});
   document.addEventListener("keydown",event=>{if(event.key==="Escape"&&fieldMonsterStatFilterToggle?.getAttribute("aria-expanded")==="true"){setFieldMonsterStatPopoverOpen(false);fieldMonsterStatFilterToggle.focus()}});
   $("field-search").addEventListener("input",render);
   $("field-completion-status")?.addEventListener("change",render);
-  $("reset-field-filter").addEventListener("click",()=>{$("field-search").value="";if($("field-completion-status"))$("field-completion-status").value="all";chooseAllRegions();fieldMonsterStatBoxes.forEach(box=>{box.checked=false});updateFieldMonsterStatFilterLabel();setFieldMonsterStatPopoverOpen(false);render()});
+  $("reset-field-filter").addEventListener("click",()=>{$("field-search").value="";if($("field-completion-status"))$("field-completion-status").value="all";chooseAllRegions();fieldMonsterLevelBoxes.forEach(box=>{box.checked=false});updateFieldMonsterLevelFilterLabel();setFieldMonsterLevelPopoverOpen(false);fieldMonsterStatBoxes.forEach(box=>{box.checked=false});updateFieldMonsterStatFilterLabel();setFieldMonsterStatPopoverOpen(false);render()});
   $("expand-all-fields").addEventListener("click",()=>{const all=expanded.size===entries.length;expanded.clear();if(!all)entries.forEach(f=>expanded.add(f.name));render()});
   function updateProgress(){
     const allM=entries.flatMap(f=>f.illustrations.map(entry=>key(sourceFieldOf(entry,f.name),illustrationName(entry))));

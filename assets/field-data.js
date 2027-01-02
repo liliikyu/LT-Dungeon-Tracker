@@ -4600,13 +4600,13 @@ window.LT_FIELD_DATA = {
       "region": "",
       "continent": ""
     },
-    "Scrap Valley Entrance /Exit (City of Iron)": {
+    "Scrap Valley Entrance (City of Iron)": {
       "illustrations": [
         {
           "name": "Cordless",
           "group": "Lv. 161 ~ 180",
           "level": "Lv. 161 ~ 180",
-          "sourceField": "Scrap Valley Entrance /Exit (City of Iron)",
+          "sourceField": "Scrap Valley Entrance (City of Iron)",
           "stats": [
             "Magic +1"
           ]
@@ -4615,7 +4615,7 @@ window.LT_FIELD_DATA = {
           "name": "Diode",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "Scrap Valley Entrance /Exit (City of Iron)",
+          "sourceField": "Scrap Valley Entrance (City of Iron)",
           "stats": [
             "Strength +1"
           ]
@@ -4624,36 +4624,9 @@ window.LT_FIELD_DATA = {
           "name": "MK5",
           "group": "Lv. 181 ~ 200",
           "level": "Lv. 181 ~ 200",
-          "sourceField": "Scrap Valley Entrance /Exit (City of Iron)",
+          "sourceField": "Scrap Valley Entrance (City of Iron)",
           "stats": [
             "Stamina +1"
-          ]
-        },
-        {
-          "name": "Linch",
-          "group": "Lv. 181 ~ 200",
-          "level": "Lv. 181 ~ 200",
-          "sourceField": "Scrap Valley Entrance /Exit (City of Iron)",
-          "stats": [
-            "Strength +4"
-          ]
-        },
-        {
-          "name": "Big Belly",
-          "group": "Lv. 181 ~ 200",
-          "level": "Lv. 181 ~ 200",
-          "sourceField": "Scrap Valley Entrance /Exit (City of Iron)",
-          "stats": [
-            "Strength +4"
-          ]
-        },
-        {
-          "name": "Orion",
-          "group": "Lv. 181 ~ 200",
-          "level": "Lv. 181 ~ 200",
-          "sourceField": "Scrap Valley Entrance /Exit (City of Iron)",
-          "stats": [
-            "Strength +4"
           ]
         }
       ],
@@ -4685,6 +4658,40 @@ window.LT_FIELD_DATA = {
       "wiki_order": 70,
       "region": "",
       "continent": ""
+    },
+    "Scrap Valley Exit (City of Iron)": {
+      "illustrations": [
+        {
+          "name": "Linch",
+          "group": "Lv. 181 ~ 200",
+          "level": "Lv. 181 ~ 200",
+          "sourceField": "Scrap Valley Exit (City of Iron)",
+          "stats": [
+            "Strength +4"
+          ]
+        },
+        {
+          "name": "Big Belly",
+          "group": "Lv. 181 ~ 200",
+          "level": "Lv. 181 ~ 200",
+          "sourceField": "Scrap Valley Exit (City of Iron)",
+          "stats": [
+            "Strength +4"
+          ]
+        },
+        {
+          "name": "Orion",
+          "group": "Lv. 181 ~ 200",
+          "level": "Lv. 181 ~ 200",
+          "sourceField": "Scrap Valley Exit (City of Iron)",
+          "stats": [
+            "Strength +4"
+          ]
+        }
+      ],
+      "region": "Jiendia",
+      "continent": "Jiendia",
+      "wiki_order": 270
     },
     "Snowfield": {
       "illustrations": [
@@ -6629,6 +6636,608 @@ window.LT_FIELD_DATA = {
       "region": "Eastland",
       "continent": "Eastland",
       "wiki_order": 106
+    }
+  },
+  "fieldLocations": {
+    "Forest Area": {
+      "fieldId": "field_001",
+      "region": "Jiendia",
+      "continent": "Jiendia"
+    },
+    "Ancient Forest": {
+      "fieldId": "field_002",
+      "region": "Jiendia",
+      "continent": "Jiendia"
+    },
+    "Temple of Pluton": {
+      "fieldId": "field_003",
+      "region": "Jiendia",
+      "continent": "Jiendia"
+    },
+    "Field Area": {
+      "fieldId": "field_004",
+      "region": "Jiendia",
+      "continent": "Jiendia"
+    },
+    "Underworld Cave": {
+      "fieldId": "field_005",
+      "region": "Jiendia",
+      "continent": "Jiendia"
+    },
+    "Mountain Area": {
+      "fieldId": "field_006",
+      "region": "Jiendia",
+      "continent": "Jiendia"
+    },
+    "Mountain Cave": {
+      "fieldId": "field_007",
+      "region": "Jiendia",
+      "continent": "Jiendia"
+    },
+    "Red Crop Field": {
+      "fieldId": "field_008",
+      "region": "Jiendia",
+      "continent": "Jiendia"
+    },
+    "Arcadia": {
+      "fieldId": "field_009",
+      "region": "Jiendia",
+      "continent": "Jiendia"
+    },
+    "Cherry Lake": {
+      "fieldId": "field_010",
+      "region": "Jiendia",
+      "continent": "Jiendia"
+    },
+    "Dark Moon Castle": {
+      "fieldId": "field_011",
+      "region": "Jiendia",
+      "continent": "Jiendia"
+    },
+    "Desert Area": {
+      "fieldId": "field_012",
+      "region": "Jiendia",
+      "continent": "Jiendia"
+    },
+    "Pyramid": {
+      "fieldId": "field_013",
+      "region": "Jiendia",
+      "continent": "Jiendia"
+    },
+    "Dark Forest": {
+      "fieldId": "field_014",
+      "region": "Jiendia",
+      "continent": "Jiendia"
+    },
+    "Foe Mansion": {
+      "fieldId": "field_015",
+      "region": "Jiendia",
+      "continent": "Jiendia"
+    },
+    "Orca Beach": {
+      "fieldId": "field_016",
+      "region": "Jiendia",
+      "continent": "Jiendia"
+    },
+    "Jungle Area": {
+      "fieldId": "field_017",
+      "region": "Jiendia",
+      "continent": "Jiendia"
+    },
+    "Phantom Ship": {
+      "fieldId": "field_018",
+      "region": "Jiendia",
+      "continent": "Jiendia"
+    },
+    "Behemoth's Stomach": {
+      "fieldId": "field_019",
+      "region": "Jiendia",
+      "continent": "Jiendia"
+    },
+    "Ktuka Ruins": {
+      "fieldId": "field_020",
+      "region": "Jiendia",
+      "continent": "Jiendia"
+    },
+    "Ant Cave": {
+      "fieldId": "field_021",
+      "region": "Jiendia",
+      "continent": "Jiendia"
+    },
+    "Saurus Field": {
+      "fieldId": "field_022",
+      "region": "Jiendia",
+      "continent": "Jiendia"
+    },
+    "The Tallest Tree": {
+      "fieldId": "field_023",
+      "region": "Jiendia",
+      "continent": "Jiendia"
+    },
+    "Ktuka Underworld": {
+      "fieldId": "field_024",
+      "region": "Jiendia",
+      "continent": "Jiendia"
+    },
+    "Xenadia Aqua Garden": {
+      "fieldId": "field_025",
+      "region": "Jiendia",
+      "continent": "Jiendia"
+    },
+    "Xenadia Earth Garden Central Area": {
+      "fieldId": "field_026",
+      "region": "Jiendia",
+      "continent": "Jiendia"
+    },
+    "Xenadia Earth Garden Ruins": {
+      "fieldId": "field_027",
+      "region": "Jiendia",
+      "continent": "Jiendia"
+    },
+    "Abyss Ruins": {
+      "fieldId": "field_028",
+      "region": "Jiendia",
+      "continent": "Jiendia"
+    },
+    "Snowfield": {
+      "fieldId": "field_029",
+      "region": "Jiendia",
+      "continent": "Jiendia"
+    },
+    "Toad Seashore": {
+      "fieldId": "field_030",
+      "region": "Jiendia",
+      "continent": "Jiendia"
+    },
+    "Toad Hill": {
+      "fieldId": "field_031",
+      "region": "Jiendia",
+      "continent": "Jiendia"
+    },
+    "Empyrean": {
+      "fieldId": "field_032",
+      "region": "Jiendia",
+      "continent": "Jiendia"
+    },
+    "Spooky Village": {
+      "fieldId": "field_033",
+      "region": "Jiendia",
+      "continent": "Jiendia"
+    },
+    "Nightmare Village": {
+      "fieldId": "field_034",
+      "region": "Jiendia",
+      "continent": "Jiendia"
+    },
+    "Owl Castle": {
+      "fieldId": "field_035",
+      "region": "Jiendia",
+      "continent": "Jiendia"
+    },
+    "Aquarium": {
+      "fieldId": "field_036",
+      "region": "Jiendia",
+      "continent": "Jiendia"
+    },
+    "Underworld Canal": {
+      "fieldId": "field_037",
+      "region": "Jiendia",
+      "continent": "Jiendia"
+    },
+    "Bongolle Train": {
+      "fieldId": "field_038",
+      "region": "Jiendia",
+      "continent": "Jiendia"
+    },
+    "Monster Tower": {
+      "fieldId": "field_039",
+      "region": "Jiendia",
+      "continent": "Jiendia"
+    },
+    "Webfoot Octopus Temple": {
+      "fieldId": "field_040",
+      "region": "Jiendia",
+      "continent": "Jiendia"
+    },
+    "Liliput Field": {
+      "fieldId": "field_041",
+      "region": "Jiendia",
+      "continent": "Jiendia"
+    },
+    "Egg Castle": {
+      "fieldId": "field_042",
+      "region": "Jiendia",
+      "continent": "Jiendia"
+    },
+    "Bifrost": {
+      "fieldId": "field_043",
+      "region": "Jiendia",
+      "continent": "Jiendia"
+    },
+    "Hangar": {
+      "fieldId": "field_044",
+      "region": "Jiendia",
+      "continent": "Jiendia"
+    },
+    "Solar Farm": {
+      "fieldId": "field_045",
+      "region": "Jiendia",
+      "continent": "Jiendia"
+    },
+    "D-Labo": {
+      "fieldId": "field_046",
+      "region": "Jiendia",
+      "continent": "Jiendia"
+    },
+    "Flower Valley": {
+      "fieldId": "field_047",
+      "region": "Jiendia",
+      "continent": "Jiendia"
+    },
+    "White Chapel / White Chapel Alley": {
+      "fieldId": "field_048",
+      "region": "Jiendia",
+      "continent": "Jiendia"
+    },
+    "Tiger Temple": {
+      "fieldId": "field_049",
+      "region": "Jiendia",
+      "continent": "Jiendia"
+    },
+    "Scrap Valley Entrance (City of Iron)": {
+      "fieldId": "field_050",
+      "region": "Jiendia",
+      "continent": "Jiendia"
+    },
+    "Factory (City of Iron)": {
+      "fieldId": "field_051",
+      "region": "Jiendia",
+      "continent": "Jiendia"
+    },
+    "Mossy Temple": {
+      "fieldId": "field_052",
+      "region": "Jiendia",
+      "continent": "Jiendia"
+    },
+    "Chunsik Tunnel": {
+      "fieldId": "field_053",
+      "region": "Jiendia",
+      "continent": "Jiendia"
+    },
+    "Cookie Garden": {
+      "fieldId": "field_054",
+      "region": "Jiendia",
+      "continent": "Jiendia"
+    },
+    "Chunsik Land": {
+      "fieldId": "field_055",
+      "region": "Jiendia",
+      "continent": "Jiendia"
+    },
+    "Chunsik Castle": {
+      "fieldId": "field_056",
+      "region": "Jiendia",
+      "continent": "Jiendia"
+    },
+    "Twilight Cornfield": {
+      "fieldId": "field_057",
+      "region": "Jiendia",
+      "continent": "Jiendia"
+    },
+    "Royal Dragon Palace": {
+      "fieldId": "field_058",
+      "region": "Jiendia",
+      "continent": "Jiendia"
+    },
+    "Jude Capital": {
+      "fieldId": "field_059",
+      "region": "Eastland",
+      "continent": "Eastland"
+    },
+    "Doll Street": {
+      "fieldId": "field_060",
+      "region": "Jiendia",
+      "continent": "Jiendia"
+    },
+    "Coral City": {
+      "fieldId": "field_061",
+      "region": "Jiendia",
+      "continent": "Jiendia"
+    },
+    "South El Anoir Plains": {
+      "fieldId": "field_062",
+      "region": "Freios",
+      "continent": "Freios"
+    },
+    "West El Anoir Plains": {
+      "fieldId": "field_063",
+      "region": "Freios",
+      "continent": "Freios"
+    },
+    "East El Anoir Plains": {
+      "fieldId": "field_064",
+      "region": "Freios",
+      "continent": "Freios"
+    },
+    "El Anoir Mountains": {
+      "fieldId": "field_065",
+      "region": "Freios",
+      "continent": "Freios"
+    },
+    "Star Dwarf Warehouse": {
+      "fieldId": "field_066",
+      "region": "Freios",
+      "continent": "Freios"
+    },
+    "Velfa Library": {
+      "fieldId": "field_067",
+      "region": "Freios",
+      "continent": "Freios"
+    },
+    "Stardust Plains": {
+      "fieldId": "field_068",
+      "region": "Freios",
+      "continent": "Freios"
+    },
+    "Wailing Coast": {
+      "fieldId": "field_069",
+      "region": "Freios",
+      "continent": "Freios"
+    },
+    "Collapsed Tower (Vanaheimr)": {
+      "fieldId": "field_070",
+      "region": "Freios",
+      "continent": "Freios"
+    },
+    "Floating City": {
+      "fieldId": "field_071",
+      "region": "Freios",
+      "continent": "Freios"
+    },
+    "North El Anoir Plains": {
+      "fieldId": "field_072",
+      "region": "Freios",
+      "continent": "Freios"
+    },
+    "Aircraft Crash Site": {
+      "fieldId": "field_073",
+      "region": "Freios",
+      "continent": "Freios"
+    },
+    "Forgotten Fields": {
+      "fieldId": "field_074",
+      "region": "Freios",
+      "continent": "Freios"
+    },
+    "Sunset Plains": {
+      "fieldId": "field_075",
+      "region": "Freios",
+      "continent": "Freios"
+    },
+    "Coral Forest": {
+      "fieldId": "field_076",
+      "region": "Freios",
+      "continent": "Freios"
+    },
+    "Aurora Forest": {
+      "fieldId": "field_077",
+      "region": "Freios",
+      "continent": "Freios"
+    },
+    "Jade Forest": {
+      "fieldId": "field_078",
+      "region": "Freios",
+      "continent": "Freios"
+    },
+    "Storm Watcher Ruins": {
+      "fieldId": "field_079",
+      "region": "Freios",
+      "continent": "Freios"
+    },
+    "Quartz Cave": {
+      "fieldId": "field_080",
+      "region": "Freios",
+      "continent": "Freios"
+    },
+    "Mushroom Forest": {
+      "fieldId": "field_081",
+      "region": "Freios",
+      "continent": "Freios"
+    },
+    "Devil's Mountain": {
+      "fieldId": "field_082",
+      "region": "Freios",
+      "continent": "Freios"
+    },
+    "Marin Island": {
+      "fieldId": "field_083",
+      "region": "Freios",
+      "continent": "Freios"
+    },
+    "Treasure Beach": {
+      "fieldId": "field_084",
+      "region": "Freios",
+      "continent": "Freios"
+    },
+    "Amalrune Desert": {
+      "fieldId": "field_085",
+      "region": "Eastland",
+      "continent": "Eastland"
+    },
+    "Burning City": {
+      "fieldId": "field_086",
+      "region": "Eastland",
+      "continent": "Eastland"
+    },
+    "Undercity Construction": {
+      "fieldId": "field_087",
+      "region": "Eastland",
+      "continent": "Eastland"
+    },
+    "Waterlily Forest": {
+      "fieldId": "field_088",
+      "region": "Eastland",
+      "continent": "Eastland"
+    },
+    "White Cole Canyon": {
+      "fieldId": "field_089",
+      "region": "Eastland",
+      "continent": "Eastland"
+    },
+    "Temple Courtyard": {
+      "fieldId": "field_090",
+      "region": "Freios",
+      "continent": "Freios"
+    },
+    "Temple Interior": {
+      "fieldId": "field_091",
+      "region": "Freios",
+      "continent": "Freios"
+    },
+    "Aki City": {
+      "fieldId": "field_092",
+      "region": "Freios",
+      "continent": "Freios"
+    },
+    "Monster Tree Hill": {
+      "fieldId": "field_093",
+      "region": "Freios",
+      "continent": "Freios"
+    },
+    "Adrica": {
+      "fieldId": "field_094",
+      "region": "Eastland",
+      "continent": "Eastland"
+    },
+    "Zerenis Hill": {
+      "fieldId": "field_095",
+      "region": "Freios",
+      "continent": "Freios"
+    },
+    "Moros": {
+      "fieldId": "field_096",
+      "region": "Eastland",
+      "continent": "Eastland"
+    },
+    "Zisk Plains": {
+      "fieldId": "field_097",
+      "region": "Eastland",
+      "continent": "Eastland"
+    },
+    "Phobos": {
+      "fieldId": "field_098",
+      "region": "Eastland",
+      "continent": "Eastland"
+    },
+    "Eidos The Sanctuary": {
+      "fieldId": "field_099",
+      "region": "Freios",
+      "continent": "Freios"
+    },
+    "Deborah Snowfield": {
+      "fieldId": "field_100",
+      "region": "Eastland",
+      "continent": "Eastland"
+    },
+    "Knossos Field": {
+      "fieldId": "field_101",
+      "region": "Freios",
+      "continent": "Freios"
+    },
+    "Avalon": {
+      "fieldId": "field_102",
+      "region": "Eastland",
+      "continent": "Eastland"
+    },
+    "Pneuma": {
+      "fieldId": "field_103",
+      "region": "Freios",
+      "continent": "Freios"
+    },
+    "Aie Island": {
+      "fieldId": "field_104",
+      "region": "Western Freios",
+      "continent": "Freios"
+    },
+    "Orcarium": {
+      "fieldId": "field_105",
+      "region": "Western Freios",
+      "continent": "Freios"
+    },
+    "Crystal Moon Forest": {
+      "fieldId": "field_106",
+      "region": "Western Freios",
+      "continent": "Freios"
+    },
+    "Elysia": {
+      "fieldId": "field_107",
+      "region": "Western Freios",
+      "continent": "Freios"
+    },
+    "Laran Road": {
+      "fieldId": "field_108",
+      "region": "Western Freios",
+      "continent": "Freios"
+    },
+    "Vigrid": {
+      "fieldId": "field_109",
+      "region": "Western Freios",
+      "continent": "Freios"
+    },
+    "Invernell Ruins": {
+      "fieldId": "field_110",
+      "region": "Western Freios",
+      "continent": "Freios"
+    },
+    "Vayuna Canyon": {
+      "fieldId": "field_111",
+      "region": "Western Freios",
+      "continent": "Freios"
+    },
+    "LaChouette Slums": {
+      "fieldId": "field_112",
+      "region": "Western Freios",
+      "continent": "Freios"
+    },
+    "Glaston Admin Area": {
+      "fieldId": "field_113",
+      "region": "Western Freios",
+      "continent": "Freios"
+    },
+    "Oscar Road": {
+      "fieldId": "field_114",
+      "region": "Western Freios",
+      "continent": "Freios"
+    },
+    "Lindos, Sacred Place": {
+      "fieldId": "field_115",
+      "region": "Western Freios",
+      "continent": "Freios"
+    },
+    "Salar Coast": {
+      "fieldId": "field_116",
+      "region": "Western Freios",
+      "continent": "Freios"
+    },
+    "Whispering Hill": {
+      "fieldId": "field_117",
+      "region": "Western Freios",
+      "continent": "Freios"
+    },
+    "Mistwood": {
+      "fieldId": "field_118",
+      "region": "Eastland",
+      "continent": "Eastland"
+    },
+    "Aether Road": {
+      "fieldId": "field_119",
+      "region": "Western Freios",
+      "continent": "Freios"
+    },
+    "Scrap Valley Exit (City of Iron)": {
+      "fieldId": "field_120",
+      "region": "Jiendia",
+      "continent": "Jiendia"
     }
   }
 };

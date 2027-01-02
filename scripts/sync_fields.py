@@ -9,11 +9,47 @@ from __future__ import annotations
 from html.parser import HTMLParser
 from pathlib import Path
 from datetime import date
-import json,re,urllib.parse,urllib.request
+import csv,io,json,re,urllib.parse,urllib.request
 ROOT=Path(__file__).resolve().parents[1]
 OUTPUT=ROOT/'assets'/'field-data.js'
 API='https://latale.wiki.gg/api.php'
 PAGES={'monsters':('Monster_Illustrations','https://latale.wiki.gg/wiki/Monster_Illustrations')}
+SHEET_ID='15aKwZohEpEwa9fOOnrcqZvAQ-JdHrVLcRTKglM2g1EQ'
+FIELD_ID_GID='1694084361'
+
+
+def parse_field_locations(rows):
+  locations={}
+  ids=set()
+  for row in rows:
+    field_id=(row.get('field_id') or '').strip()
+    name=(row.get('field_name') or '').strip()
+    if not field_id or not name:
+      continue
+    if name in locations or field_id in ids:
+      raise RuntimeError(f'Duplicate field master row: {field_id} {name}')
+    ids.add(field_id)
+    locations[name]={
+      'fieldId':field_id,
+      'region':(row.get('field_region') or '').strip(),
+      'continent':(row.get('field_continent') or '').strip(),
+    }
+  if not locations:
+    raise RuntimeError('field_id returned no populated locations; existing snapshot preserved')
+  return locations
+
+
+def fetch_field_locations():
+  query=urllib.parse.urlencode({'format':'csv','gid':FIELD_ID_GID})
+  url=f'https://docs.google.com/spreadsheets/d/{SHEET_ID}/export?{query}'
+  request=urllib.request.Request(url,headers={'User-Agent':'LtDungeonTracker/1.0 (GitHub Pages sync)'})
+  with urllib.request.urlopen(request,timeout=60) as response:
+    rows=csv.DictReader(io.StringIO(response.read().decode('utf-8-sig')))
+    if not {'field_id','field_name','field_region','field_continent'}.issubset(rows.fieldnames or []):
+      raise RuntimeError('field_id headers missing; existing snapshot preserved')
+    return parse_field_locations(rows)
+
+
 def clean(v): return re.sub(r'\s+',' ',re.sub(r'\[[^\]]+\]','',v or '')).strip()
 
 MONSTER_NAME_FIXES={
@@ -255,6 +291,7 @@ def parse(html, with_category=False, with_group=False):
     return out
   return {k:list(dict.fromkeys(v)) for k,v in result.items()}
 def main():
+  field_locations=fetch_field_locations()
   monsters=parse(fetch(PAGES['monsters'][0]),with_group=True)
   if not monsters:raise RuntimeError('No field Monster Illustrations parsed; existing snapshot preserved')
 
@@ -321,7 +358,7 @@ def main():
     target['region']=target.get('region') or value.get('region','')
     target['continent']=target.get('continent') or value.get('continent','')
   fields=combined
-  data={'source':existing.get('source',{k:v[1] for k,v in PAGES.items()}),'updated':date.today().isoformat(),'fields':dict(sorted(fields.items()))}
+  data={'source':existing.get('source',{k:v[1] for k,v in PAGES.items()}),'updated':date.today().isoformat(),'fieldLocations':field_locations,'fields':dict(sorted(fields.items()))}
   OUTPUT.write_text('window.LT_FIELD_DATA = '+json.dumps(data,ensure_ascii=False,indent=2)+';'+chr(10),encoding='utf-8')
   print(f"Synced {len(fields)} fields, {sum(len(v['illustrations']) for v in fields.values())} illustrations")
 if __name__=='__main__':main()

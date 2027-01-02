@@ -7,7 +7,7 @@
   <link rel="icon" type="image/x-icon" href="favicon.ico?v=13.9.4.31">
   <link rel="shortcut icon" type="image/x-icon" href="favicon.ico?v=13.9.4.31">
   <title>Latale Fanmade Illustration Book</title>
-  <link rel="stylesheet" href="assets/styles.css?v=monster-stats-newline-1">
+  <link rel="stylesheet" href="assets/styles.css?v=field-illustration-level-1">
 </head>
 <body class="field-tracker-page simplified-view">
   <header class="topbar">
@@ -58,6 +58,16 @@
       </div>
       </div>
       <div class="loot-filter-row field-monster-stat-filter-row">
+        <div class="loot-filter-wrap monster-stat-filter-wrap" id="field-monster-level-filter-wrap">
+          <button id="field-monster-level-filter-toggle" class="loot-filter-toggle" type="button" aria-expanded="false" aria-controls="field-monster-level-filter-popover">
+            <span id="field-monster-level-filter-label">Monster Illustration Level</span><span class="loot-filter-chevron" aria-hidden="true">▾</span>
+          </button>
+          <div id="field-monster-level-filter-popover" class="loot-filter-popover field-monster-level-popover hidden" role="dialog" aria-label="Monster Illustration level filters">
+            <div class="loot-filter-popover-head"><strong>Monster Illustration Level</strong><button id="field-monster-level-filter-clear" class="loot-filter-clear" type="button">Clear</button></div>
+            <div id="field-monster-level-filter-groups" class="loot-filter-groups monster-stat-filter-groups"></div>
+            <p class="loot-filter-help">Select one or more level groups to show fields with matching illustrations.</p>
+          </div>
+        </div>
         <div class="loot-filter-wrap monster-stat-filter-wrap" id="field-monster-stat-filter-wrap">
           <button id="field-monster-stat-filter-toggle" class="loot-filter-toggle" type="button" aria-expanded="false" aria-controls="field-monster-stat-filter-popover">
             <span id="field-monster-stat-filter-label">Monster Illustration Stats</span><span class="loot-filter-chevron" aria-hidden="true">▾</span>
@@ -107,7 +117,7 @@
   <footer class="shell footer">Field locations sourced from the project Google Sheet · Illustration and achievement data include Wiki sources · Build v13.9.4.69 · Progress is stored in this browser.</footer>
   <script src="assets/global-header.js?v=20261229-plus"></script>
   <script>
-    (()=>{const stamp=Date.now();const load=(src)=>new Promise(resolve=>{const s=document.createElement('script');s.src=src;s.onload=s.onerror=resolve;document.body.appendChild(s);});(async()=>{await load(`assets/field-data.js?ts=${stamp}`);await load(`assets/field-achievements.js?ts=${stamp}`);await load(`assets/dungeon-achievements.js?ts=${stamp}`);await load(`assets/exploration-supplement.js?ts=${stamp}`);await load(`assets/fields.js?v=20270102-spreadsheet-field-locations`);})();})();
+    (()=>{const stamp=Date.now();const load=(src)=>new Promise(resolve=>{const s=document.createElement('script');s.src=src;s.onload=s.onerror=resolve;document.body.appendChild(s);});(async()=>{await load(`assets/field-data.js?ts=${stamp}`);await load(`assets/field-achievements.js?ts=${stamp}`);await load(`assets/dungeon-achievements.js?ts=${stamp}`);await load(`assets/exploration-supplement.js?ts=${stamp}`);await load(`assets/fields.js?v=20270102-illustration-level-filter`);})();})();
   </script>
 </body>
 </html>

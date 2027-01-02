@@ -36,9 +36,6 @@
       margin-left: 4px;
       vertical-align: middle;
     }
-    .dungeon-other-loot-columns {
-      grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr));
-    }
     .dungeon-tracker-page .title-summary-row .title-summary-label,
     .dungeon-tracker-page .dungeon-achievement-heading {
       color: var(--dungeon-heading-muted) !important;
@@ -268,7 +265,7 @@
         await loadScript(`assets/dungeon-achievements.js?ts=${stamp}`);
         await loadScript(`assets/scenario-data.js?ts=${stamp}`);
         await loadScript(`assets/upcoming-item-data.js?ts=${stamp}`);
-        await loadScript("assets/app.js?v=upcoming-gear-flags-1");
+        await loadScript("assets/app.js?v=20270102-unified-materials");
       })();
     })();
   </script>

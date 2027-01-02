@@ -5126,6 +5126,32 @@ window.LT_MONSTER_ILLUSTRATIONS = {
         "group": "SLv. 1 ~ 1000",
         "level": "SLv. 1 ~ 1000"
       }
+    ],
+    "TAID Flower Valley": [
+      {
+        "name": "Fairy Coa",
+        "group": "Lv. 181 ~ 200",
+        "level": "Lv. 181 ~ 200",
+        "stats": [
+          "Magic +3"
+        ]
+      },
+      {
+        "name": "Fairy Oberon and Titania",
+        "group": "Lv. 181 ~ 200",
+        "level": "Lv. 181 ~ 200",
+        "stats": [
+          "Strength +3"
+        ]
+      },
+      {
+        "name": "Fairy Mountain Kong",
+        "group": "Lv. 181 ~ 200",
+        "level": "Lv. 181 ~ 200",
+        "stats": [
+          "Magic +3"
+        ]
+      }
     ]
   }
 };

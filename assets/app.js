@@ -112,6 +112,26 @@
 
   const monsterCompletionState = loadMonsterCompletion();
 
+  // Move completion for the three illustrations formerly assigned to Flower Valley
+  // without affecting the remaining field illustrations or reviving unchecked rows.
+  try {
+    const fieldKey="lt-field-monster-illustration-completion-v1";
+    const fieldState=JSON.parse(localStorage.getItem(fieldKey)||"{}");
+    let moved=false;
+    for(const name of ["Fairy Coa","Fairy Oberon and Titania","Fairy Mountain Kong"]){
+      const oldKey="Flower Valley::"+name;
+      if(!Object.prototype.hasOwnProperty.call(fieldState,oldKey))continue;
+      if(fieldState[oldKey])monsterCompletionState[monsterCompletionKey("TAID Flower Valley",name)]=true;
+      delete fieldState[oldKey];
+      moved=true;
+    }
+    if(moved){
+      saveMonsterCompletion();
+      localStorage.setItem(fieldKey,JSON.stringify(fieldState));
+    }
+  } catch {}
+
+
   function monsterEntryName(monster) {
     return typeof monster === "string" ? monster : String(monster?.name || "");
   }

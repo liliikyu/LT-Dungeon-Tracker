@@ -1,6 +1,6 @@
 window.LT_FIELD_ACHIEVEMENTS = {
   "source": "https://latale.wiki.gg/wiki/Achievement",
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "fields": {
     "Adrica": [
       {

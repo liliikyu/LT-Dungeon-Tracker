@@ -2,7 +2,7 @@ window.LT_FIELD_DATA = {
   "source": {
     "monsters": "https://docs.google.com/spreadsheets/d/15aKwZohEpEwa9fOOnrcqZvAQ-JdHrVLcRTKglM2g1EQ/edit#gid=1838972912"
   },
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "fields": {
     "Abyss Ruins": {
       "illustrations": [

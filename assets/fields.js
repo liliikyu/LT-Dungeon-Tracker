@@ -238,49 +238,95 @@
   }
   const achKey=(field,achievement)=>`${field}::${achievement?.name||""}::${achievement?.objective||""}`;
 
-  function canonicalFieldName(name){
+  // Spreadsheet field_id is authoritative. Wiki spellings are lookup aliases,
+  // never separate cards. The fallback keeps older cached snapshots usable.
+  const fieldLocations=DATA.fieldLocations||Object.fromEntries(Object.entries(DATA.fields||{})
+    .filter(([,value])=>String(value.region||"").trim())
+    .map(([name,value])=>[name,{region:value.region,continent:value.continent}]));
+  const masterFieldNames=new Map(Object.keys(fieldLocations).map(name=>[normField(name),name]));
+  const FIELD_NAME_ALIASES={
+    "aqua garden":"Xenadia Aqua Garden",
+    "collapsed tower":"Collapsed Tower (Vanaheimr)",
+    "factory":"Factory (City of Iron)",
+    "liliput":"Liliput Field",
+    "lilliput":"Liliput Field",
+    "city of lilliput":"Liliput Field",
+    "pneumia":"Pneuma",
+    "pheuma":"Pneuma",
+    "sunsent plains":"Sunset Plains",
+    "vanaheimr wailing coast":"Wailing Coast",
+    "xenadia earth garden ruins":"Xenadia Earth Garden Ruins",
+    "base snowfield":"Snowfield",
+    "soprano snowfield":"Snowfield",
+    "base soprano snowfield":"Snowfield",
+    "scrap valey entrance":"Scrap Valley Entrance (City of Iron)",
+    "scrap valley entrance":"Scrap Valley Entrance (City of Iron)",
+    "scrap valley exit":"Scrap Valley Exit (City of Iron)",
+    "white chapel":"White Chapel / White Chapel Alley",
+    "white chapel alley":"White Chapel / White Chapel Alley",
+    "jungle area ktuka ruins":"Jungle Area",
+    "royal dragon place":"Royal Dragon Palace",
+    "knossos":"Knossos Field",
+    "amarune desert":"Amalrune Desert",
+    "air island":"Aie Island",
+    "oracrium":"Orcarium",
+    "invernel ruins":"Invernell Ruins",
+    "linlos sacred place":"Lindos, Sacred Place"
+  };
+  function canonicalFieldName(name,monsterName){
     const raw=normField(name);
-    const explicit={
-      "jungle area ktuka ruins":"Jungle Area",
-      "royal dragon place":"Royal Dragon Palace",
-      "base snowfield":"Base/Soprano Snowfield",
-      "soprano snowfield":"Base/Soprano Snowfield",
-      "scrap valey entrance":"Scrap Valley Entrance"
-    };
-    if(explicit[raw]) return explicit[raw];
-    // Wiki variants such as "Royal Dragon Palace 3" and
-    // "Webfoot Octopus Temple 3" belong to the main field card.
-    const base=String(name||"").replace(/\s+\d+$/,'').trim();
-    if(base && base!==name){
-      const baseRaw=normField(base);
-      if(explicit[baseRaw]) return explicit[baseRaw];
-      return base;
+    if(raw==="scrap valley entrance exit city of iron"){
+      const exit=/^(linch|big belly|orion|onion)$/i.test(String(monsterName||"").trim());
+      return masterFieldNames.get(normField(exit?"Scrap Valley Exit (City of Iron)":"Scrap Valley Entrance (City of Iron)"))||masterFieldNames.get(raw)||null;
     }
-    return name;
+    const baseRaw=raw.replace(/\s+\d+$/,"").trim();
+    return masterFieldNames.get(raw)
+      || masterFieldNames.get(normField(FIELD_NAME_ALIASES[raw]))
+      || masterFieldNames.get(baseRaw)
+      || masterFieldNames.get(normField(FIELD_NAME_ALIASES[baseRaw]))
+      || null;
+  }
+  const MONSTER_NAME_ALIASES={
+    "Liliput Field":{"liliput airforce":"lilliput airforce"},
+    "Scrap Valley Exit (City of Iron)":{"onion":"orion"},
+    "Webfoot Octopus Temple":{"mutant webfoot":"mutant webfoot octopus soldier"},
+    "Egg Castle":{"giant guliver":"giant gulliver"},
+    "Mossy Temple":{"grey footprint intensity cat":"grey footprint cat","ruined octopus of greedom":"ruined octopus of freedom","mossy octopus of greedom":"mossy octopus of freedom"},
+    "Undercity Construction":{"gargoyle undercity construction":"gargoyle"}
+  };
+  function monsterIdentity(field,name){
+    const raw=normField(name);
+    return MONSTER_NAME_ALIASES[field]?.[raw]||raw;
   }
   const rawEntries=Object.entries(DATA.fields||{}).map(([name,value])=>({
     name,
     illustrations:(value.illustrations||[]).map(x=>typeof x==="string"?{name:x,group:"",level:"",sourceField:name}:{...x,name:illustrationName(x),group:illustrationGroup(x),level:illustrationLevel(x),sourceField:sourceFieldOf(x,name)}).filter(x=>illustrationName(x)),
     achievements:fieldAchievementsFor(name).map(a=>({...a,sourceField:name})),
-    region:String(value.region||"").trim(),
-    continent:String(value.continent||"").trim(),
     wikiOrder:Number.isFinite(Number(value.wiki_order))?Number(value.wiki_order):Number.POSITIVE_INFINITY
   }));
-  const mergedFields=new Map();
+  const mergedFields=new Map(Object.entries(fieldLocations).map(([name,location])=>[name,{
+    name,illustrations:[],achievements:[],aliases:[],region:location.region,continent:location.continent,wikiOrder:Number.POSITIVE_INFINITY
+  }]));
   rawEntries.forEach(field=>{
     const name=canonicalFieldName(field.name);
-    let target=mergedFields.get(name);
-    if(!target){target={name,illustrations:[],achievements:[],region:field.region,continent:field.continent,wikiOrder:field.wikiOrder};mergedFields.set(name,target);}
-    target.region=target.region||field.region;
-    target.continent=target.continent||field.continent;
+    const target=mergedFields.get(name);
+    if(!target)return;
+    if(field.name!==name)target.aliases.push(field.name);
     target.wikiOrder=Math.min(target.wikiOrder,field.wikiOrder);
     field.illustrations.forEach(entry=>{
-      const k=normField(illustrationName(entry));
-      if(k&&!target.illustrations.some(x=>normField(illustrationName(x))===k)) target.illustrations.push(entry);
+      const k=monsterIdentity(name,illustrationName(entry));
+      if(!k)return;
+      const index=target.illustrations.findIndex(x=>monsterIdentity(name,illustrationName(x))===k);
+      if(index<0){target.illustrations.push(entry);return;}
+      const prev=target.illustrations[index];
+      // Prefer the sheet-enriched illustration; an older Wiki alias often has
+      // no bonuses. Keep a Wiki-only illustration if there is no matching row.
+      const score=x=>Number(illustrationStats(x).length>0)*2+Number(sourceFieldOf(x,name)===name);
+      if(score(entry)>score(prev))target.illustrations[index]=entry;
     });
     field.achievements.forEach(a=>{
       const k=`${normField(a?.name)}::${normField(a?.objective)}`;
-      if(!target.achievements.some(x=>`${normField(x?.name)}::${normField(x?.objective)}`===k)) target.achievements.push(a);
+      if(!target.achievements.some(x=>`${normField(x?.name)}::${normField(x?.objective)}`===k))target.achievements.push(a);
     });
   });
   // The wiki snapshots cover only achievements matched to tracked fields or dungeons.
@@ -299,11 +345,8 @@
     if(coveredExploreNames.has(normField(a.name)))return;
     const fieldName=supplementFieldAliases[a.field]||a.field;
     const name=canonicalFieldName(fieldName);
-    let target=mergedFields.get(name);
-    if(!target){
-      target={name,illustrations:[],achievements:[],wikiOrder:Number.POSITIVE_INFINITY};
-      mergedFields.set(name,target);
-    }
+    const target=mergedFields.get(name);
+    if(!target)return;
     target.achievements.push({...a,sourceField:String(a.sourceField||a._sourceField||a.field||name).trim()});
     coveredExploreNames.add(normField(a.name));
   });
@@ -318,6 +361,38 @@
       sortLevel:Number.isFinite(parsedLevel)?parsedLevel:(Number.isFinite(fallback)?fallback:Number.POSITIVE_INFINITY)
     };
   }).sort((a,b)=>a.sortLevel-b.sortLevel||a.wikiOrder-b.wikiOrder||a.name.localeCompare(b.name));
+  // Move completed checkmarks from legacy location/monster spellings to the
+  // surviving display row. OR the old and new status; remove only matched
+  // aliases so unchecking the merged row later cannot revive an old checkmark.
+  function migrateFieldProgress(records,monsterState,achievementState){
+    const monsterTargets=new Map(),achievementTargets=new Map();
+    for(const field of records){
+      for(const entry of field.illustrations){
+        monsterTargets.set(`${field.name}::${monsterIdentity(field.name,illustrationName(entry))}`,key(sourceFieldOf(entry,field.name),illustrationName(entry)));
+      }
+      for(const entry of field.achievements){
+        achievementTargets.set(`${field.name}::${normField(entry.name)}::${normField(entry.objective)}`,achKey(sourceFieldOf(entry,field.name),entry));
+      }
+    }
+    let changed=false;
+    for(const [state,targets,isMonster] of [[monsterState,monsterTargets,true],[achievementState,achievementTargets,false]]){
+      for(const [oldKey,checked] of Object.entries(state)){
+        const [oldField,...parts]=oldKey.split("::");
+        const field=canonicalFieldName(oldField,isMonster?parts.join("::"):null);
+        if(!field||!parts.length)continue;
+        const identity=isMonster
+          ? `${field}::${monsterIdentity(field,parts.join("::"))}`
+          : `${field}::${normField(parts[0])}::${normField(parts.slice(1).join("::"))}`;
+        const target=targets.get(identity);
+        if(!target||target===oldKey)continue;
+        if(checked)state[target]=true;
+        delete state[oldKey];
+        changed=true;
+      }
+    }
+    return changed;
+  }
+  if(migrateFieldProgress(entries,monsters,achievements)){try{save()}catch{}}
   const fieldMonsterStatDescriptor=(value)=>{
     const text=String(value??"").trim();
     if(!text)return null;
@@ -402,7 +477,7 @@
       if(!regions.has("all")&&!regions.has(region)) return false;
       if(!fieldMatchesMonsterStats(f,selectedMonsterStats)) return false;
       if(completionStatus!=="all"){const s=stats(f),complete=s.total===0||s.done===s.total;if(completionStatus==="complete"&&!complete)return false;if(completionStatus==="incomplete"&&complete)return false;}
-      return !q||[f.name,...f.illustrations.flatMap(x=>[illustrationName(x),illustrationGroup(x)]),...f.achievements.flatMap(a=>[a.name,a.objective,a.notes])].join(" ").toLowerCase().includes(q);
+      return !q||[f.name,...(f.aliases||[]),...f.illustrations.flatMap(x=>[illustrationName(x),illustrationGroup(x)]),...f.achievements.flatMap(a=>[a.name,a.objective,a.notes])].join(" ").toLowerCase().includes(q);
     });
     $("result-count").textContent=`${visible.length} field${visible.length===1?"":"s"}`;
     const grouped=new Map(REGION_ORDER.map(r=>[r,[]]));

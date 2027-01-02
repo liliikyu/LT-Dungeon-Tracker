@@ -357,6 +357,12 @@ def main():
     target['wiki_order']=min(target.get('wiki_order',10**9),value.get('wiki_order',10**9))
     target['region']=target.get('region') or value.get('region','')
     target['continent']=target.get('continent') or value.get('continent','')
+  # User-verified: these three illustrations belong to TAID Flower Valley.
+  taid_flower_monsters={'fairy coa','fairy oberon and titania','fairy mountain kong'}
+  for name,value in combined.items():
+    if re.fullmatch(r'Flower Valley(?:\s+\d+)?',name,flags=re.I):
+      value['illustrations']=[entry for entry in value.get('illustrations',[])
+                              if illustration_key(entry) not in taid_flower_monsters]
   fields=combined
   data={'source':existing.get('source',{k:v[1] for k,v in PAGES.items()}),'updated':date.today().isoformat(),'fieldLocations':field_locations,'fields':dict(sorted(fields.items()))}
   OUTPUT.write_text('window.LT_FIELD_DATA = '+json.dumps(data,ensure_ascii=False,indent=2)+';'+chr(10),encoding='utf-8')

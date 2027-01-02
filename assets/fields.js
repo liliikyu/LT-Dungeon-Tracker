@@ -393,20 +393,31 @@
     return changed;
   }
   if(migrateFieldProgress(entries,monsters,achievements)){try{save()}catch{}}
-  // Build level groups directly from the displayed illustration records.
+  // Match the in-game Illustration Book's fixed group order, including groups
+  // with no currently tracked field monsters.
+  const fieldMonsterLevelOptions=[
+    "Boss Monster","SLv Boss Monster","Mutant Monster",
+    ...Array.from({length:14},(_,i)=>"Lv. "+(i*20+1)+" ~ "+((i+1)*20)),
+    ...Array.from({length:10},(_,i)=>"* Lv "+(i*1000+1)+" ~ "+Math.min((i+1)*1000,9999)),
+    "SLv 1 ~ 1000"
+  ].map(label=>({key:label,label}));
+  const fieldMonsterLevelOptionsByKey=new Map(fieldMonsterLevelOptions.map(level=>[level.key,level]));
   function fieldMonsterLevelGroup(entry){
     for(const value of [illustrationGroup(entry),illustrationLevel(entry)]){
-      const match=value.match(/^(?:(SLv|Lv)\.?\s*)?(\d+)\s*[~–—-]\s*(\d+)$/i);
-      if(match){
-        const prefix=match[1]?.toLowerCase()==="slv"?"SLv.":"Lv.";
-        const from=Number(match[2]),to=Number(match[3]);
-        return {key:`${prefix} ${from} - ${to}`,label:`${prefix} ${from} - ${to}`,from,to,tier:prefix==="SLv."?1:0};
-      }
+      const group=String(value||"").trim();
+      const special=group.match(/^(?:(slv)\.?\s*)?boss\s+monster$/i);
+      if(special)return fieldMonsterLevelOptionsByKey.get(special[1]?"SLv Boss Monster":"Boss Monster");
+      if(/^mutant\s+monster$/i.test(group))return fieldMonsterLevelOptionsByKey.get("Mutant Monster");
+      const match=group.match(/^([*★☆]\s*)?(?:(SLv|Lv)\.?\s*)?([\d,]+)\s*[~～–—-]\s*([\d,]+)$/i);
+      if(!match)continue;
+      const from=Number(match[3].replace(/,/g,"")),to=Number(match[4].replace(/,/g,""));
+      const range=from+" ~ "+to;
+      const key=match[2]?.toLowerCase()==="slv"?"SLv "+range:match[1]||to>=1000?"* Lv "+range:"Lv. "+range;
+      const option=fieldMonsterLevelOptionsByKey.get(key);
+      if(option)return option;
     }
-    if(/^mutant monster$/i.test(illustrationGroup(entry)))return {key:"Mutant Monster",label:"Mutant Monster",from:0,to:0,tier:2};
     return null;
   }
-  const fieldMonsterLevelOptions=[...new Map(entries.flatMap(f=>f.illustrations.map(fieldMonsterLevelGroup).filter(Boolean)).map(level=>[level.key,level])).values()].sort((a,b)=>a.tier-b.tier||a.from-b.from||a.to-b.to);
   const fieldMonsterLevelFilterToggle=$("field-monster-level-filter-toggle");
   const fieldMonsterLevelFilterPopover=$("field-monster-level-filter-popover");
   const fieldMonsterLevelFilterLabel=$("field-monster-level-filter-label");

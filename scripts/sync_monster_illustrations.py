@@ -37,6 +37,8 @@ ALIASES = {
     "Phantom Ship": "Captain Johnny's Room",
     "Ktuka Underworld": "Heart of Ktuka",
     "Challenge Choco Garden": "TAID Choco Garden",
+    "Taid: Flower Valley": "TAID Flower Valley",
+    "TAID: Flower Valley": "TAID Flower Valley",
     "Taid: Dragon Garden": "TAID Dragon Garden",
     "TAID: Dragon Garden": "TAID Dragon Garden",
     "World Genesis": "World's Genesis",
@@ -58,6 +60,9 @@ DUNGEON_MONSTER_LEVEL_FIXES = {
     # In-game Illustration Book places the regular Invoke / Dragon Lair monsters
     # in the Lv. 21 ~ 40 group. The wiki HTML currently associates them with the
     # preceding Lv. 1 ~ 20 collapsible band.
+    ("TAID Flower Valley", "Fairy Coa"): "Lv. 181 ~ 200",
+    ("TAID Flower Valley", "Fairy Oberon and Titania"): "Lv. 181 ~ 200",
+    ("TAID Flower Valley", "Fairy Mountain Kong"): "Lv. 181 ~ 200",
     ("Dragon Lair", "Mabem"): "Lv. 21 ~ 40",
     ("Dragon Lair", "Mabem Soul"): "Lv. 21 ~ 40",
     ("Dragon Lair", "Sir Percival"): "Lv. 21 ~ 40",
@@ -66,6 +71,7 @@ DUNGEON_MONSTER_LEVEL_FIXES = {
 }
 
 KNOWN_DUNGEON_ILLUSTRATIONS = {
+    "TAID Flower Valley": ["Fairy Coa", "Fairy Oberon and Titania", "Fairy Mountain Kong"],
     "Acro Coffin": [
         "Drowsy Liocat", "Aquila Warrior", "Aquila Champion", "Wind Star Squirrel",
         "Snow Star Squirrel", "Lightning Star Squirrel", "Elixir Homun",
@@ -386,7 +392,7 @@ def parse_dungeons(html: str) -> dict[str, list[dict]]:
     for dungeon, monsters in KNOWN_DUNGEON_ILLUSTRATIONS.items():
         fixed = []
         for monster in monsters:
-            section = resolved_section(dungeon, monster)
+            section = DUNGEON_MONSTER_LEVEL_FIXES.get((dungeon, monster), resolved_section(dungeon, monster))
             level = section if re.match(r"^(?:S?Lv\.)", section or "", flags=re.I) else ""
             fixed.append({"name": monster, "group": section, "level": level})
         dungeons[dungeon] = fixed
@@ -437,6 +443,20 @@ def merge_wiki_illustrations(parsed: dict[str, list[dict]], existing: dict) -> d
             if entry_key and entry_key not in seen:
                 bucket.append(entry)
                 seen.add(entry_key)
+    # The user-confirmed TAID Flower Valley list is authoritative.
+    taid = "TAID Flower Valley"
+    verified = KNOWN_DUNGEON_ILLUSTRATIONS[taid]
+    stats = {"Fairy Coa": ["Magic +3"], "Fairy Oberon and Titania": ["Strength +3"],
+             "Fairy Mountain Kong": ["Magic +3"]}
+    existing_rows = {key(entry): entry for entry in merged.get(taid, [])}
+    merged[taid] = []
+    for name in verified:
+        level = DUNGEON_MONSTER_LEVEL_FIXES[(taid, name)]
+        entry = existing_rows.get(key(name))
+        record = dict(entry) if isinstance(entry, dict) else {}
+        record.update({"name": name, "group": level, "level": level})
+        record.setdefault("stats", stats[name])
+        merged[taid].append(record)
     return merged
 
 

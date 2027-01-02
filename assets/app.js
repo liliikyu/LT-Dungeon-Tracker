@@ -616,6 +616,29 @@
     return String(name || "").replace(/\s*\((?:Equipment|Event|ETC)\)\s*$/i, "").trim();
   }
 
+  function collectDungeonMaterials(items) {
+    // The same material can arrive from the drop table and the title/badge paths
+    // with different category suffixes. Merge only for display, keeping all flags.
+    const materials = new Map();
+    for (const item of items || []) {
+      if (itemType(item) === "equipment") continue;
+      const name = cleanItemName(item.name).replace(/\s*\((?:Consume|Other)\)\s*$/i, "").trim();
+      const key = normalize(name);
+      if (!key) continue;
+      let merged = materials.get(key);
+      if (!merged) {
+        merged = { ...item, name };
+        materials.set(key, merged);
+      } else {
+        for (const flag of ["titleMaterial", "badge5Material", "awakeningQuesting", "legendQuesting"]) {
+          merged[flag] = Boolean(merged[flag] || item[flag]);
+        }
+        merged.upcomingChange = merged.upcomingChange || item.upcomingChange || null;
+      }
+    }
+    return [...materials.values()];
+  }
+
   function updateProgressSummary() {
     let monsterTotal = 0;
     let monsterDone = 0;
@@ -687,12 +710,8 @@
         return 4;
       };
 
-      const grouped = { equipment: [], event: [], etc: [], other: [] };
-      const visibleItems = (dungeon.items || []);
-      for (const item of visibleItems) grouped[itemType(item)].push(item);
-      for (const group of Object.values(grouped)) {
-        group.sort((a, b) => itemPriority(a) - itemPriority(b) || cleanItemName(a.name).localeCompare(cleanItemName(b.name)));
-      }
+      const materials = collectDungeonMaterials(dungeon.items);
+      materials.sort((a, b) => itemPriority(a) - itemPriority(b) || a.name.localeCompare(b.name));
 
       const renderFlags = (item) => [
         item.titleMaterial ? '<span class="flag title" title="Used for a title">Title</span>' : "",
@@ -701,23 +720,6 @@
         item.legendQuesting ? '<span class="flag questing-tag legend-questing" title="Legend Questing">LQ</span>' : "",
         item.upcomingChange ? '<span class="flag upcoming-change" title="Expected to be replaced in an upcoming update">Upcoming</span>' : ""
       ].join("");
-
-      const renderGroup = (key, label) => {
-        const items = grouped[key];
-        const rows = items.length ? items.map((item) => {
-          const flags = renderFlags(item);
-          return `<li class="item-row">
-            <span class="item-main">
-              <span class="item-name">${esc(cleanItemName(item.name))}</span>
-            </span>
-            <span class="item-flags">${flags}</span>
-          </li>`;
-        }).join("") : '<li class="column-empty">—</li>';
-        return `<section class="item-column item-column-${key}">
-          <div class="item-column-head">${esc(label)}</div>
-          <ul class="item-list">${rows}</ul>
-        </section>`;
-      };
 
       const illustrations = monsterIllustrationsFor(dungeon.name);
       const monsterDone = illustrations.filter((monster) => monsterCompletionState[monsterCompletionKey(dungeon.name, monster)] === true).length;
@@ -777,14 +779,9 @@
       </section>` : "";
 
       const hasAnyItems = (dungeon.items || []).length > 0;
-      const materialSectionHtml = grouped.event.length ? `<section class="unique-loot-section dungeon-material-section">
-        <div class="unique-loot-head"><strong>Material</strong><span class="unique-loot-items">${grouped.event.map((item) => `<span class="material-loot-item">${esc(cleanItemName(item.name))}${renderFlags(item)}</span>`).join(" · ")}</span></div>
+      const materialSectionHtml = materials.length ? `<section class="unique-loot-section dungeon-material-section">
+        <div class="unique-loot-head"><strong>Material</strong><span class="unique-loot-items">${materials.map((item) => `<span class="material-loot-item">${esc(item.name)}${renderFlags(item)}</span>`).join(" · ")}</span></div>
       </section>` : "";
-      const remainingGroups = [["etc", "ETC"], ["other", "Other"]].filter(([key]) => grouped[key].length);
-      const columnsHtml = remainingGroups.length ? `
-        <div class="item-columns dungeon-other-loot-columns">
-          ${remainingGroups.map(([key, label]) => renderGroup(key, label)).join("")}
-        </div>` : "";
 
       const meta = dungeon.entriesPerDay ? `${esc(dungeon.entriesPerDay)} ${Number(dungeon.entriesPerDay) === 1 ? "entry" : "entries"}/day${dungeon.entryScope === "account" ? "/account" : ""}` : "";
       const titleOverride = DUNGEON_TITLE_OVERRIDES[normalize(dungeon.name)];
@@ -836,10 +833,7 @@
         <span class="summary-progress"><strong>Done</strong> ${monsterDone}/${illustrations.length}</span>
       </div>`;
       const summaryHtml = `<div class="dungeon-summary" aria-hidden="${isExpanded ? "true" : "false"}">
-        <span><strong>Equipment</strong> ${grouped.equipment.length}</span>
-        <span><strong>Event</strong> ${grouped.event.length}</span>
-        <span><strong>ETC</strong> ${grouped.etc.length}</span>
-        <span><strong>Other</strong> ${grouped.other.length}</span>
+        <span><strong>Material</strong> ${materials.length}</span>
       </div>`;
 
 
@@ -875,7 +869,7 @@
         ${overallHtml}
         ${monsterSummaryHtml}
         ${summaryHtml}
-        <div class="dungeon-body">${conquestSectionHtml}${monsterSectionHtml}${uniqueLootSectionHtml}${materialSectionHtml}${achievementSectionHtml}${columnsHtml}${titleNote}${scenarioHtml}</div>
+        <div class="dungeon-body">${conquestSectionHtml}${monsterSectionHtml}${uniqueLootSectionHtml}${materialSectionHtml}${achievementSectionHtml}${titleNote}${scenarioHtml}</div>
       `;
 
       return `<article class="dungeon-card${isExpanded ? " expanded" : ""} expandable${hasDrops ? " has-drops" : " no-drops"}" data-category="${categoryFor(dungeon.level)}" data-dungeon-key="${esc(dungeonKey)}">
